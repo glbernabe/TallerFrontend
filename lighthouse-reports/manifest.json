@@ -1,0 +1,1874 @@
+[
+  {
+    "url": "http://localhost:3000/es",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es-2026_10_27_14_02_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es-2026_10_27_14_02_12.report.json",
+    "summary": {
+      "performance": 0.89,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es-2026_10_27_14_02_42.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es-2026_10_27_14_02_42.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en-2026_10_27_14_03_09.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en-2026_10_27_14_03_09.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en-2026_10_27_14_03_22.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en-2026_10_27_14_03_22.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr-2026_10_27_14_03_36.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr-2026_10_27_14_03_36.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr-2026_10_27_14_03_49.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr-2026_10_27_14_03_49.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de-2026_10_27_14_04_16.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de-2026_10_27_14_04_16.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de-2026_10_27_14_04_42.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de-2026_10_27_14_04_42.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_cookies-2026_10_27_14_04_56.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_cookies-2026_10_27_14_04_56.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_cookies-2026_10_27_14_05_08.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_cookies-2026_10_27_14_05_08.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_cookies-2026_10_27_14_05_47.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_cookies-2026_10_27_14_05_47.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_cookies-2026_10_27_14_05_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_cookies-2026_10_27_14_05_59.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_cookies-2026_10_27_14_06_25.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_cookies-2026_10_27_14_06_25.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_cookies-2026_10_27_14_06_38.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_cookies-2026_10_27_14_06_38.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_cookies-2026_10_27_14_06_51.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_cookies-2026_10_27_14_06_51.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/cookies",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_cookies-2026_10_27_14_07_16.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_cookies-2026_10_27_14_07_16.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_legal-2026_10_27_14_07_29.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_legal-2026_10_27_14_07_29.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_legal-2026_10_27_14_07_42.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_legal-2026_10_27_14_07_42.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_legal-2026_10_27_14_08_08.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_legal-2026_10_27_14_08_08.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_legal-2026_10_27_14_08_20.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_legal-2026_10_27_14_08_20.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_legal-2026_10_27_14_08_46.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_legal-2026_10_27_14_08_46.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_legal-2026_10_27_14_09_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_legal-2026_10_27_14_09_12.report.json",
+    "summary": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_legal-2026_10_27_14_09_38.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_legal-2026_10_27_14_09_38.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/legal",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_legal-2026_10_27_14_09_51.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_legal-2026_10_27_14_09_51.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_privacidad-2026_10_27_14_10_04.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_privacidad-2026_10_27_14_10_04.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_privacidad-2026_10_27_14_10_17.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_privacidad-2026_10_27_14_10_17.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_privacidad-2026_10_27_14_10_42.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_privacidad-2026_10_27_14_10_42.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_privacidad-2026_10_27_14_11_08.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_privacidad-2026_10_27_14_11_08.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_privacidad-2026_10_27_14_11_21.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_privacidad-2026_10_27_14_11_21.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_privacidad-2026_10_27_14_11_34.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_privacidad-2026_10_27_14_11_34.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_privacidad-2026_10_27_14_12_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_privacidad-2026_10_27_14_12_12.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/privacidad",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_privacidad-2026_10_27_14_12_25.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_privacidad-2026_10_27_14_12_25.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_noticias-2026_10_27_14_12_38.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_noticias-2026_10_27_14_12_38.report.json",
+    "summary": {
+      "performance": 0.77,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_noticias-2026_10_27_14_12_52.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_noticias-2026_10_27_14_12_52.report.json",
+    "summary": {
+      "performance": 0.77,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_noticias-2026_10_27_14_13_17.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_noticias-2026_10_27_14_13_17.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_noticias-2026_10_27_14_13_43.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_noticias-2026_10_27_14_13_43.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_noticias-2026_10_27_14_13_55.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_noticias-2026_10_27_14_13_55.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_noticias-2026_10_27_14_14_08.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_noticias-2026_10_27_14_14_08.report.json",
+    "summary": {
+      "performance": 0.77,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_noticias-2026_10_27_14_14_34.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_noticias-2026_10_27_14_14_34.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/noticias",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_noticias-2026_10_27_14_14_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_noticias-2026_10_27_14_14_59.report.json",
+    "summary": {
+      "performance": 0.77,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios-2026_10_27_14_15_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios-2026_10_27_14_15_12.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios-2026_10_27_14_15_39.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios-2026_10_27_14_15_39.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios-2026_10_27_14_15_52.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios-2026_10_27_14_15_52.report.json",
+    "summary": {
+      "performance": 0.9,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios-2026_10_27_14_16_06.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios-2026_10_27_14_16_06.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios-2026_10_27_14_16_32.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios-2026_10_27_14_16_32.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios-2026_10_27_14_16_46.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios-2026_10_27_14_16_46.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios-2026_10_27_14_17_25.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios-2026_10_27_14_17_25.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios-2026_10_27_14_17_38.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios-2026_10_27_14_17_38.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_recambios_particulares-2026_10_27_14_18_04.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_recambios_particulares-2026_10_27_14_18_04.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_recambios_particulares-2026_10_27_14_18_17.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_recambios_particulares-2026_10_27_14_18_17.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_recambios_particulares-2026_10_27_14_18_44.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_recambios_particulares-2026_10_27_14_18_44.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_recambios_particulares-2026_10_27_14_18_58.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_recambios_particulares-2026_10_27_14_18_58.report.json",
+    "summary": {
+      "performance": 0.89,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_recambios_particulares-2026_10_27_14_19_25.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_recambios_particulares-2026_10_27_14_19_25.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_recambios_particulares-2026_10_27_14_19_38.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_recambios_particulares-2026_10_27_14_19_38.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_recambios_particulares-2026_10_27_14_19_51.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_recambios_particulares-2026_10_27_14_19_51.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/recambios/particulares",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_recambios_particulares-2026_10_27_14_20_05.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_recambios_particulares-2026_10_27_14_20_05.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_cita_previa-2026_10_27_14_20_45.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_cita_previa-2026_10_27_14_20_45.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_cita_previa-2026_10_27_14_20_58.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_cita_previa-2026_10_27_14_20_58.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_cita_previa-2026_10_27_14_21_24.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_cita_previa-2026_10_27_14_21_24.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_cita_previa-2026_10_27_14_21_37.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_cita_previa-2026_10_27_14_21_37.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_cita_previa-2026_10_27_14_22_03.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_cita_previa-2026_10_27_14_22_03.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_cita_previa-2026_10_27_14_22_16.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_cita_previa-2026_10_27_14_22_16.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_cita_previa-2026_10_27_14_22_29.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_cita_previa-2026_10_27_14_22_29.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/cita-previa",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_cita_previa-2026_10_27_14_22_42.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_cita_previa-2026_10_27_14_22_42.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_flotistas-2026_10_27_14_23_09.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_flotistas-2026_10_27_14_23_09.report.json",
+    "summary": {
+      "performance": 0.9,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_flotistas-2026_10_27_14_23_24.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_flotistas-2026_10_27_14_23_24.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_flotistas-2026_10_27_14_23_51.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_flotistas-2026_10_27_14_23_51.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_flotistas-2026_10_27_14_24_04.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_flotistas-2026_10_27_14_24_04.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_flotistas-2026_10_27_14_24_44.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_flotistas-2026_10_27_14_24_44.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_flotistas-2026_10_27_14_24_57.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_flotistas-2026_10_27_14_24_57.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_flotistas-2026_10_27_14_25_10.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_flotistas-2026_10_27_14_25_10.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/flotistas",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_flotistas-2026_10_27_14_25_23.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_flotistas-2026_10_27_14_25_23.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_presupuestos-2026_10_27_14_25_49.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_presupuestos-2026_10_27_14_25_49.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_presupuestos-2026_10_27_14_26_15.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_presupuestos-2026_10_27_14_26_15.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_presupuestos-2026_10_27_14_26_41.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_presupuestos-2026_10_27_14_26_41.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_presupuestos-2026_10_27_14_26_54.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_presupuestos-2026_10_27_14_26_54.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_presupuestos-2026_10_27_14_27_20.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_presupuestos-2026_10_27_14_27_20.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_presupuestos-2026_10_27_14_27_33.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_presupuestos-2026_10_27_14_27_33.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_presupuestos-2026_10_27_14_27_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_presupuestos-2026_10_27_14_27_59.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/presupuestos",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_presupuestos-2026_10_27_14_28_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_presupuestos-2026_10_27_14_28_12.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_contacto-2026_10_27_14_28_25.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_contacto-2026_10_27_14_28_25.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_contacto-2026_10_27_14_28_50.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_contacto-2026_10_27_14_28_50.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_contacto-2026_10_27_14_29_03.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_contacto-2026_10_27_14_29_03.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_contacto-2026_10_27_14_29_17.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_contacto-2026_10_27_14_29_17.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_contacto-2026_10_27_14_29_56.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_contacto-2026_10_27_14_29_56.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_contacto-2026_10_27_14_30_09.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_contacto-2026_10_27_14_30_09.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_contacto-2026_10_27_14_30_35.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_contacto-2026_10_27_14_30_35.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/sobre-nosotros/contacto",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_contacto-2026_10_27_14_30_48.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_contacto-2026_10_27_14_30_48.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_historia-2026_10_27_14_31_01.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_historia-2026_10_27_14_31_01.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_historia-2026_10_27_14_31_14.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_historia-2026_10_27_14_31_14.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_historia-2026_10_27_14_31_40.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_historia-2026_10_27_14_31_40.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_historia-2026_10_27_14_32_06.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_historia-2026_10_27_14_32_06.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_historia-2026_10_27_14_32_19.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_historia-2026_10_27_14_32_19.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_historia-2026_10_27_14_32_45.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_historia-2026_10_27_14_32_45.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_historia-2026_10_27_14_32_57.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_historia-2026_10_27_14_32_57.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/sobre-nosotros/historia",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_historia-2026_10_27_14_33_11.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_historia-2026_10_27_14_33_11.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_trabaja_con_nosotros-2026_10_27_14_33_37.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_trabaja_con_nosotros-2026_10_27_14_33_37.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_trabaja_con_nosotros-2026_10_27_14_34_03.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_trabaja_con_nosotros-2026_10_27_14_34_03.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_trabaja_con_nosotros-2026_10_27_14_34_29.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_trabaja_con_nosotros-2026_10_27_14_34_29.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_trabaja_con_nosotros-2026_10_27_14_34_41.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_trabaja_con_nosotros-2026_10_27_14_34_41.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_trabaja_con_nosotros-2026_10_27_14_35_07.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_trabaja_con_nosotros-2026_10_27_14_35_07.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_trabaja_con_nosotros-2026_10_27_14_35_20.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_trabaja_con_nosotros-2026_10_27_14_35_20.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_trabaja_con_nosotros-2026_10_27_14_35_33.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_trabaja_con_nosotros-2026_10_27_14_35_33.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/trabaja-con-nosotros",
+    "isRepresentativeRun": false,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_trabaja_con_nosotros-2026_10_27_14_35_46.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_trabaja_con_nosotros-2026_10_27_14_35_46.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es-2026_10_27_14_02_29.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es-2026_10_27_14_02_29.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en-2026_10_27_14_02_56.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en-2026_10_27_14_02_56.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr-2026_10_27_14_04_02.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr-2026_10_27_14_04_02.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de-2026_10_27_14_04_29.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de-2026_10_27_14_04_29.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/cookies",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_cookies-2026_10_27_14_05_21.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_cookies-2026_10_27_14_05_21.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/cookies",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_cookies-2026_10_27_14_05_34.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_cookies-2026_10_27_14_05_34.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/cookies",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_cookies-2026_10_27_14_06_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_cookies-2026_10_27_14_06_12.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/cookies",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_cookies-2026_10_27_14_07_04.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_cookies-2026_10_27_14_07_04.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/legal",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_legal-2026_10_27_14_07_55.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_legal-2026_10_27_14_07_55.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/legal",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_legal-2026_10_27_14_08_33.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_legal-2026_10_27_14_08_33.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/legal",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_legal-2026_10_27_14_08_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_legal-2026_10_27_14_08_59.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/legal",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_legal-2026_10_27_14_09_25.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_legal-2026_10_27_14_09_25.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/privacidad",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_privacidad-2026_10_27_14_10_29.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_privacidad-2026_10_27_14_10_29.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/privacidad",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_privacidad-2026_10_27_14_10_55.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_privacidad-2026_10_27_14_10_55.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/privacidad",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_privacidad-2026_10_27_14_11_47.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_privacidad-2026_10_27_14_11_47.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/privacidad",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_privacidad-2026_10_27_14_11_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_privacidad-2026_10_27_14_11_59.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/noticias",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_noticias-2026_10_27_14_13_05.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_noticias-2026_10_27_14_13_05.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/noticias",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_noticias-2026_10_27_14_13_30.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_noticias-2026_10_27_14_13_30.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/noticias",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_noticias-2026_10_27_14_14_21.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_noticias-2026_10_27_14_14_21.report.json",
+    "summary": {
+      "performance": 0.77,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/noticias",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_noticias-2026_10_27_14_14_46.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_noticias-2026_10_27_14_14_46.report.json",
+    "summary": {
+      "performance": 0.78,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios-2026_10_27_14_15_26.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios-2026_10_27_14_15_26.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios-2026_10_27_14_16_19.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios-2026_10_27_14_16_19.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios-2026_10_27_14_16_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios-2026_10_27_14_16_59.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios-2026_10_27_14_17_12.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios-2026_10_27_14_17_12.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/recambios/particulares",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_recambios_particulares-2026_10_27_14_17_51.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_recambios_particulares-2026_10_27_14_17_51.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/recambios/particulares",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_recambios_particulares-2026_10_27_14_18_31.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_recambios_particulares-2026_10_27_14_18_31.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/recambios/particulares",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_recambios_particulares-2026_10_27_14_19_11.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_recambios_particulares-2026_10_27_14_19_11.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/recambios/particulares",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_recambios_particulares-2026_10_27_14_20_18.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_recambios_particulares-2026_10_27_14_20_18.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/cita-previa",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_cita_previa-2026_10_27_14_20_32.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_cita_previa-2026_10_27_14_20_32.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/cita-previa",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_cita_previa-2026_10_27_14_21_11.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_cita_previa-2026_10_27_14_21_11.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/cita-previa",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_cita_previa-2026_10_27_14_21_50.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_cita_previa-2026_10_27_14_21_50.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/cita-previa",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_cita_previa-2026_10_27_14_22_55.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_cita_previa-2026_10_27_14_22_55.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/flotistas",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_flotistas-2026_10_27_14_23_37.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_flotistas-2026_10_27_14_23_37.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/flotistas",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_flotistas-2026_10_27_14_24_17.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_flotistas-2026_10_27_14_24_17.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/flotistas",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_flotistas-2026_10_27_14_24_30.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_flotistas-2026_10_27_14_24_30.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/flotistas",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_flotistas-2026_10_27_14_25_36.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_flotistas-2026_10_27_14_25_36.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/servicios/taller/presupuestos",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_presupuestos-2026_10_27_14_26_02.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_servicios_taller_presupuestos-2026_10_27_14_26_02.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/servicios/taller/presupuestos",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_presupuestos-2026_10_27_14_26_28.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_servicios_taller_presupuestos-2026_10_27_14_26_28.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/servicios/taller/presupuestos",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_presupuestos-2026_10_27_14_27_07.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_servicios_taller_presupuestos-2026_10_27_14_27_07.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/servicios/taller/presupuestos",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_presupuestos-2026_10_27_14_27_46.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_servicios_taller_presupuestos-2026_10_27_14_27_46.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/sobre-nosotros/contacto",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_contacto-2026_10_27_14_28_38.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_contacto-2026_10_27_14_28_38.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/sobre-nosotros/contacto",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_contacto-2026_10_27_14_29_30.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_contacto-2026_10_27_14_29_30.report.json",
+    "summary": {
+      "performance": 0.91,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/sobre-nosotros/contacto",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_contacto-2026_10_27_14_29_43.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_contacto-2026_10_27_14_29_43.report.json",
+    "summary": {
+      "performance": 0.92,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/sobre-nosotros/contacto",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_contacto-2026_10_27_14_30_22.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_contacto-2026_10_27_14_30_22.report.json",
+    "summary": {
+      "performance": 0.93,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/sobre-nosotros/historia",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_historia-2026_10_27_14_31_27.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_sobre_nosotros_historia-2026_10_27_14_31_27.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/sobre-nosotros/historia",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_historia-2026_10_27_14_31_53.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_sobre_nosotros_historia-2026_10_27_14_31_53.report.json",
+    "summary": {
+      "performance": 0.95,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/sobre-nosotros/historia",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_historia-2026_10_27_14_32_32.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_sobre_nosotros_historia-2026_10_27_14_32_32.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/sobre-nosotros/historia",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_historia-2026_10_27_14_33_24.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_sobre_nosotros_historia-2026_10_27_14_33_24.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.96,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/es/trabaja-con-nosotros",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_trabaja_con_nosotros-2026_10_27_14_33_50.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-es_trabaja_con_nosotros-2026_10_27_14_33_50.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/en/trabaja-con-nosotros",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_trabaja_con_nosotros-2026_10_27_14_34_16.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-en_trabaja_con_nosotros-2026_10_27_14_34_16.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/fr/trabaja-con-nosotros",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_trabaja_con_nosotros-2026_10_27_14_34_54.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-fr_trabaja_con_nosotros-2026_10_27_14_34_54.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  },
+  {
+    "url": "http://localhost:3000/de/trabaja-con-nosotros",
+    "isRepresentativeRun": true,
+    "htmlPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_trabaja_con_nosotros-2026_10_27_14_35_59.report.html",
+    "jsonPath": "C:\\Users\\yotub\\Desktop\\mercedes-frontend\\lighthouse-reports\\localhost-de_trabaja_con_nosotros-2026_10_27_14_35_59.report.json",
+    "summary": {
+      "performance": 0.94,
+      "accessibility": 0.95,
+      "best-practices": 0.96,
+      "seo": 1
+    }
+  }
+]

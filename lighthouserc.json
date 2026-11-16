@@ -7,9 +7,70 @@
       "url": [
         "http://localhost:3000/es",
         "http://localhost:3000/en",
+        "http://localhost:3000/fr",
+        "http://localhost:3000/de",
+
+        "http://localhost:3000/es/cookies",
+        "http://localhost:3000/en/cookies",
+        "http://localhost:3000/fr/cookies",
+        "http://localhost:3000/de/cookies",
+
+        "http://localhost:3000/es/legal",
+        "http://localhost:3000/en/legal",
+        "http://localhost:3000/fr/legal",
+        "http://localhost:3000/de/legal",
+
+        "http://localhost:3000/es/privacidad",
+        "http://localhost:3000/en/privacidad",
+        "http://localhost:3000/fr/privacidad",
+        "http://localhost:3000/de/privacidad",
+
+        "http://localhost:3000/es/noticias",
+        "http://localhost:3000/en/noticias",
+        "http://localhost:3000/fr/noticias",
+        "http://localhost:3000/de/noticias",
+
         "http://localhost:3000/es/servicios",
-        "http://localhost:3000/es/contacto",
-        "http://localhost:3000/es/cita-previa"
+        "http://localhost:3000/en/servicios",
+        "http://localhost:3000/fr/servicios",
+        "http://localhost:3000/de/servicios",
+
+        "http://localhost:3000/es/servicios/recambios/particulares",
+        "http://localhost:3000/en/servicios/recambios/particulares",
+        "http://localhost:3000/fr/servicios/recambios/particulares",
+        "http://localhost:3000/de/servicios/recambios/particulares",
+
+
+        "http://localhost:3000/es/servicios/taller/cita-previa",
+        "http://localhost:3000/en/servicios/taller/cita-previa",
+        "http://localhost:3000/fr/servicios/taller/cita-previa",
+        "http://localhost:3000/de/servicios/taller/cita-previa",
+
+        "http://localhost:3000/es/servicios/taller/flotistas",
+        "http://localhost:3000/en/servicios/taller/flotistas",
+        "http://localhost:3000/fr/servicios/taller/flotistas",
+        "http://localhost:3000/de/servicios/taller/flotistas",
+
+
+        "http://localhost:3000/es/servicios/taller/presupuestos",
+        "http://localhost:3000/en/servicios/taller/presupuestos",
+        "http://localhost:3000/fr/servicios/taller/presupuestos",
+        "http://localhost:3000/de/servicios/taller/presupuestos",
+
+        "http://localhost:3000/es/sobre-nosotros/contacto",
+        "http://localhost:3000/en/sobre-nosotros/contacto",
+        "http://localhost:3000/fr/sobre-nosotros/contacto",
+        "http://localhost:3000/de/sobre-nosotros/contacto",
+
+        "http://localhost:3000/es/sobre-nosotros/historia",
+        "http://localhost:3000/en/sobre-nosotros/historia",
+        "http://localhost:3000/fr/sobre-nosotros/historia",
+        "http://localhost:3000/de/sobre-nosotros/historia",
+
+        "http://localhost:3000/es/trabaja-con-nosotros",
+        "http://localhost:3000/en/trabaja-con-nosotros",
+        "http://localhost:3000/fr/trabaja-con-nosotros",
+        "http://localhost:3000/de/trabaja-con-nosotros"
       ],
       "numberOfRuns": 3
     },

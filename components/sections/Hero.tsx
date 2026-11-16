@@ -18,11 +18,10 @@ export default async function Hero() {
                     src="/content/images/background/Trucks_display.webp"
                     alt={t("imageAlt")}
                     fill
-                    priority
+                    preload
                     sizes="100vw"
                     quality={75}
                     className="object-cover object-center"
-                    fetchPriority="high"
                 />
 
                 {/* Oscurecer ligeramente */}
