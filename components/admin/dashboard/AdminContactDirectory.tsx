@@ -84,13 +84,59 @@ function localDateTimeValue(value = new Date()): string {
     return `${value.getFullYear()}-${pad(value.getMonth() + 1)}-${pad(value.getDate())}T${pad(value.getHours())}:${pad(value.getMinutes())}`;
 }
 
+/**
+ * La API y MariaDB guardan fecha_publicacion como UTC.
+ * MariaDB devuelve DATETIME sin zona horaria, por eso interpretamos
+ * cualquier fecha sin sufijo de zona como UTC antes de mostrarla localmente.
+ */
+function parseApiUtcDateTime(value: string): Date {
+    const normalized = value.trim().replace(" ", "T");
+    const hasTimezone = /(?:Z|[+-]\d{2}:?\d{2})$/i.test(normalized);
+
+    return new Date(hasTimezone ? normalized : `${normalized}Z`);
+}
+
+/**
+ * Convierte el valor local de un input datetime-local a ISO UTC.
+ * Ejemplo: 16:56 en Madrid -> 15:56:00.000Z en invierno.
+ */
+function localDateTimeInputToUtcIso(value: string): string | null {
+    if (!value) return null;
+
+    // Los valores datetime-local se interpretan en la zona local del navegador.
+    const parsed = new Date(value);
+
+    if (Number.isNaN(parsed.getTime())) {
+        throw new Error("La fecha de publicación no es válida.");
+    }
+
+    return parsed.toISOString();
+}
+
+/**
+ * Convierte una fecha devuelta por la API (UTC) a un valor datetime-local.
+ */
 function toLocalDateTimeInput(value: string | null): string {
     if (!value) return "";
 
-    const parsed = new Date(value);
+    const parsed = parseApiUtcDateTime(value);
     if (Number.isNaN(parsed.getTime())) return value.slice(0, 16);
 
     return localDateTimeValue(parsed);
+}
+
+/**
+ * Normaliza la fecha UTC devuelta por la API para reenviarla sin perder zona.
+ */
+function apiDateTimeToUtcIso(value: string | null): string | null {
+    if (!value) return null;
+
+    const parsed = parseApiUtcDateTime(value);
+    if (Number.isNaN(parsed.getTime())) {
+        throw new Error("La fecha de publicación recibida por la API no es válida.");
+    }
+
+    return parsed.toISOString();
 }
 
 async function readApiError(response: Response): Promise<string> {
@@ -368,7 +414,7 @@ export default function AdminContactDirectory({ user }: { user: AdminUser }) {
                 archivo_multimedia_id: mediaId,
                 activo: form.activo,
                 orden: Number.isFinite(form.orden) ? form.orden : 0,
-                fecha_publicacion: form.fecha_publicacion || null,
+                fecha_publicacion: localDateTimeInputToUtcIso(form.fecha_publicacion),
             };
 
             const isEditing = Boolean(editingContact);
@@ -440,7 +486,8 @@ export default function AdminContactDirectory({ user }: { user: AdminUser }) {
             archivo_multimedia_id: contact.archivo_multimedia_id,
             activo: true,
             orden: contact.orden,
-            fecha_publicacion: contact.fecha_publicacion ?? localDateTimeValue(),
+            fecha_publicacion:
+                apiDateTimeToUtcIso(contact.fecha_publicacion) ?? new Date().toISOString(),
         };
 
         setError(null);
