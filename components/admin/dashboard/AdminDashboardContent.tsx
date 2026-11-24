@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import type { AdminIconName, AdminSectionId, AdminUser } from "./types";
 import { AdminIcon } from "./AdminSidebar";
 import AdminContactDirectory from "./AdminContactDirectory";
+import AdminCurriculums from "../curriculums/AdminCurriculums";
 
 type AdminDashboardContentProps = {
     activeSection: AdminSectionId;
@@ -129,22 +130,22 @@ function Overview({
         key: "news" | "contacts" | "curriculums" | "team";
         icon: CardIcon;
     }[] = [
-        { key: "news", icon: "news" },
-        { key: "contacts", icon: "contacts" },
-        { key: "curriculums", icon: "file" },
-        { key: "team", icon: "users" },
-    ];
+            { key: "news", icon: "news" },
+            { key: "contacts", icon: "contacts" },
+            { key: "curriculums", icon: "file" },
+            { key: "team", icon: "users" },
+        ];
 
     const quickAccess: {
         key: "news" | "team" | "media" | "hours";
         section: AdminSectionId;
         icon: CardIcon;
     }[] = [
-        { key: "news", section: "news", icon: "news" },
-        { key: "team", section: "contactDirectory", icon: "users" },
-        { key: "media", section: "media", icon: "media" },
-        { key: "hours", section: "opening-hours", icon: "clock" },
-    ];
+            { key: "news", section: "news", icon: "news" },
+            { key: "team", section: "contactDirectory", icon: "users" },
+            { key: "media", section: "media", icon: "media" },
+            { key: "hours", section: "opening-hours", icon: "clock" },
+        ];
 
     const areaKeys = [
         "website",
@@ -553,6 +554,8 @@ export default function AdminDashboardContent({
                 <Overview onNavigate={onNavigate} />
             ) : activeSection === "contactDirectory" ? (
                 <AdminContactDirectory user={user} />
+            ) : activeSection === "curriculums" ? (
+                <AdminCurriculums user={user} />
             ) : (
                 <SectionPlaceholder
                     section={activeSection}

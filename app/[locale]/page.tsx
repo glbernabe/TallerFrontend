@@ -4,9 +4,10 @@ import { getLocale, getTranslations } from "next-intl/server";
 import Hero from "@/components/sections/Hero";
 import Services from "@/components/sections/Services";
 import Features from "@/components/sections/Features";
-import Contact from "@/components/sections/Contact";
+import Contact from "@/components/sections/ContactSection";
 import { getPathname } from "@/i18n/navigation";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 
 
@@ -41,6 +42,8 @@ export default async function Home() {
             <Features />
 
             <Contact />
+
+            <Footer />
 
         </>
     );

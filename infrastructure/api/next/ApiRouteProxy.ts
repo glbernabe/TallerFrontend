@@ -12,6 +12,7 @@ type ProxyOptions = {
     forwardSetCookie?: boolean;
     bodyMode?: "none" | "raw" | "multipart";
     defaultPublicCache?: boolean;
+    accept?: string;
 };
 
 function apiOrigin(): URL {
@@ -31,15 +32,41 @@ function upstreamUrl(path: string): URL {
     return new URL(path.replace(/^\//, ""), `${apiOrigin().origin}/`);
 }
 
-function copyResponseHeaders(upstream: Response, publicCache: boolean): Headers {
+function copyResponseHeaders(
+    upstream: Response,
+    publicCache: boolean,
+): Headers {
     const headers = new Headers();
-    for (const name of ["content-type", "content-disposition", "cache-control", "etag", "last-modified", "x-content-type-options"]) {
+
+    const allowedHeaders = [
+        "content-type",
+        "content-disposition",
+        "content-length",
+        "content-range",
+        "accept-ranges",
+        "cache-control",
+        "etag",
+        "last-modified",
+        "x-content-type-options",
+    ];
+
+    for (const name of allowedHeaders) {
         const value = upstream.headers.get(name);
-        if (value) headers.set(name, value);
+
+        if (value) {
+            headers.set(name, value);
+        }
     }
+
     if (!headers.has("cache-control")) {
-        headers.set("Cache-Control", publicCache ? "public, max-age=60, s-maxage=300, stale-while-revalidate=60" : "no-store");
+        headers.set(
+            "Cache-Control",
+            publicCache
+                ? "public, max-age=60, s-maxage=300, stale-while-revalidate=60"
+                : "no-store",
+        );
     }
+
     return headers;
 }
 
@@ -60,7 +87,19 @@ async function proxy(
     options: ProxyOptions = {},
 ): Promise<NextResponse> {
     const auth = options.auth ?? "public";
-    const headers = new Headers({ Accept: "application/json" });
+
+    const headers = new Headers({
+        Accept: options.accept ?? "application/json",
+    });
+
+    // Permite reenviar solicitudes parciales del visor PDF.
+    for (const name of ["range", "if-range"]) {
+        const value = request.headers.get(name);
+
+        if (value) {
+            headers.set(name, value);
+        }
+    }
 
     if (auth === "admin") {
         const token = request.cookies.get(ACCESS_COOKIE)?.value;
@@ -157,4 +196,8 @@ export function proxyAuthRefresh(request: NextRequest, path: string) {
 
 export function proxyAuthLogout(request: NextRequest, path: string) {
     return proxy(request, path, "POST", { auth: "auth-cookie", bodyMode: "none", forwardSetCookie: true });
+}
+
+export function proxyAdminFileGet(request: NextRequest,path: string,) {
+    return proxy(request, path, "GET", {auth: "admin",accept: "application/pdf",});
 }

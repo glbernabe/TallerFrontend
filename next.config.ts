@@ -38,7 +38,7 @@ const cspHeader = `
     object-src 'none';
     base-uri 'self';
     form-action 'self';
-    frame-src 'none';
+    frame-src 'self' blob:;
     frame-ancestors 'none';
     media-src 'self';
     manifest-src 'self';
