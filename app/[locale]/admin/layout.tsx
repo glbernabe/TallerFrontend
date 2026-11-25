@@ -6,8 +6,8 @@ import { getLocale } from "next-intl/server";
 
 export const metadata: Metadata = {
     title: {
-        default: "Administración",
-        template: "%s | Administración | Auto-Talleres Orihuela",
+        default: "Administración | Auto Talleres Orihuela",
+        template: "%s | Administración",
     },
     robots: {
         index: false,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     },
 };
 
-type Props = Readonly<{
+type AdminLayoutProps = {
     children: ReactNode;
-}>;
+};
 
 export default async function AdminLayout({
     children,
-}: Props) {
+}: AdminLayoutProps) {
     const locale = await getLocale();
 
     if (locale !== "es" && locale !== "en") {
@@ -31,12 +31,7 @@ export default async function AdminLayout({
     return (
         <div
             data-admin-area
-            className="
-                min-h-screen
-                bg-[#080808]
-                text-white
-                antialiased
-            "
+            className="min-h-screen bg-[#080808] text-white antialiased"
         >
             {children}
         </div>

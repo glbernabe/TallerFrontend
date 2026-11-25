@@ -1,8 +1,10 @@
 "use client";
 
 import type { ReactNode } from "react";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
 
 import type {
@@ -12,17 +14,16 @@ import type {
 } from "./types";
 
 type AdminSidebarProps = {
-    activeSection: AdminSectionId;
     role: AdminRole;
     displayName: string;
     locale: string;
     mobileOpen: boolean;
-    onNavigate: (section: AdminSectionId) => void;
     onClose: () => void;
 };
 
 type NavigationItem = {
     id: AdminSectionId;
+    href: string;
     label: string;
     icon: AdminIconName;
 };
@@ -31,8 +32,6 @@ type NavigationGroup = {
     label: string;
     items: NavigationItem[];
 };
-
-
 
 const iconPaths: Record<AdminIconName, ReactNode> = {
     dashboard: (
@@ -158,17 +157,26 @@ export function AdminIcon({
 
 function SidebarNavigationItem({
     item,
-    active,
-    onClick,
+    locale,
+    pathname,
+    onClose,
 }: {
     item: NavigationItem;
-    active: boolean;
-    onClick: () => void;
+    locale: string;
+    pathname: string;
+    onClose: () => void;
 }) {
+    const href = `/${locale}${item.href}`;
+
+    const active =
+        pathname === href ||
+        (item.href !== "/admin" &&
+            pathname.startsWith(`${href}/`));
+
     return (
-        <button
-            type="button"
-            onClick={onClick}
+        <Link
+            href={href}
+            onClick={onClose}
             aria-current={active ? "page" : undefined}
             className={`
                 flex
@@ -204,19 +212,19 @@ function SidebarNavigationItem({
                     aria-hidden="true"
                 />
             )}
-        </button>
+        </Link>
     );
 }
 
 function SidebarNavigationGroup({
     group,
-    activeSection,
-    onNavigate,
+    locale,
+    pathname,
     onClose,
 }: {
     group: NavigationGroup;
-    activeSection: AdminSectionId;
-    onNavigate: (section: AdminSectionId) => void;
+    locale: string;
+    pathname: string;
     onClose: () => void;
 }) {
     return (
@@ -230,11 +238,9 @@ function SidebarNavigationGroup({
                     <SidebarNavigationItem
                         key={item.id}
                         item={item}
-                        active={activeSection === item.id}
-                        onClick={() => {
-                            onNavigate(item.id);
-                            onClose();
-                        }}
+                        locale={locale}
+                        pathname={pathname}
+                        onClose={onClose}
                     />
                 ))}
             </div>
@@ -243,15 +249,14 @@ function SidebarNavigationGroup({
 }
 
 export default function AdminSidebar({
-    activeSection,
     role,
     displayName,
     locale,
     mobileOpen,
-    onNavigate,
     onClose,
 }: AdminSidebarProps) {
     const t = useTranslations("Admin.dashboard");
+    const pathname = usePathname();
 
     const navigationGroups: NavigationGroup[] = [
         {
@@ -259,6 +264,7 @@ export default function AdminSidebar({
             items: [
                 {
                     id: "overview",
+                    href: "/admin",
                     label: t("nav.overview"),
                     icon: "dashboard",
                 },
@@ -269,16 +275,19 @@ export default function AdminSidebar({
             items: [
                 {
                     id: "news",
+                    href: "/admin/news",
                     label: t("nav.news"),
                     icon: "news",
                 },
                 {
                     id: "media",
+                    href: "/admin/media",
                     label: t("nav.media"),
                     icon: "media",
                 },
                 {
                     id: "opening-hours",
+                    href: "/admin/opening-hours",
                     label: t("nav.openingHours"),
                     icon: "clock",
                 },
@@ -289,6 +298,7 @@ export default function AdminSidebar({
             items: [
                 {
                     id: "contactDirectory",
+                    href: "/admin/contact-directory",
                     label: t("nav.contactDirectory"),
                     icon: "users",
                 },
@@ -299,11 +309,13 @@ export default function AdminSidebar({
             items: [
                 {
                     id: "contacts",
+                    href: "/admin/contacts",
                     label: t("nav.enquiries"),
                     icon: "contacts",
                 },
                 {
                     id: "curriculums",
+                    href: "/admin/curriculums",
                     label: t("nav.curriculums"),
                     icon: "file",
                 },
@@ -314,11 +326,13 @@ export default function AdminSidebar({
             items: [
                 {
                     id: "users",
+                    href: "/admin/users",
                     label: t("nav.users"),
                     icon: "users",
                 },
                 {
                     id: "settings",
+                    href: "/admin/settings",
                     label: t("nav.settings"),
                     icon: "settings",
                 },
@@ -326,24 +340,10 @@ export default function AdminSidebar({
         },
     ];
 
-    const canManageUsers =
-        role === "admin_principal" || role === "admin";
-
-    const visibleGroups = navigationGroups
-        .map((group) => ({
-            ...group,
-            items: group.items.filter(
-                (item) => item.id !== "users" || canManageUsers
-            ),
-        }))
-        .filter((group) => group.items.length > 0);
-
     const roleLabel =
         role === "admin_principal"
             ? t("roles.adminPrincipal")
-            : role === "admin"
-              ? t("roles.admin")
-              : t("roles.readOnly");
+            : t("roles.admin");
 
     return (
         <>
@@ -352,13 +352,7 @@ export default function AdminSidebar({
                     type="button"
                     aria-label={t("actions.closeMenu")}
                     onClick={onClose}
-                    className="
-                        fixed
-                        inset-0
-                        z-40
-                        bg-black/50
-                        lg:hidden
-                    "
+                    className="fixed inset-0 z-40 bg-black/50 lg:hidden"
                 />
             )}
 
@@ -391,8 +385,6 @@ export default function AdminSidebar({
                     }
                 `}
             >
-                {/* IDENTIDAD DE LA EMPRESA */}
-
                 <div className="flex min-h-[86px] items-center justify-between border-b border-white/10 px-5">
                     <div className="flex min-w-0 items-center gap-3">
                         <div className="flex h-11 w-11 shrink-0 items-center justify-center border border-white/15 bg-white/[0.04]">
@@ -426,21 +418,17 @@ export default function AdminSidebar({
                     </button>
                 </div>
 
-                {/* NAVEGACIÓN */}
-
                 <nav className="min-h-0 flex-1 overflow-y-auto px-3 py-7">
-                    {visibleGroups.map((group) => (
+                    {navigationGroups.map((group) => (
                         <SidebarNavigationGroup
                             key={group.label}
                             group={group}
-                            activeSection={activeSection}
-                            onNavigate={onNavigate}
+                            locale={locale}
+                            pathname={pathname}
                             onClose={onClose}
                         />
                     ))}
                 </nav>
-
-                {/* PIE DEL MENÚ */}
 
                 <div className="border-t border-white/10 p-4">
                     <div className="mb-4 flex items-center gap-3 px-2">
@@ -461,23 +449,15 @@ export default function AdminSidebar({
 
                     <Link
                         href={`/${locale}`}
-                        className="
-                            flex
-                            min-h-10
-                            items-center
-                            gap-3
-                            px-3
-                            text-xs
-                            text-white/55
-                            transition-colors
-                            hover:bg-white/[0.05]
-                            hover:text-white
-                            focus-visible:outline-2
-                            focus-visible:outline-[#0078d6]
-                        "
+                        className="flex min-h-10 items-center gap-3 px-3 text-xs text-white/55 transition-colors hover:bg-white/[0.05] hover:text-white focus-visible:outline-2 focus-visible:outline-[#0078d6]"
                     >
-                        <AdminIcon name="globe" className="h-4 w-4" />
+                        <AdminIcon
+                            name="globe"
+                            className="h-4 w-4"
+                        />
+
                         Volver a la página web
+
                         <AdminIcon
                             name="arrow"
                             className="ml-auto h-3.5 w-3.5"

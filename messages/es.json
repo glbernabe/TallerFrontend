@@ -1137,6 +1137,105 @@
         "errorDescription": "No ha sido posible contactar con el servicio de autenticación. Comprueba la conexión y vuelve a intentarlo.",
         "retry": "Reintentar"
       }
+    },
+    "users": {
+      "title": "Panel de usuarios",
+      "description": "Gestiona las cuentas de acceso al panel de administración.",
+      "createUser": "Crear usuario",
+      "refresh": "Actualizar",
+      "refreshing": "Actualizando...",
+      "loading": "Cargando usuarios...",
+      "dismiss": "Cerrar mensaje",
+      "searchPlaceholder": "Buscar por usuario, nombre o correo electrónico...",
+      "statistics": {
+        "total": "Usuarios totales",
+        "active": "Usuarios activos",
+        "inactive": "Usuarios inactivos"
+      },
+      "table": {
+        "title": "Listado de usuarios",
+        "results": "Mostrando {count} resultados",
+        "user": "Usuario",
+        "email": "Correo electrónico",
+        "role": "Rol",
+        "status": "Estado",
+        "lastAccess": "Último acceso",
+        "actions": "Acciones",
+        "you": "Tu cuenta",
+        "filterStatus": "Filtrar por estado"
+      },
+      "roles": {
+        "principal": "Administrador principal",
+        "admin": "Administrador"
+      },
+      "status": {
+        "active": "Activo",
+        "inactive": "Inactivo"
+      },
+      "statusFilter": {
+        "all": "Todos los estados",
+        "active": "Activos",
+        "inactive": "Inactivos"
+      },
+      "actions": {
+        "edit": "Editar",
+        "activate": "Activar",
+        "deactivate": "Desactivar"
+      },
+      "empty": {
+        "title": "No hay usuarios",
+        "description": "Todavía no hay cuentas de administración registradas.",
+        "noResults": "No se han encontrado usuarios con los filtros seleccionados."
+      },
+      "form": {
+        "createTitle": "Crear usuario",
+        "editTitle": "Editar usuario",
+        "createDescription": "Introduce los datos de la nueva cuenta de administración.",
+        "editDescription": "Modifica los datos de esta cuenta de usuario.",
+        "username": "Nombre de usuario",
+        "email": "Correo electrónico",
+        "firstName": "Nombre",
+        "lastName": "Apellidos",
+        "password": "Contraseña",
+        "passwordOptional": "Deja este campo vacío para mantener la contraseña actual.",
+        "confirmPassword": "Confirmar contraseña",
+        "newUserRoleNotice": "La nueva cuenta se creará automáticamente con el rol de Administrador.",
+        "cancel": "Cancelar",
+        "close": "Cerrar",
+        "saving": "Guardando...",
+        "saveChanges": "Guardar cambios",
+        "createUser": "Crear usuario"
+      },
+      "validation": {
+        "passwordRequired": "La contraseña es obligatoria.",
+        "passwordLength": "La contraseña debe tener al menos 8 caracteres.",
+        "passwordTooLong": "La contraseña supera la longitud máxima permitida.",
+        "passwordMismatch": "Las contraseñas no coinciden."
+      },
+      "feedback": {
+        "created": "El usuario se ha creado correctamente.",
+        "updated": "Los datos del usuario se han actualizado correctamente.",
+        "activated": "El usuario se ha activado correctamente.",
+        "deactivated": "El usuario se ha desactivado correctamente."
+      },
+      "errors": {
+        "actionFailed": "No se ha podido completar la operación.",
+        "invalidUserId": "El identificador del usuario no es válido.",
+        "usernameRequired": "El nombre de usuario es obligatorio.",
+        "usernameLength": "El nombre de usuario debe tener entre 3 y 64 caracteres.",
+        "emailRequired": "El correo electrónico es obligatorio.",
+        "emailInvalid": "El correo electrónico no tiene un formato válido.",
+        "passwordRequired": "La contraseña es obligatoria.",
+        "passwordLength": "La contraseña debe tener al menos 8 caracteres.",
+        "passwordTooLong": "La contraseña supera la longitud máxima permitida.",
+        "requestFailed": "No se ha podido conectar con el servidor.",
+        "sessionExpired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
+        "forbidden": "No tienes permisos para realizar esta operación.",
+        "conflict": "Ya existe un usuario con ese nombre de usuario o correo electrónico.",
+        "server": "Se ha producido un error interno en el servidor.",
+        "invalidResponse": "El servidor ha devuelto una respuesta no válida.",
+        "invalidUserData": "Los datos del usuario no son válidos."
+      }
     }
   },
   "AdminSessionBootstrap": {

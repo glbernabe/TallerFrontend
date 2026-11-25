@@ -1,180 +1,119 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 
-import AdminSidebar from "./AdminSidebar";
-import AdminDashboardContent from "./AdminDashboardContent";
+import AdminSidebar, { AdminIcon } from "./AdminSidebar";
 import AdminSessionKeeper from "./AdminSessionKeeper";
+import { AdminSessionProvider } from "./AdminSessionContext";
 
-import type {
-    AdminSectionId,
-    AdminUser,
-} from "./types";
+import type { AdminUser } from "./types";
 
 type AdminDashboardProps = {
     locale: string;
     user: AdminUser;
+    children: ReactNode;
 };
 
 export default function AdminDashboard({
     locale,
     user,
+    children,
 }: AdminDashboardProps) {
     const t = useTranslations("Admin.dashboard");
 
-    const [activeSection, setActiveSection] =
-        useState<AdminSectionId>("overview");
-
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-    const handleNavigation = (section: AdminSectionId) => {
-        // Los usuarios privilegiados no pueden abrir
-        // la sección de administración de cuentas.
-        if (
-            section === "users" &&
-            user.role === "privilegiado"
-        ) {
-            return;
-        }
+    function openMobileMenu() {
+        setMobileMenuOpen(true);
+    }
 
-        setActiveSection(section);
-    };
+    function closeMobileMenu() {
+        setMobileMenuOpen(false);
+    }
 
     return (
-        <div className="min-h-screen bg-[#f1f3f5] text-[#17191d]">
-            <AdminSessionKeeper locale={locale} />
+        <AdminSessionProvider user={user}>
+            <div className="min-h-screen bg-[#f5f6f7] text-[#17191d] antialiased">
+                <AdminSessionKeeper locale={locale} />
 
-            <div className="flex min-h-screen">
-                {/* MENÚ LATERAL */}
+                <div className="flex min-h-screen">
+                    <AdminSidebar
+                        role={user.role}
+                        displayName={user.displayName}
+                        locale={locale}
+                        mobileOpen={mobileMenuOpen}
+                        onClose={closeMobileMenu}
+                    />
 
-                <AdminSidebar
-                    activeSection={activeSection}
-                    role={user.role}
-                    displayName={user.displayName}
-                    locale={locale}
-                    mobileOpen={mobileMenuOpen}
-                    onNavigate={handleNavigation}
-                    onClose={() => setMobileMenuOpen(false)}
-                />
-
-                {/* ÁREA CENTRAL */}
-
-                <div className="flex min-w-0 flex-1 flex-col">
-                    {/* CABECERA SUPERIOR */}
-
-                    <header
-                        className="
-                            sticky
-                            top-0
-                            z-30
-                            flex
-                            h-[66px]
-                            shrink-0
-                            items-center
-                            justify-between
-                            border-b
-                            border-[#e0e4e8]
-                            bg-white
-                            px-4
-                            sm:px-6
-                            lg:px-8
-                        "
-                    >
-                        <div className="flex items-center gap-3">
-                            <button
-                                type="button"
-                                onClick={() =>
-                                    setMobileMenuOpen(true)
-                                }
-                                aria-label={t("actions.openMenu")}
-                                aria-expanded={mobileMenuOpen}
-                                className="
-                                    flex
-                                    h-9
-                                    w-9
-                                    items-center
-                                    justify-center
-                                    text-[#454d56]
-                                    transition-colors
-                                    hover:bg-[#f0f2f4]
-                                    focus-visible:outline-2
-                                    focus-visible:outline-[#0078d6]
-                                    lg:hidden
-                                "
-                            >
-                                <svg
-                                    className="h-5 w-5"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    strokeWidth="1.8"
-                                    strokeLinecap="round"
-                                    aria-hidden="true"
+                    <div className="flex min-h-screen min-w-0 flex-1 flex-col">
+                        <header className="sticky top-0 z-30 flex min-h-[76px] items-center justify-between border-b border-[#e2e5e9] bg-white px-4 sm:px-7">
+                            <div className="flex min-w-0 items-center gap-3">
+                                <button
+                                    type="button"
+                                    onClick={openMobileMenu}
+                                    aria-label={t("actions.openMenu")}
+                                    className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#e2e5e9] text-[#414852] transition-colors hover:border-[#0078d6] hover:text-[#0078d6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0078d6] lg:hidden"
                                 >
-                                    <path d="M4 6h16M4 12h16M4 18h16" />
-                                </svg>
-                            </button>
+                                    <AdminIcon
+                                        name="menu"
+                                        className="h-5 w-5"
+                                    />
+                                </button>
 
-                            <div>
-                                <p className="text-xs font-semibold text-[#343a40]">
-                                    {t("brand.fullName")}
+                                <div className="min-w-0">
+                                    <p className="truncate text-xs font-semibold uppercase tracking-[0.14em] text-[#252a30]">
+                                        AUTO TALLERES ORIHUELA
+                                    </p>
+
+                                    <p className="mt-1 truncate text-[10px] uppercase tracking-[0.12em] text-[#858d96]">
+                                        {t("header.eyebrow")}
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div className="ml-4 flex shrink-0 items-center gap-3">
+                                <div className="hidden text-right sm:block">
+                                    <p className="text-xs font-semibold text-[#343a40]">
+                                        {user.displayName}
+                                    </p>
+
+                                    <p className="mt-1 text-[10px] text-[#858d96]">
+                                        {user.role === "admin_principal"
+                                            ? t("roles.adminPrincipal")
+                                            : t("roles.admin")}
+                                    </p>
+                                </div>
+
+                                <div className="flex h-9 w-9 items-center justify-center bg-[#17191d] text-sm font-semibold text-white">
+                                    {user.displayName
+                                        .slice(0, 1)
+                                        .toUpperCase()}
+                                </div>
+                            </div>
+                        </header>
+
+                        <main
+                            id="admin-main-content"
+                            className="w-full flex-1 px-4 py-7 sm:px-7 sm:py-9 xl:px-10"
+                        >
+                            {children}
+                        </main>
+
+                        <footer className="border-t border-[#e2e5e9] bg-white px-5 py-5 sm:px-7">
+                            <div className="flex flex-col justify-between gap-2 text-[10px] text-[#9299a1] sm:flex-row sm:items-center">
+                                <p>
+                                    AUTO TALLERES ORIHUELA S.L.
                                 </p>
 
-                                <p className="mt-0.5 text-[10px] text-[#9299a1]">
-                                    {t("header.panelSubtitle")}
+                                <p>
+                                    {t("brand.internalFooter")}
                                 </p>
                             </div>
-                        </div>
-
-                        <div className="flex items-center gap-2 border border-[#e4e7ea] bg-[#f8f9fa] px-3 py-2">
-                            <span className="h-1.5 w-1.5 rounded-full bg-[#0078d6]" />
-
-                            <span className="text-[10px] font-semibold uppercase tracking-wide text-[#626a73]">
-                                {t("header.internalAccess")}
-                            </span>
-                        </div>
-                    </header>
-
-                    {/* CONTENIDO */}
-
-                    <main
-                        id="admin-main-content"
-                        className="
-                            flex-1
-                            px-4
-                            py-7
-                            sm:px-6
-                            sm:py-8
-                            lg:px-8
-                            lg:py-9
-                            xl:px-10
-                        "
-                    >
-                        <AdminDashboardContent
-                            activeSection={activeSection}
-                            user={user}
-                            onNavigate={handleNavigation}
-                        />
-                    </main>
-
-                    {/* PIE */}
-
-                    <footer className="border-t border-[#e0e4e8] bg-white px-4 py-4 sm:px-6 lg:px-8">
-                        <div className="flex flex-col gap-2 text-[10px] text-[#9299a1] sm:flex-row sm:items-center sm:justify-between">
-                            <p>
-                                {t("footer.copyright", {
-                                    year: new Date().getFullYear(),
-                                })}
-                            </p>
-
-                            <p>
-                                {t("footer.internalUse")}
-                            </p>
-                        </div>
-                    </footer>
+                        </footer>
+                    </div>
                 </div>
             </div>
-        </div>
+        </AdminSessionProvider>
     );
 }

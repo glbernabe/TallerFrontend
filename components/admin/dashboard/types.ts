@@ -11,8 +11,7 @@ export type AdminSectionId =
 
 export type AdminRole =
     | "admin_principal"
-    | "admin"
-    | "privilegiado";
+    | "admin";
 
 export type AdminUser = {
     username: string;

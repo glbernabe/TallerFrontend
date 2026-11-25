@@ -1137,6 +1137,105 @@
         "errorDescription": "The authentication service could not be reached. Check your connection and try again.",
         "retry": "Try again"
       }
+    },
+    "users": {
+      "title": "Panel users",
+      "description": "Manage accounts with access to the administration panel.",
+      "createUser": "Create user",
+      "refresh": "Refresh",
+      "refreshing": "Refreshing...",
+      "loading": "Loading users...",
+      "dismiss": "Dismiss message",
+      "searchPlaceholder": "Search by username, name or email...",
+      "statistics": {
+        "total": "Total users",
+        "active": "Active users",
+        "inactive": "Inactive users"
+      },
+      "table": {
+        "title": "User list",
+        "results": "Showing {count} results",
+        "user": "User",
+        "email": "Email address",
+        "role": "Role",
+        "status": "Status",
+        "lastAccess": "Last access",
+        "actions": "Actions",
+        "you": "Your account",
+        "filterStatus": "Filter by status"
+      },
+      "roles": {
+        "principal": "Principal administrator",
+        "admin": "Administrator"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "statusFilter": {
+        "all": "All statuses",
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "actions": {
+        "edit": "Edit",
+        "activate": "Activate",
+        "deactivate": "Deactivate"
+      },
+      "empty": {
+        "title": "No users",
+        "description": "There are no registered administration accounts yet.",
+        "noResults": "No users match the selected filters."
+      },
+      "form": {
+        "createTitle": "Create user",
+        "editTitle": "Edit user",
+        "createDescription": "Enter the details for the new administration account.",
+        "editDescription": "Update this user account's details.",
+        "username": "Username",
+        "email": "Email address",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "password": "Password",
+        "passwordOptional": "Leave this field empty to keep the current password.",
+        "confirmPassword": "Confirm password",
+        "newUserRoleNotice": "The new account will automatically be created with the Administrator role.",
+        "cancel": "Cancel",
+        "close": "Close",
+        "saving": "Saving...",
+        "saveChanges": "Save changes",
+        "createUser": "Create user"
+      },
+      "validation": {
+        "passwordRequired": "Password is required.",
+        "passwordLength": "The password must contain at least 8 characters.",
+        "passwordTooLong": "The password exceeds the maximum allowed length.",
+        "passwordMismatch": "Passwords do not match."
+      },
+      "feedback": {
+        "created": "The user was created successfully.",
+        "updated": "The user details were updated successfully.",
+        "activated": "The user was activated successfully.",
+        "deactivated": "The user was deactivated successfully."
+      },
+      "errors": {
+        "actionFailed": "The operation could not be completed.",
+        "invalidUserId": "The user identifier is not valid.",
+        "usernameRequired": "Username is required.",
+        "usernameLength": "Username must contain between 3 and 64 characters.",
+        "emailRequired": "Email address is required.",
+        "emailInvalid": "Email address format is not valid.",
+        "passwordRequired": "Password is required.",
+        "passwordLength": "The password must contain at least 8 characters.",
+        "passwordTooLong": "The password exceeds the maximum allowed length.",
+        "requestFailed": "Could not connect to the server.",
+        "sessionExpired": "Your session has expired. Please sign in again.",
+        "forbidden": "You do not have permission to perform this operation.",
+        "conflict": "A user with that username or email address already exists.",
+        "server": "An internal server error occurred.",
+        "invalidResponse": "The server returned an invalid response.",
+        "invalidUserData": "The user data is not valid."
+      }
     }
   },
   "AdminSessionBootstrap": {
