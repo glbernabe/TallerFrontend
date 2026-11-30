@@ -1168,12 +1168,89 @@
         }
       },
       "settingsPanel": {
-        "languageTitle": "Panel language",
-        "languageDescription": "Choose the language of the administration interface. This changes panel labels, not the language of the public website content.",
-        "currentLanguage": "Interface language",
-        "spanish": "Spanish",
-        "english": "English",
-        "languageNote": "The selection applies to this browsing session. You can change it at any time from Settings or the language selector in the header."
+        "heading": "Settings",
+        "description": "Personalize the dashboard and manage your account details.",
+        "loading": "Loading settings...",
+        "retry": "Try again",
+        "errors": {
+          "load": "Settings could not be loaded.",
+          "profileSave": "Personal information could not be saved.",
+          "preferencesSave": "Preferences could not be saved.",
+          "passwordSave": "The password could not be changed.",
+          "passwordMismatch": "The new passwords do not match.",
+          "passwordShort": "The new password must contain at least 8 characters.",
+          "passwordTooLong": "The new password exceeds the maximum allowed length of 72 bytes.",
+          "emailAlreadyUsed": "This email address is already registered by another user.",
+          "emailInvalid": "The email address format is invalid.",
+          "emailRequired": "The email address cannot be empty.",
+          "firstNameTooLong": "The first name cannot exceed 100 characters.",
+          "lastNameTooLong": "The last name cannot exceed 100 characters.",
+          "phoneTooLong": "The phone number cannot exceed 30 characters.",
+          "profileValidation": "The profile information is invalid. Check the fields and try again.",
+          "profileNotFound": "The user profile could not be found.",
+          "preferencesValidation": "The submitted preferences are invalid.",
+          "preferencesNotFound": "Your account preferences could not be retrieved.",
+          "currentPasswordIncorrect": "The current password is incorrect.",
+          "currentPasswordRequired": "You must enter your current password.",
+          "passwordRequired": "You must enter a new password.",
+          "passwordSameAsCurrent": "The new password must be different from the current one.",
+          "passwordValidation": "The new password does not meet the security requirements.",
+          "accountNotFound": "The administrator account could not be found.",
+          "sessionExpired": "Your session has expired. Please sign in again.",
+          "forbidden": "You do not have permission to perform this operation.",
+          "network": "Could not connect to the server. Check your connection and try again.",
+          "server": "An internal server error occurred. Please try again later."
+        },
+        "profile": {
+          "title": "Personal information",
+          "description": "View and update the information associated with your account.",
+          "username": "Username",
+          "role": "Account role",
+          "adminPrincipal": "Principal administrator",
+          "admin": "Administrator",
+          "firstName": "First name",
+          "firstNamePlaceholder": "Enter your first name",
+          "lastName": "Last name",
+          "lastNamePlaceholder": "Enter your last name",
+          "email": "Email address",
+          "emailPlaceholder": "email@example.com",
+          "emailUpdated": "Your email address and profile information have been updated successfully.",
+          "phone": "Contact phone",
+          "phonePlaceholder": "+34 600 000 000",
+          "save": "Save changes",
+          "saving": "Saving changes...",
+          "saved": "Your personal information has been updated successfully."
+        },
+        "preferences": {
+          "title": "Dashboard preferences",
+          "description": "Customize the appearance and language of the interface.",
+          "theme": "Appearance",
+          "themeDescription": "Choose how you want the dashboard to look.",
+          "light": "Light",
+          "dark": "Dark",
+          "system": "System",
+          "language": "Language",
+          "languageDescription": "Choose the interface language.",
+          "spanish": "Spanish",
+          "english": "English",
+          "persistence": "Your preferences are saved to your account and remembered in this browser.",
+          "save": "Save preferences",
+          "saving": "Saving preferences...",
+          "saved": "Your preferences have been updated successfully."
+        },
+        "security": {
+          "title": "Security",
+          "description": "Manage the password used to access your account.",
+          "currentPassword": "Current password",
+          "newPassword": "New password",
+          "confirmPassword": "Confirm new password",
+          "passwordHelp": "For security, you must enter your current password. After changing it, you will need to sign in again.",
+          "changePassword": "Change password",
+          "saving": "Updating password...",
+          "passwordChanged": "Your password has been changed successfully.",
+          "requiresLogin": "For security reasons, your session has been closed. Sign in using your new password.",
+          "loginAgain": "Sign in again"
+        }
       },
       "refresh": {
         "metadataTitle": "Checking session",
@@ -1182,6 +1259,135 @@
         "errorTitle": "Session renewal failed",
         "errorDescription": "The authentication service could not be reached. Check your connection and try again.",
         "retry": "Try again"
+      },
+      "openingHoursPanel": {
+        "eyebrow": "OPENING HOURS MANAGEMENT",
+        "description": "Manage the opening hours displayed on the contact page. Changes are saved for all seven days of the week.",
+        "loading": "Loading opening hours…",
+        "dayOrder": "Day {order}",
+        "closedAllDay": "Closed all day",
+        "closedDescription": "The workshop is closed on this day.",
+        "morning": "Morning shift",
+        "afternoon": "Afternoon shift",
+        "opening": "Opening time",
+        "closing": "Closing time",
+        "optional": "Optional",
+        "turnHelp": "For each shift, enter both the opening and closing times. Leave both fields empty when the shift does not apply.",
+        "confirmReload": "You have unsaved changes. Discard them and reload the opening hours?",
+        "summary": {
+          "totalDays": "Days configured",
+          "openDays": "Open days",
+          "closedDays": "Closed days"
+        },
+        "status": {
+          "unsaved": "Unsaved changes",
+          "saved": "Saved",
+          "pendingChanges": "You have changes that have not been saved yet.",
+          "noPendingChanges": "All opening hours are up to date."
+        },
+        "actions": {
+          "refresh": "Refresh",
+          "retry": "Try again",
+          "discard": "Discard changes",
+          "saving": "Saving…",
+          "save": "Save opening hours"
+        },
+        "empty": {
+          "title": "No opening hours available",
+          "description": "The API did not return any opening hours. Try reloading the data."
+        },
+        "validation": {
+          "morningPair": "For {day}, enter both morning times or leave both fields empty.",
+          "afternoonPair": "For {day}, enter both afternoon times or leave both fields empty.",
+          "morningRange": "For {day}, the morning closing time must be later than the opening time.",
+          "afternoonRange": "For {day}, the afternoon closing time must be later than the opening time.",
+          "overlap": "For {day}, the afternoon shift cannot start before the morning shift ends.",
+          "noPeriod": "For {day}, add at least one complete shift or mark the day as closed.",
+          "invalidWeek": "The API must return exactly seven different days before the opening hours can be saved.",
+          "reviewDay": "Review the opening hours for the highlighted day."
+        },
+        "errors": {
+          "invalidResponse": "The server returned an invalid opening-hours response.",
+          "saveFailed": "The opening hours could not be saved."
+        },
+        "messages": {
+          "saved": "The opening hours have been saved successfully."
+        },
+        "days": {
+          "Lunes": "Monday",
+          "Martes": "Tuesday",
+          "Miércoles": "Wednesday",
+          "Jueves": "Thursday",
+          "Viernes": "Friday",
+          "Sábado": "Saturday",
+          "Domingo": "Sunday"
+        }
+      },
+      "curriculumsPanel": {
+        "eyebrow": "CV APPLICATION MANAGEMENT",
+        "heading": "CV applications",
+        "description": "Review and manage the applications submitted through the Work with us form.",
+        "loading": "Loading applications…",
+        "refresh": "Refresh",
+        "refreshing": "Refreshing…",
+        "search": "Search applications",
+        "searchPlaceholder": "Search by name, email address or phone number…",
+        "resultsCount": "Showing {count} of {total} applications",
+        "summary": {
+          "total": "Applications received",
+          "pending": "Pending",
+          "preselected": "Preselected",
+          "favourites": "Favourites"
+        },
+        "filters": {
+          "all": "All",
+          "pending": "Pending",
+          "preselected": "Preselected",
+          "rejected": "Rejected",
+          "favorites": "Favourites",
+          "trash": "Trash"
+        },
+        "statuses": {
+          "pendiente": "Pending",
+          "preseleccionado": "Preselected",
+          "descartado": "Rejected"
+        },
+        "table": {
+          "applicant": "Applications"
+        },
+        "labels": {
+          "loadMoreHint": "Scroll down to load more applications",
+          "listUpdated": "Application list updated",
+          "loadingMore": "Loading more applications…",
+          "endOfList": "You have reached the end of the list.",
+          "readOnly": "Your account has read-only access. You cannot modify applications."
+        },
+        "empty": {
+          "trashTitle": "The trash is empty",
+          "noFavorites": "There are no favourite applications",
+          "noPending": "There are no pending applications",
+          "noPreselected": "There are no preselected applications",
+          "noRejected": "There are no rejected applications",
+          "noApplications": "No applications have been received",
+          "hint": "Try changing the filters or search term."
+        },
+        "confirm": {
+          "moveToTrash": "Move the application from {name} to the trash?",
+          "restore": "Restore the application from {name}?"
+        },
+        "messages": {
+          "statusUpdated": "The application status has been changed to {status}.",
+          "favouriteAdded": "The application has been added to favourites.",
+          "favouriteRemoved": "The application has been removed from favourites.",
+          "archived": "The application has been moved to the trash.",
+          "restored": "The application has been restored."
+        },
+        "errors": {
+          "loadFailed": "Applications could not be loaded.",
+          "statsFailed": "Application statistics could not be loaded.",
+          "actionFailed": "The operation could not be completed.",
+          "network": "Could not connect to the server. Check your connection and try again."
+        }
       }
     },
     "users": {

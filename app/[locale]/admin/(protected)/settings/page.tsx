@@ -1,7 +1,6 @@
-import AdminPlaceholderPage from "@/components/admin/dashboard/AdminPlaceholderPage";
+import AdminSettings from "@/components/admin/dashboard/AdminSettings";
+
 
 export default function AdminSettingsPage() {
-    return (
-        <AdminPlaceholderPage section="settings" />
-    );
+    return <AdminSettings />;
 }

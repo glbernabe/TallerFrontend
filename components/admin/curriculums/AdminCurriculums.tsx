@@ -8,6 +8,8 @@ import {
     useState,
 } from "react";
 
+import { useTranslations } from "next-intl";
+
 import type { AdminUser } from "../dashboard/types";
 
 import {
@@ -24,6 +26,10 @@ import type {
     CurriculumEstado,
 } from "./types";
 
+// ============================================================
+// TIPOS
+// ============================================================
+
 type CurriculumFilter =
     | "all"
     | "pending"
@@ -32,18 +38,29 @@ type CurriculumFilter =
     | "favorites"
     | "trash";
 
+interface CurriculumListResult {
+    requestKey: string;
+    items: AdminCurriculum[];
+    total: number;
+    hasMore: boolean;
+    error: string | null;
+}
+
+interface CurriculumStatsResult {
+    requestKey: number;
+    stats: AdminCurriculumStats;
+    error: string | null;
+}
+
 const PAGE_SIZE = 20;
 
-const FILTERS: {
-    id: CurriculumFilter;
-    label: string;
-}[] = [
-    { id: "all", label: "Todos" },
-    { id: "pending", label: "Pendientes" },
-    { id: "preselected", label: "Preseleccionados" },
-    { id: "rejected", label: "Descartados" },
-    { id: "favorites", label: "Favoritos" },
-    { id: "trash", label: "Papelera" },
+const FILTERS: CurriculumFilter[] = [
+    "all",
+    "pending",
+    "preselected",
+    "rejected",
+    "favorites",
+    "trash",
 ];
 
 const EMPTY_STATS: AdminCurriculumStats = {
@@ -230,17 +247,23 @@ export default function AdminCurriculums({
 }: {
     user: AdminUser;
 }) {
+    const t = useTranslations(
+        "Admin.dashboard.curriculumsPanel",
+    );
+
     const canManage =
         user.role === "admin" ||
         user.role === "admin_principal";
 
-    const [curriculums, setCurriculums] =
-        useState<AdminCurriculum[]>([]);
+    // --------------------------------------------------------
+    // ESTADOS DE DATOS
+    // --------------------------------------------------------
 
-    const [stats, setStats] =
-        useState<AdminCurriculumStats>(EMPTY_STATS);
+    const [listResult, setListResult] =
+        useState<CurriculumListResult | null>(null);
 
-    const [total, setTotal] = useState(0);
+    const [statsResult, setStatsResult] =
+        useState<CurriculumStatsResult | null>(null);
 
     const [activeFilter, setActiveFilter] =
         useState<CurriculumFilter>("all");
@@ -248,14 +271,12 @@ export default function AdminCurriculums({
     const [search, setSearch] = useState("");
     const [debouncedSearch, setDebouncedSearch] = useState("");
 
-    const [loading, setLoading] = useState(true);
-    const [loadingMore, setLoadingMore] = useState(false);
-    const [statsLoading, setStatsLoading] = useState(true);
+    const [loadingMoreKey, setLoadingMoreKey] =
+        useState<string | null>(null);
 
-    const [hasMore, setHasMore] = useState(false);
+    const [actionError, setActionError] =
+        useState<string | null>(null);
 
-    const [error, setError] = useState<string | null>(null);
-    const [statsError, setStatsError] = useState<string | null>(null);
     const [notice, setNotice] = useState<string | null>(null);
 
     const [busyId, setBusyId] = useState<number | null>(null);
@@ -265,15 +286,97 @@ export default function AdminCurriculums({
 
     const [reloadKey, setReloadKey] = useState(0);
 
+    // --------------------------------------------------------
+    // REFERENCIAS
+    // --------------------------------------------------------
+
     const nextOffsetRef = useRef(0);
+
     const inFlightRef = useRef(false);
+
     const generationRef = useRef(0);
+
     const sentinelRef = useRef<HTMLDivElement | null>(null);
+
+    // --------------------------------------------------------
+    // FILTROS
+    // --------------------------------------------------------
 
     const filters = useMemo(
         () => buildFilters(activeFilter, debouncedSearch),
         [activeFilter, debouncedSearch],
     );
+
+    // Identificador de la petición actual.
+    // Cambia al modificar los filtros o actualizar el listado.
+
+    const requestKey = useMemo(
+        () =>
+            JSON.stringify({
+                filter: activeFilter,
+                search: debouncedSearch,
+                reload: reloadKey,
+            }),
+        [activeFilter, debouncedSearch, reloadKey],
+    );
+
+    // --------------------------------------------------------
+    // RESULTADOS DE LA PETICIÓN ACTUAL
+    // --------------------------------------------------------
+
+    const currentList =
+        listResult?.requestKey === requestKey
+            ? listResult
+            : null;
+
+    const currentStats =
+        statsResult?.requestKey === reloadKey
+            ? statsResult
+            : null;
+
+    // Datos del listado actual.
+
+    const curriculums = currentList?.items ?? [];
+
+    const total = currentList?.total ?? 0;
+
+    const hasMore = currentList?.hasMore ?? false;
+
+    // Estados derivados.
+    // No necesitan setState dentro de useEffect.
+
+    const loading = currentList === null;
+
+    const loadingMore =
+        loadingMoreKey === requestKey;
+
+    const statsLoading = currentStats === null;
+
+    // Errores.
+
+    const error =
+        actionError ?? currentList?.error ?? null;
+
+    const statsError =
+        currentStats?.error ?? null;
+
+    // Estadísticas.
+
+    const stats =
+        currentStats?.stats ?? EMPTY_STATS;
+
+    // --------------------------------------------------------
+    // ETIQUETAS DE FILTROS
+    // --------------------------------------------------------
+
+    const filterLabels: Record<CurriculumFilter, string> = {
+        all: t("filters.all"),
+        pending: t("filters.pending"),
+        preselected: t("filters.preselected"),
+        rejected: t("filters.rejected"),
+        favorites: t("filters.favorites"),
+        trash: t("filters.trash"),
+    };
 
     // --------------------------------------------------------
     // DEBOUNCE DE BÚSQUEDA
@@ -296,6 +399,7 @@ export default function AdminCurriculums({
             offset: number,
             append: boolean,
             generation: number,
+            currentRequestKey: string,
             signal: AbortSignal,
         ) => {
             if (append && inFlightRef.current) {
@@ -304,10 +408,12 @@ export default function AdminCurriculums({
 
             inFlightRef.current = true;
 
+            // Esta petición corresponde a una carga adicional.
+            // Se ejecuta desde la interacción del observador,
+            // no directamente desde el cuerpo del efecto.
+
             if (append) {
-                setLoadingMore(true);
-            } else {
-                setLoading(true);
+                setLoadingMoreKey(currentRequestKey);
             }
 
             try {
@@ -320,6 +426,8 @@ export default function AdminCurriculums({
                         signal,
                     );
 
+                // Ignorar respuestas de peticiones antiguas.
+
                 if (
                     signal.aborted ||
                     generation !== generationRef.current
@@ -327,20 +435,43 @@ export default function AdminCurriculums({
                     return;
                 }
 
-                setCurriculums((current) =>
-                    append
-                        ? [...current, ...result.items]
-                        : result.items,
-                );
+                if (append) {
+                    // Añadir los resultados a la página actual.
 
-                setTotal(result.total);
+                    setListResult((current) => {
+                        if (
+                            !current ||
+                            current.requestKey !== currentRequestKey
+                        ) {
+                            return current;
+                        }
+
+                        return {
+                            ...current,
+                            items: [
+                                ...current.items,
+                                ...result.items,
+                            ],
+                            total: result.total,
+                            hasMore: result.has_more,
+                            error: null,
+                        };
+                    });
+                } else {
+                    // Sustituir el listado completo.
+
+                    setListResult({
+                        requestKey: currentRequestKey,
+                        items: result.items,
+                        total: result.total,
+                        hasMore: result.has_more,
+                        error: null,
+                    });
+                }
 
                 nextOffsetRef.current =
                     offset + result.items.length;
-
-                setHasMore(result.has_more);
-                setError(null);
-            } catch (cause) {
+            } catch {
                 if (
                     signal.aborted ||
                     generation !== generationRef.current
@@ -348,28 +479,49 @@ export default function AdminCurriculums({
                     return;
                 }
 
-                setError(
-                    cause instanceof Error
-                        ? cause.message
-                        : "No se pudieron cargar los currículums.",
-                );
+                const errorMessage = t("errors.loadFailed");
+
+                setListResult((current) => {
+                    // Si falla una página adicional,
+                    // conservamos los resultados ya cargados.
+
+                    if (
+                        append &&
+                        current?.requestKey === currentRequestKey
+                    ) {
+                        return {
+                            ...current,
+                            error: errorMessage,
+                        };
+                    }
+
+                    return {
+                        requestKey: currentRequestKey,
+                        items: [],
+                        total: 0,
+                        hasMore: false,
+                        error: errorMessage,
+                    };
+                });
             } finally {
                 if (generation === generationRef.current) {
                     inFlightRef.current = false;
 
                     if (append) {
-                        setLoadingMore(false);
-                    } else {
-                        setLoading(false);
+                        setLoadingMoreKey((current) =>
+                            current === currentRequestKey
+                                ? null
+                                : current,
+                        );
                     }
                 }
             }
         },
-        [filters],
+        [filters, t],
     );
 
     // --------------------------------------------------------
-    // REINICIAR LISTADO AL CAMBIAR FILTROS
+    // CARGA INICIAL Y CAMBIO DE FILTROS
     // --------------------------------------------------------
 
     useEffect(() => {
@@ -378,25 +530,24 @@ export default function AdminCurriculums({
         const generation = ++generationRef.current;
 
         inFlightRef.current = false;
+
         nextOffsetRef.current = 0;
 
-        setCurriculums([]);
-        setTotal(0);
-        setHasMore(false);
-        setLoadingMore(false);
-        setError(null);
+        // No hacemos setState aquí.
+        // El estado loading se deriva de currentList.
 
         void fetchPage(
             0,
             false,
             generation,
+            requestKey,
             controller.signal,
         );
 
         return () => {
             controller.abort();
         };
-    }, [fetchPage, reloadKey]);
+    }, [fetchPage, requestKey]);
 
     // --------------------------------------------------------
     // ESTADÍSTICAS: CASO DE USO
@@ -406,9 +557,6 @@ export default function AdminCurriculums({
         const controller = new AbortController();
 
         async function loadStats() {
-            setStatsLoading(true);
-            setStatsError(null);
-
             try {
                 const result =
                     await adminCurriculumDependencies.stats.execute(
@@ -419,28 +567,31 @@ export default function AdminCurriculums({
                     return;
                 }
 
-                setStats(result);
-            } catch (cause) {
+                setStatsResult({
+                    requestKey: reloadKey,
+                    stats: result,
+                    error: null,
+                });
+            } catch {
                 if (controller.signal.aborted) {
                     return;
                 }
 
-                setStatsError(
-                    cause instanceof Error
-                        ? cause.message
-                        : "No se pudieron cargar las estadísticas.",
-                );
-            } finally {
-                if (!controller.signal.aborted) {
-                    setStatsLoading(false);
-                }
+                setStatsResult({
+                    requestKey: reloadKey,
+                    stats: EMPTY_STATS,
+                    error: t("errors.statsFailed"),
+                });
             }
         }
+
+        // No hacemos setState antes de iniciar la petición.
+        // statsLoading se deriva de currentStats.
 
         void loadStats();
 
         return () => controller.abort();
-    }, [reloadKey]);
+    }, [reloadKey, t]);
 
     // --------------------------------------------------------
     // CARGA DE MÁS CANDIDATURAS
@@ -462,6 +613,7 @@ export default function AdminCurriculums({
             nextOffsetRef.current,
             true,
             generationRef.current,
+            requestKey,
             controller.signal,
         );
     }, [
@@ -469,7 +621,12 @@ export default function AdminCurriculums({
         hasMore,
         loading,
         loadingMore,
+        requestKey,
     ]);
+
+    // --------------------------------------------------------
+    // OBSERVADOR DE CARGA INFINITA
+    // --------------------------------------------------------
 
     useEffect(() => {
         const sentinel = sentinelRef.current;
@@ -518,39 +675,55 @@ export default function AdminCurriculums({
         }
 
         setBusyId(curriculum.id);
-        setError(null);
+        setActionError(null);
         setNotice(null);
 
         try {
             await operation();
 
             setNotice(successMessage);
+
+            // Fuerza una nueva carga del listado y las estadísticas.
+
             setReloadKey((value) => value + 1);
 
             if (selectedCurriculum?.id === curriculum.id) {
                 setSelectedCurriculum(null);
             }
-        } catch (cause) {
-            setError(
-                cause instanceof Error
-                    ? cause.message
-                    : "No se pudo completar la operación.",
-            );
+        } catch {
+            setActionError(t("errors.actionFailed"));
         } finally {
             setBusyId(null);
         }
     }
 
+    // --------------------------------------------------------
+    // TRADUCCIÓN DE ESTADOS
+    // --------------------------------------------------------
+
+    function getStatusTranslation(
+        estado: CurriculumEstado,
+    ): string {
+        switch (estado) {
+            case "pendiente":
+                return t("statuses.pendiente");
+
+            case "preseleccionado":
+                return t("statuses.preseleccionado");
+
+            case "descartado":
+                return t("statuses.descartado");
+        }
+    }
+
+    // --------------------------------------------------------
+    // CAMBIAR ESTADO DE CANDIDATURA
+    // --------------------------------------------------------
+
     function changeStatus(
         curriculum: AdminCurriculum,
         estado: CurriculumEstado,
     ) {
-        const labels: Record<CurriculumEstado, string> = {
-            pendiente: "pendiente",
-            preseleccionado: "preseleccionado",
-            descartado: "descartado",
-        };
-
         void performAction(
             curriculum,
             () =>
@@ -558,9 +731,15 @@ export default function AdminCurriculums({
                     curriculum.id,
                     estado,
                 ),
-            `Candidatura marcada como ${labels[estado]}.`,
+            t("messages.statusUpdated", {
+                status: getStatusTranslation(estado),
+            }),
         );
     }
+
+    // --------------------------------------------------------
+    // FAVORITOS
+    // --------------------------------------------------------
 
     function toggleFavorite(curriculum: AdminCurriculum) {
         const nextValue = !curriculum.favorito;
@@ -573,14 +752,20 @@ export default function AdminCurriculums({
                     nextValue,
                 ),
             nextValue
-                ? "Candidatura añadida a favoritos."
-                : "Candidatura retirada de favoritos.",
+                ? t("messages.favouriteAdded")
+                : t("messages.favouriteRemoved"),
         );
     }
 
+    // --------------------------------------------------------
+    // ENVIAR A LA PAPELERA
+    // --------------------------------------------------------
+
     function archiveCurriculum(curriculum: AdminCurriculum) {
         const confirmed = window.confirm(
-            `¿Quieres enviar a la papelera el currículum de ${curriculum.nombre}? Podrás restaurarlo después.`,
+            t("confirm.moveToTrash", {
+                name: curriculum.nombre,
+            }),
         );
 
         if (!confirmed) {
@@ -593,18 +778,32 @@ export default function AdminCurriculums({
                 adminCurriculumDependencies.archive.execute(
                     curriculum.id,
                 ),
-            "Candidatura enviada a la papelera.",
+            t("messages.archived"),
         );
     }
 
+    // --------------------------------------------------------
+    // RESTAURAR CANDIDATURA
+    // --------------------------------------------------------
+
     function restoreCurriculum(curriculum: AdminCurriculum) {
+        const confirmed = window.confirm(
+            t("confirm.restore", {
+                name: curriculum.nombre,
+            }),
+        );
+
+        if (!confirmed) {
+            return;
+        }
+
         void performAction(
             curriculum,
             () =>
                 adminCurriculumDependencies.restore.execute(
                     curriculum.id,
                 ),
-            "Candidatura restaurada correctamente.",
+            t("messages.restored"),
         );
     }
 
@@ -614,43 +813,66 @@ export default function AdminCurriculums({
 
     const statisticCards = [
         {
-            label: "Total de currículums",
+            label: t("summary.total"),
             value: stats.total,
-            description: "Candidaturas recibidas",
+            description: t("description"),
             icon: "file" as const,
         },
         {
-            label: "Pendientes",
+            label: t("summary.pending"),
             value: stats.pendientes,
-            description: "Pendientes de revisar",
+            description: t("summary.pending"),
             icon: "clock" as const,
         },
         {
-            label: "Preseleccionados",
+            label: t("summary.preselected"),
             value: stats.preseleccionados,
-            description: "Candidatos de interés",
+            description: t("summary.preselected"),
             icon: "check" as const,
         },
         {
-            label: "Favoritos",
+            label: t("summary.favourites"),
             value: stats.favoritos,
-            description: "Candidaturas destacadas",
+            description: t("summary.favourites"),
             icon: "star" as const,
         },
     ];
 
-    const emptyMessage =
-        activeFilter === "trash"
-            ? "La papelera está vacía"
-            : activeFilter === "favorites"
-              ? "Todavía no hay favoritos"
-              : activeFilter === "pending"
-                ? "No hay candidaturas pendientes"
-                : activeFilter === "preselected"
-                  ? "No hay candidatos preseleccionados"
-                  : activeFilter === "rejected"
-                    ? "No hay candidaturas descartadas"
-                    : "Todavía no hay currículums";
+    // --------------------------------------------------------
+    // MENSAJES DE LISTADO VACÍO
+    // --------------------------------------------------------
+
+    function getEmptyMessage(): string {
+        switch (activeFilter) {
+            case "trash":
+                return t("empty.trashTitle");
+
+            case "favorites":
+                return t("empty.noFavorites");
+
+            case "pending":
+                return t("empty.noPending");
+
+            case "preselected":
+                return t("empty.noPreselected");
+
+            case "rejected":
+                return t("empty.noRejected");
+
+            default:
+                return t("empty.noApplications");
+        }
+    }
+
+    // --------------------------------------------------------
+    // ACTUALIZAR LISTADO
+    // --------------------------------------------------------
+
+    function refreshList() {
+        setActionError(null);
+        setNotice(null);
+        setReloadKey((value) => value + 1);
+    }
 
     // --------------------------------------------------------
     // RENDERIZADO
@@ -663,22 +885,22 @@ export default function AdminCurriculums({
 
             <div className="flex flex-col gap-3 border border-[#e2e5e9] bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
                 <div>
-                    <p className="text-sm font-semibold text-[#202328]">
-                        Gestión de currículums
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#0078d6]">
+                        {t("eyebrow")}
                     </p>
 
+                    <h1 className="mt-1 text-sm font-semibold text-[#202328]">
+                        {t("heading")}
+                    </h1>
+
                     <p className="mt-1 max-w-2xl text-xs leading-5 text-[#737b85]">
-                        Revisa las candidaturas, consulta los documentos
-                        PDF y organiza los candidatos según su estado
-                        de selección.
+                        {t("description")}
                     </p>
                 </div>
 
                 <button
                     type="button"
-                    onClick={() =>
-                        setReloadKey((value) => value + 1)
-                    }
+                    onClick={refreshList}
                     disabled={loading || statsLoading}
                     className="
                         inline-flex
@@ -701,7 +923,10 @@ export default function AdminCurriculums({
                     "
                 >
                     <RefreshIcon />
-                    Actualizar
+
+                    {loading || statsLoading
+                        ? t("refreshing")
+                        : t("refresh")}
                 </button>
             </div>
 
@@ -728,7 +953,7 @@ export default function AdminCurriculums({
                     role="alert"
                     className="border border-[#f0c7c7] bg-[#fff7f7] px-4 py-3 text-xs text-[#9b2929]"
                 >
-                    No se pudieron cargar las estadísticas: {statsError}
+                    {statsError}
                 </div>
             )}
 
@@ -737,16 +962,17 @@ export default function AdminCurriculums({
             <div className="space-y-4 border border-[#e2e5e9] bg-white p-4">
                 <label className="relative block">
                     <span className="sr-only">
-                        Buscar currículums
+                        {t("search")}
                     </span>
 
                     <input
                         type="search"
                         value={search}
-                        onChange={(event) =>
-                            setSearch(event.target.value)
-                        }
-                        placeholder="Buscar por nombre, correo electrónico o teléfono..."
+                        onChange={(event) => {
+                            setActionError(null);
+                            setSearch(event.target.value);
+                        }}
+                        placeholder={t("searchPlaceholder")}
                         className="
                             min-h-11
                             w-full
@@ -764,13 +990,15 @@ export default function AdminCurriculums({
                         "
                     />
 
-                    <span className="
-                        pointer-events-none
-                        absolute
-                        left-3
-                        top-3.5
-                        text-[#8a929b]
-                    ">
+                    <span
+                        className="
+                            pointer-events-none
+                            absolute
+                            left-3
+                            top-3.5
+                            text-[#8a929b]
+                        "
+                    >
                         <SearchIcon />
                     </span>
                 </label>
@@ -778,15 +1006,17 @@ export default function AdminCurriculums({
                 <div className="flex flex-wrap items-center gap-2">
                     {FILTERS.map((filter) => {
                         const active =
-                            activeFilter === filter.id;
+                            activeFilter === filter;
 
                         return (
                             <button
-                                key={filter.id}
+                                key={filter}
                                 type="button"
-                                onClick={() =>
-                                    setActiveFilter(filter.id)
-                                }
+                                onClick={() => {
+                                    setActionError(null);
+                                    setNotice(null);
+                                    setActiveFilter(filter);
+                                }}
                                 aria-pressed={active}
                                 className={`
                                     inline-flex
@@ -807,7 +1037,7 @@ export default function AdminCurriculums({
                                     }
                                 `}
                             >
-                                {filter.label}
+                                {filterLabels[filter]}
                             </button>
                         );
                     })}
@@ -840,58 +1070,60 @@ export default function AdminCurriculums({
                 <div className="flex flex-col gap-2 border-b border-[#e9ecef] px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
                     <div>
                         <h2 className="text-sm font-semibold text-[#202328]">
-                            Candidaturas recibidas
+                            {t("table.applicant")}
                         </h2>
 
                         <p className="mt-1 text-xs text-[#858d96]">
                             {loading
-                                ? "Cargando candidaturas…"
-                                : `${curriculums.length} de ${total} candidaturas`}
+                                ? t("loading")
+                                : t("resultsCount", {
+                                      count: curriculums.length,
+                                      total,
+                                  })}
                         </p>
                     </div>
 
                     {!loading && (
                         <span className="text-[10px] font-medium text-[#9299a1]">
                             {hasMore
-                                ? "Desplázate para cargar más"
-                                : "Listado actualizado"}
+                                ? t("labels.loadMoreHint")
+                                : t("labels.listUpdated")}
                         </span>
                     )}
                 </div>
 
                 {loading && curriculums.length === 0 ? (
                     <div className="px-5 py-16 text-center">
-                        <div className="
-                            mx-auto
-                            h-7
-                            w-7
-                            animate-spin
-                            rounded-full
-                            border-2
-                            border-[#e2e5e9]
-                            border-t-[#0078d6]
-                        " />
+                        <div
+                            className="
+                                mx-auto
+                                h-7
+                                w-7
+                                animate-spin
+                                rounded-full
+                                border-2
+                                border-[#e2e5e9]
+                                border-t-[#0078d6]
+                            "
+                        />
 
                         <p className="mt-4 text-xs text-[#737b85]">
-                            Cargando currículums…
+                            {t("loading")}
                         </p>
                     </div>
                 ) : error && curriculums.length === 0 ? (
                     <div className="px-5 py-14 text-center">
                         <h3 className="text-sm font-semibold text-[#202328]">
-                            No se ha podido cargar el listado
+                            {t("errors.loadFailed")}
                         </h3>
 
                         <p className="mt-2 text-xs text-[#737b85]">
-                            Comprueba la conexión con FastAPI y que tu
-                            sesión siga activa.
+                            {t("errors.network")}
                         </p>
 
                         <button
                             type="button"
-                            onClick={() =>
-                                setReloadKey((value) => value + 1)
-                            }
+                            onClick={refreshList}
                             className="
                                 mt-5
                                 min-h-10
@@ -903,23 +1135,25 @@ export default function AdminCurriculums({
                                 hover:bg-[#0078d6]
                             "
                         >
-                            Reintentar
+                            {t("refresh")}
                         </button>
                     </div>
                 ) : curriculums.length === 0 ? (
                     <div className="px-5 py-16 text-center">
-                        <div className="
-                            mx-auto
-                            flex
-                            h-14
-                            w-14
-                            items-center
-                            justify-center
-                            border
-                            border-[#e4e7ea]
-                            bg-[#f7f8f9]
-                            text-[#737b85]
-                        ">
+                        <div
+                            className="
+                                mx-auto
+                                flex
+                                h-14
+                                w-14
+                                items-center
+                                justify-center
+                                border
+                                border-[#e4e7ea]
+                                bg-[#f7f8f9]
+                                text-[#737b85]
+                            "
+                        >
                             <svg
                                 viewBox="0 0 24 24"
                                 fill="none"
@@ -936,11 +1170,11 @@ export default function AdminCurriculums({
                         </div>
 
                         <h3 className="mt-4 text-sm font-semibold text-[#202328]">
-                            {emptyMessage}
+                            {getEmptyMessage()}
                         </h3>
 
                         <p className="mt-2 text-xs text-[#737b85]">
-                            Prueba a modificar los filtros o la búsqueda.
+                            {t("empty.hint")}
                         </p>
                     </div>
                 ) : (
@@ -978,7 +1212,7 @@ export default function AdminCurriculums({
                             >
                                 {loadingMore && (
                                     <span className="text-xs text-[#858d96]">
-                                        Cargando más candidaturas…
+                                        {t("labels.loadingMore")}
                                     </span>
                                 )}
                             </div>
@@ -986,18 +1220,18 @@ export default function AdminCurriculums({
 
                         {!hasMore && curriculums.length > 0 && (
                             <p className="pt-6 text-center text-[10px] text-[#9299a1]">
-                                Has llegado al final del listado.
+                                {t("labels.endOfList")}
                             </p>
                         )}
                     </div>
                 )}
             </div>
 
+            {/* PERMISOS DE CONSULTA */}
+
             {!canManage && (
                 <p className="text-xs leading-5 text-[#9299a1]">
-                    Tu perfil dispone de permisos de consulta. Las
-                    acciones de clasificación, favoritos y papelera
-                    están reservadas a los administradores.
+                    {t("labels.readOnly")}
                 </p>
             )}
 

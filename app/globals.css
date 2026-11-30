@@ -143,3 +143,366 @@ body {
 .animate-language-dropdown {
     animation: language-dropdown 160ms ease-out;
 }
+
+/* ============================================================
+   ADMINISTRATION THEMES
+   Área exclusiva del panel de administración
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   PALETA CLARA
+   ------------------------------------------------------------ */
+
+[data-admin-area] {
+    --admin-page-bg: #f5f6f7;
+
+    --admin-surface: #ffffff;
+    --admin-surface-muted: #f7f8f9;
+    --admin-surface-soft: #fafbfc;
+
+    --admin-text-primary: #17191d;
+    --admin-text-strong: #202328;
+    --admin-text-body: #454d56;
+    --admin-text-muted: #737b85;
+    --admin-text-subtle: #9299a1;
+
+    --admin-border: #e2e5e9;
+    --admin-border-soft: #edf0f2;
+
+    --admin-input-bg: #ffffff;
+    --admin-input-disabled: #f5f6f7;
+
+    --admin-dark-button: #17191d;
+
+    --admin-blue: #0078d6;
+    --admin-blue-soft: #f1f8fe;
+
+    --admin-danger-bg: #fff7f7;
+    --admin-danger-border: #f0c7c7;
+    --admin-danger-text: #9b2929;
+
+    --admin-success-bg: #f5fbf6;
+    --admin-success-border: #cfe4d6;
+    --admin-success-text: #28653a;
+
+    color-scheme: light;
+    background-color: var(--admin-page-bg);
+    color: var(--admin-text-primary);
+
+    min-height: 100vh;
+    transition:
+        background-color 180ms ease,
+        color 180ms ease;
+}
+
+/* ------------------------------------------------------------
+   PALETA OSCURA
+   ------------------------------------------------------------ */
+
+[data-admin-area][data-admin-theme="dark"] {
+    --admin-page-bg: #101418;
+
+    --admin-surface: #1b2229;
+    --admin-surface-muted: #222b34;
+    --admin-surface-soft: #202831;
+
+    --admin-text-primary: #f3f5f7;
+    --admin-text-strong: #edf1f5;
+    --admin-text-body: #cbd3dc;
+    --admin-text-muted: #aeb8c3;
+    --admin-text-subtle: #8e99a5;
+
+    --admin-border: #35414d;
+    --admin-border-soft: #2b3540;
+
+    --admin-input-bg: #151c23;
+    --admin-input-disabled: #252e38;
+
+    --admin-dark-button: #34414e;
+
+    --admin-blue: #0078d6;
+    --admin-blue-soft: #102b40;
+
+    --admin-danger-bg: #3a2022;
+    --admin-danger-border: #62373a;
+    --admin-danger-text: #ffaaaa;
+
+    --admin-success-bg: #1b3525;
+    --admin-success-border: #315a3f;
+    --admin-success-text: #9adeab;
+
+    color-scheme: dark;
+}
+
+/* ------------------------------------------------------------
+   TEMA DEL SISTEMA
+   ------------------------------------------------------------ */
+
+@media (prefers-color-scheme: dark) {
+    [data-admin-area][data-admin-theme="system"] {
+        --admin-page-bg: #101418;
+
+        --admin-surface: #1b2229;
+        --admin-surface-muted: #222b34;
+        --admin-surface-soft: #202831;
+
+        --admin-text-primary: #f3f5f7;
+        --admin-text-strong: #edf1f5;
+        --admin-text-body: #cbd3dc;
+        --admin-text-muted: #aeb8c3;
+        --admin-text-subtle: #8e99a5;
+
+        --admin-border: #35414d;
+        --admin-border-soft: #2b3540;
+
+        --admin-input-bg: #151c23;
+        --admin-input-disabled: #252e38;
+
+        --admin-dark-button: #34414e;
+
+        --admin-blue: #0078d6;
+        --admin-blue-soft: #102b40;
+
+        --admin-danger-bg: #3a2022;
+        --admin-danger-border: #62373a;
+        --admin-danger-text: #ffaaaa;
+
+        --admin-success-bg: #1b3525;
+        --admin-success-border: #315a3f;
+        --admin-success-text: #9adeab;
+
+        color-scheme: dark;
+    }
+}
+
+/* ============================================================
+   FONDOS
+   ============================================================ */
+
+/* Superficies principales */
+
+[data-admin-area] [class~="bg-white"] {
+    background-color: var(--admin-surface) !important;
+}
+
+/* Fondo general */
+
+[data-admin-area] [class~="bg-[#f5f6f7]"],
+[data-admin-area] [class~="bg-[#f1f3f5]"] {
+    background-color: var(--admin-page-bg) !important;
+}
+
+/* Superficies secundarias */
+
+[data-admin-area] [class~="bg-[#f7f8f9]"],
+[data-admin-area] [class~="bg-[#f8f9fa]"],
+[data-admin-area] [class~="bg-[#fafbfc]"],
+[data-admin-area] [class~="bg-[#fbfcfd]"],
+[data-admin-area] [class~="bg-[#f0f3f6]"],
+[data-admin-area] [class~="bg-[#edf1f5]"],
+[data-admin-area] [class~="bg-[#f0f2f4]"] {
+    background-color: var(--admin-surface-muted) !important;
+}
+
+/* Superficies azules suaves */
+
+[data-admin-area] [class~="bg-[#edf4fa]"],
+[data-admin-area] [class~="bg-[#f1f8fe]"],
+[data-admin-area] [class~="bg-[#e8f3fc]"] {
+    background-color: var(--admin-blue-soft) !important;
+}
+
+/* Botones y elementos oscuros */
+
+[data-admin-area] [class~="bg-[#17191d]"] {
+    background-color: var(--admin-dark-button) !important;
+}
+
+/* Mensajes de error */
+
+[data-admin-area] [class~="bg-[#fff7f7]"] {
+    background-color: var(--admin-danger-bg) !important;
+}
+
+/* Mensajes de éxito */
+
+[data-admin-area] [class~="bg-[#f5fbf6]"] {
+    background-color: var(--admin-success-bg) !important;
+}
+
+[data-admin-area] [class~="bg-[#e5f3e9]"] {
+    background-color: color-mix(
+        in srgb,
+        var(--admin-success-bg) 80%,
+        var(--admin-success-border)
+    ) !important;
+}
+
+/* ============================================================
+   TEXTOS
+   ============================================================ */
+
+/* Texto principal */
+
+[data-admin-area] [class~="text-[#17191d]"],
+[data-admin-area] [class~="text-[#202328]"],
+[data-admin-area] [class~="text-[#24282d]"],
+[data-admin-area] [class~="text-[#252a30]"] {
+    color: var(--admin-text-strong) !important;
+}
+
+/* Texto secundario */
+
+[data-admin-area] [class~="text-[#343a40]"],
+[data-admin-area] [class~="text-[#414852]"],
+[data-admin-area] [class~="text-[#454d56]"],
+[data-admin-area] [class~="text-[#4c5662]"],
+[data-admin-area] [class~="text-[#59636e]"],
+[data-admin-area] [class~="text-[#626a73]"],
+[data-admin-area] [class~="text-[#646d77]"],
+[data-admin-area] [class~="text-[#69727d]"] {
+    color: var(--admin-text-body) !important;
+}
+
+/* Texto auxiliar */
+
+[data-admin-area] [class~="text-[#717982]"],
+[data-admin-area] [class~="text-[#737b85]"] {
+    color: var(--admin-text-muted) !important;
+}
+
+/* Texto atenuado */
+
+[data-admin-area] [class~="text-[#858d96]"],
+[data-admin-area] [class~="text-[#8b929b]"],
+[data-admin-area] [class~="text-[#9299a1]"],
+[data-admin-area] [class~="text-[#9aa1a9]"],
+[data-admin-area] [class~="text-[#a0a6ae]"] {
+    color: var(--admin-text-subtle) !important;
+}
+
+/* ============================================================
+   BORDES
+   ============================================================ */
+
+[data-admin-area] [class~="border-[#e2e5e9]"],
+[data-admin-area] [class~="border-[#e0e4e8]"],
+[data-admin-area] [class~="border-[#dfe3e7]"],
+[data-admin-area] [class~="border-[#e4e7ea]"],
+[data-admin-area] [class~="border-[#e8ebee]"],
+[data-admin-area] [class~="border-[#edf0f2]"],
+[data-admin-area] [class~="border-[#dce3e9]"] {
+    border-color: var(--admin-border) !important;
+}
+
+/* Borde azul corporativo: no se altera */
+
+[data-admin-area] [class~="border-[#0078d6]"] {
+    border-color: #0078d6 !important;
+}
+
+/* ============================================================
+   MENSAJES DE ESTADO
+   ============================================================ */
+
+[data-admin-area] [class~="border-[#f0c7c7]"] {
+    border-color: var(--admin-danger-border) !important;
+}
+
+[data-admin-area] [class~="text-[#9b2929]"] {
+    color: var(--admin-danger-text) !important;
+}
+
+[data-admin-area] [class~="border-[#cfe4d6]"] {
+    border-color: var(--admin-success-border) !important;
+}
+
+[data-admin-area] [class~="text-[#28653a]"] {
+    color: var(--admin-success-text) !important;
+}
+
+[data-admin-area] [class~="text-[#52735b]"] {
+    color: var(--admin-text-muted) !important;
+}
+
+/* ============================================================
+   CAMPOS DE FORMULARIO
+   ============================================================ */
+
+[data-admin-area] input,
+[data-admin-area] select,
+[data-admin-area] textarea {
+    color: var(--admin-text-strong);
+    border-color: var(--admin-border);
+}
+
+[data-admin-area] input:not([type="checkbox"]):not([type="radio"]),
+[data-admin-area] select,
+[data-admin-area] textarea {
+    background-color: var(--admin-input-bg);
+}
+
+[data-admin-area] input::placeholder,
+[data-admin-area] textarea::placeholder {
+    color: var(--admin-text-subtle);
+    opacity: 1;
+}
+
+[data-admin-area] input:disabled,
+[data-admin-area] select:disabled,
+[data-admin-area] textarea:disabled {
+    background-color: var(--admin-input-disabled) !important;
+    color: var(--admin-text-muted) !important;
+    cursor: not-allowed;
+}
+
+[data-admin-area] select option {
+    background-color: var(--admin-surface);
+    color: var(--admin-text-primary);
+}
+
+/* ============================================================
+   ESTADOS HOVER
+   ============================================================ */
+
+[data-admin-area] [class~="hover:bg-[#f0f2f4]"]:hover {
+    background-color: var(--admin-surface-muted) !important;
+}
+
+[data-admin-area] .group:hover [class~="group-hover:bg-[#e8f3fc]"] {
+    background-color: var(--admin-blue-soft) !important;
+}
+
+/* ============================================================
+   TABLAS Y SEPARADORES
+   ============================================================ */
+
+[data-admin-area] [class~="divide-[#edf0f2]"] > :not([hidden]) ~ :not([hidden]) {
+    border-color: var(--admin-border-soft);
+}
+
+/* ============================================================
+   SCROLLBAR DEL ÁREA ADMINISTRATIVA
+   ============================================================ */
+
+[data-admin-area] * {
+    scrollbar-color: var(--admin-border) transparent;
+}
+
+[data-admin-area] *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+[data-admin-area] *::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+[data-admin-area] *::-webkit-scrollbar-thumb {
+    background-color: var(--admin-border);
+    border-radius: 20px;
+}
+
+[data-admin-area] *::-webkit-scrollbar-thumb:hover {
+    background-color: var(--admin-text-subtle);
+}

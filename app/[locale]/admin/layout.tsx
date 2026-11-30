@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
+import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { getLocale } from "next-intl/server";
 
@@ -19,6 +20,16 @@ type AdminLayoutProps = {
     children: ReactNode;
 };
 
+type AdminTheme = "light" | "dark" | "system";
+
+function isAdminTheme(value: string | undefined): value is AdminTheme {
+    return (
+        value === "light" ||
+        value === "dark" ||
+        value === "system"
+    );
+}
+
 export default async function AdminLayout({
     children,
 }: AdminLayoutProps) {
@@ -28,10 +39,19 @@ export default async function AdminLayout({
         redirect("/es/admin/login");
     }
 
+    const cookieStore = await cookies();
+
+    const savedTheme = cookieStore.get("admin_theme")?.value;
+
+    const theme: AdminTheme = isAdminTheme(savedTheme)
+        ? savedTheme
+        : "system";
+
     return (
         <div
             data-admin-area
-            className="min-h-screen bg-[#080808] text-white antialiased"
+            data-admin-theme={theme}
+            className="admin-theme-root min-h-screen antialiased"
         >
             {children}
         </div>
