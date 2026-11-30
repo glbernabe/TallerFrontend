@@ -1,5 +1,5 @@
 import type { OpeningHour } from "../../domain/OpeningHour";
-import type { OpeningHourRepository } from "../ports/OpeningHourRepository";
+import type { OpeningHourRepository } from "../ports/OpeningHoursRepository";
 
 export class GetOpeningHours {
     constructor(

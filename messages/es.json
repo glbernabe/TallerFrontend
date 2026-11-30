@@ -806,7 +806,7 @@
       "description": "Ha ocurrido un problema al obtener la información de nuestro equipo. Puedes intentarlo de nuevo."
     }
   },
-  "Admin": {
+"Admin": {
     "login": {
       "metadataTitle": "Acceso al panel",
       "eyebrow": "ÁREA PRIVADA",
@@ -820,17 +820,17 @@
       "hidePassword": "Ocultar contraseña",
       "submit": "Iniciar sesión",
       "languageLabel": "Idioma",
-      "restrictedAccess": "Acceso reservado exclusivamente al personal autorizado.",
+      "restrictedAccess": "El acceso está restringido exclusivamente al personal autorizado.",
       "footer": "Auto-Talleres Orihuela · Administración",
-      "backToWebsite": "Volver a la página web",
-      "notConnectedNotice": "El formulario todavía no está conectado al sistema de autenticación. No se ha enviado ninguna credencial.",
-      "invalidCredentials": "El correo electrónico o la contraseña no son correctos.",
+      "backToWebsite": "Volver a la web",
+      "notConnectedNotice": "El formulario todavía no está conectado al sistema de autenticación. No se han enviado credenciales.",
+      "invalidCredentials": "El correo electrónico o la contraseña son incorrectos.",
       "loginError": "No se ha podido iniciar sesión. Inténtalo de nuevo.",
       "submitting": "Iniciando sesión..."
     },
     "dashboard": {
       "metadataTitle": "Panel de administración",
-      "metadataDescription": "Panel de gestión interna de Auto-Talleres Orihuela S.L.",
+      "metadataDescription": "Panel interno de gestión de Auto-Talleres Orihuela S.L.",
       "metadataBrandSuffix": "Administración | Auto-Talleres Orihuela S.L.",
       "userFallback": "Usuario",
       "footer": {
@@ -848,26 +848,25 @@
         "ariaLabel": "Navegación del panel de administración",
         "groups": {
           "general": "GENERAL",
-          "website": "CONTENIDO WEB",
+          "website": "CONTENIDO DE LA WEB",
           "team": "CONTACTOS Y EQUIPO",
           "administration": "ADMINISTRACIÓN",
           "customerService": "ATENCIÓN AL CLIENTE"
         },
-        "overview": "Resumen",
+        "overview": "Vista general",
         "news": "Noticias",
         "media": "Archivos multimedia",
-        "openingHours": "Horarios",
+        "openingHours": "Horarios de apertura",
         "contactDirectory": "Contactos y trabajadores",
         "enquiries": "Consultas de clientes",
-        "curriculums": "Currículums",
+        "curriculums": "Candidaturas",
         "users": "Usuarios del panel",
         "settings": "Configuración",
-        "backToWebsite": "Volver a la página web"
+        "backToWebsite": "Volver a la web"
       },
       "roles": {
         "adminPrincipal": "Administrador principal",
-        "admin": "Administrador",
-        "readOnly": "Acceso de consulta"
+        "admin": "Administrador"
       },
       "actions": {
         "openMenu": "Abrir menú de navegación",
@@ -880,110 +879,110 @@
         "internalAccess": "Acceso interno",
         "logout": "Cerrar sesión",
         "loggingOut": "Cerrando sesión…",
-        "logoutError": "No se ha podido cerrar la sesión. Comprueba la conexión e inténtalo de nuevo.",
-        "switchLanguage": "Cambiar idioma a {language}"
+        "logoutError": "No se ha podido cerrar la sesión. Comprueba tu conexión e inténtalo de nuevo.",
+        "switchLanguage": "Cambiar el idioma a {language}"
       },
       "sections": {
         "overview": {
-          "title": "Resumen general",
-          "description": "Vista general de la actividad y del contenido de la página web."
+          "title": "Vista general",
+          "description": "Resumen general de la actividad y del contenido de la página web."
         },
         "news": {
           "title": "Noticias",
-          "description": "Crea, edita y administra las noticias que aparecen en la página web."
+          "description": "Crea, edita y administra las noticias que se muestran en la página web."
         },
         "media": {
           "title": "Archivos multimedia",
-          "description": "Administra imágenes, documentos y otros archivos utilizados en la web."
+          "description": "Administra las imágenes, documentos y otros archivos utilizados en la página web."
         },
         "openingHours": {
           "title": "Horarios de apertura",
-          "description": "Gestiona los horarios que se muestran en la página de contacto."
+          "description": "Administra los horarios de apertura que se muestran en la página de contacto."
         },
         "contactDirectory": {
           "title": "Contactos y trabajadores",
-          "description": "Gestiona las personas del equipo y los datos de contacto que se muestran en las distintas páginas de la web."
+          "description": "Administra los miembros del equipo y los datos de contacto que aparecen en las diferentes páginas de la web."
         },
         "enquiries": {
           "title": "Consultas de clientes",
-          "description": "Consulta y gestiona los mensajes enviados desde los formularios de contacto."
+          "description": "Revisa y administra los mensajes enviados mediante los formularios de contacto."
         },
         "curriculums": {
-          "title": "Currículums",
-          "description": "Consulta las candidaturas y los documentos enviados mediante Trabaja con nosotros."
+          "title": "Candidaturas",
+          "description": "Revisa las candidaturas y los documentos enviados a través de la sección Trabaja con nosotros."
         },
         "users": {
           "title": "Usuarios del panel",
-          "description": "Administra las cuentas que pueden acceder al panel de administración."
+          "description": "Administra las cuentas que tienen acceso al panel de administración."
         },
         "settings": {
           "title": "Configuración",
-          "description": "Gestiona las preferencias del panel, los idiomas disponibles y la información general de la web."
+          "description": "Administra las preferencias del panel, los idiomas disponibles y la información general de la página web."
         }
       },
       "overview": {
         "ready": {
           "title": "Panel de administración preparado",
-          "description": "La interfaz está disponible. Los indicadores y listados aparecerán cuando conectemos los endpoints de administración."
+          "description": "La interfaz está disponible. Las estadísticas y los listados aparecerán a medida que se conecten los endpoints de administración."
         },
         "preview": "Vista previa",
         "noData": "Sin datos",
         "statistics": {
           "title": "Indicadores generales",
-          "description": "Datos pendientes de conexión.",
+          "description": "Los datos todavía no están conectados.",
           "news": {
             "title": "Noticias",
-            "description": "Contenido publicado en la web"
+            "description": "Contenido publicado en la página web"
           },
           "contacts": {
             "title": "Consultas",
             "description": "Mensajes recibidos"
           },
           "curriculums": {
-            "title": "Currículums",
-            "description": "Candidaturas recibidas"
+            "title": "Candidaturas",
+            "description": "Solicitudes recibidas"
           },
           "team": {
             "title": "Equipo",
-            "description": "Contactos y trabajadores"
+            "description": "Contactos y registros de trabajadores"
           }
         },
         "quickAccess": {
-          "title": "Accesos rápidos",
-          "description": "Accede directamente a las áreas principales.",
+          "title": "Acceso rápido",
+          "description": "Accede directamente a las principales secciones.",
           "news": {
             "title": "Gestionar noticias",
             "description": "Publicaciones y novedades de la empresa."
           },
           "team": {
             "title": "Contactos y trabajadores",
-            "description": "Personas y responsables de cada departamento."
+            "description": "Personas y contactos de cada departamento."
           },
           "media": {
             "title": "Biblioteca multimedia",
-            "description": "Imágenes y documentos de la página web."
+            "description": "Imágenes y documentos utilizados en la página web."
           },
           "hours": {
             "title": "Horarios de apertura",
-            "description": "Actualiza los horarios publicados en la web."
+            "description": "Actualiza los horarios publicados en la página web."
           }
         },
         "areas": {
           "title": "Estado de las áreas",
-          "description": "Preparación de las diferentes secciones del panel.",
+          "description": "Estado de implementación de las diferentes secciones del panel.",
           "statusReady": "Disponible",
-          "statusPending": "Pendiente de integración",
+          "statusPending": "Integración pendiente",
           "website": {
-            "title": "Contenido web",
+            "title": "Contenido de la web",
             "description": "Noticias y archivos multimedia"
           },
           "team": {
             "title": "Contactos y equipo",
-            "description": "Trabajadores, responsables y datos de contacto"
+            "description": "Trabajadores, responsables de departamento y datos de contacto"
           },
           "customerService": {
             "title": "Atención al cliente",
-            "description": "Consultas y currículums"
+            "description": "Consultas y candidaturas"
           },
           "administration": {
             "title": "Administración",
@@ -994,68 +993,76 @@
       "placeholders": {
         "areaLabel": "Área de administración",
         "sectionPrepared": "Sección preparada",
-        "pendingIntegration": "Pendiente de conectar con la API",
-        "returnToOverview": "Volver al resumen",
+        "pendingIntegration": "Pendiente de integración con la API",
+        "returnToOverview": "Volver a la vista general",
         "accessDenied": {
-          "title": "Acceso restringido",
-          "description": "Tu cuenta tiene permisos de consulta y no puede administrar otros usuarios."
+          "title": "Gestión de cuentas restringida",
+          "description": "Tu cuenta puede administrar el contenido del panel y actualizar su propio perfil. Solo el administrador principal puede crear, editar o desactivar otras cuentas."
         },
         "news": {
           "title": "Gestión de noticias",
-          "description": "En esta sección podrás crear, editar, publicar y retirar noticias de la página web."
+          "description": "Desde aquí podrás crear, editar, publicar y eliminar las noticias de la página web."
         },
         "media": {
           "title": "Biblioteca multimedia",
-          "description": "Aquí podrás consultar los archivos multimedia, subir nuevas imágenes y administrar los documentos utilizados por la web."
+          "description": "Desde aquí podrás consultar los archivos multimedia, subir imágenes y administrar los documentos utilizados en la página web."
         },
         "openingHours": {
-          "title": "Gestión de horarios",
-          "description": "Desde aquí podrás modificar los horarios de apertura que aparecen en la página de contacto."
+          "title": "Gestión de horarios de apertura",
+          "description": "Desde aquí podrás actualizar los horarios que se muestran en la página de contacto."
         },
         "enquiries": {
           "title": "Gestión de consultas",
-          "description": "Aquí aparecerán los mensajes recibidos desde los formularios de contacto y podrás consultar su contenido."
+          "description": "Aquí aparecerán los mensajes recibidos a través de los formularios de contacto de la página web."
         },
         "curriculums": {
-          "title": "Gestión de currículums",
-          "description": "Aquí aparecerán las candidaturas recibidas, junto con la información de contacto y los archivos adjuntos."
+          "title": "Gestión de candidaturas",
+          "description": "Aquí aparecerán las candidaturas, sus datos de contacto y los documentos adjuntos."
         },
         "users": {
           "title": "Gestión de usuarios",
-          "description": "Desde aquí podrás consultar las cuentas del panel, crear nuevos administradores y modificar sus permisos."
+          "description": "Consulta las cuentas del panel, crea administradores y actualiza sus permisos."
         },
         "settings": {
-          "title": "Configuración del sitio",
-          "description": "Aquí podrás modificar los datos generales de la empresa, teléfonos, correos electrónicos y enlaces públicos."
+          "title": "Configuración de la web",
+          "description": "Actualiza los datos de la empresa, números de teléfono, direcciones de correo electrónico y enlaces públicos."
         },
         "contactDirectory": {
           "title": "Gestión de contactos y trabajadores",
-          "description": "Aquí podrás consultar, crear y modificar los trabajadores del taller, sus cargos, departamentos y datos de contacto que se muestran en la página web."
+          "description": "Consulta, crea y actualiza los trabajadores del taller, sus puestos, departamentos y los datos de contacto que aparecen en la página web."
         }
       },
       "contacts": {
         "heading": "Directorio del equipo",
-        "description": "Estos registros representan a las personas y responsables que aparecen en la web. No necesitan una cuenta de acceso al panel.",
+        "description": "Estos registros representan a las personas y los contactos de los departamentos que aparecen en la página web. No necesitan tener una cuenta para acceder al panel de administración.",
         "addContact": "Añadir contacto",
         "loading": "Cargando contactos…",
-        "retry": "Reintentar",
+        "retry": "Volver a intentar",
         "resultsCount": "Mostrando {count} de {total} registros",
-        "confirmArchive": "¿Quieres archivar a {name}? Dejará de mostrarse en las páginas públicas, pero el registro se conservará.",
+        "confirmArchive": "¿Quieres archivar a {name}? Dejará de aparecer en las páginas públicas, pero su registro se conservará.",
+        "summary": {
+          "total": "Contactos encontrados",
+          "active": "Activos en el panel",
+          "archived": "Archivados"
+        },
         "filters": {
-          "search": "Buscar",
-          "searchPlaceholder": "Nombre, correo, teléfono o departamento…",
-          "department": "Departamento / página",
+          "search": "Buscar contactos",
+          "searchPlaceholder": "Buscar por nombre, puesto, correo electrónico o teléfono...",
+          "department": "Filtrar por departamento",
           "allDepartments": "Todos los departamentos",
-          "status": "Estado de publicación",
+          "status": "Filtrar por estado",
           "allStatuses": "Todos los estados",
-          "clear": "Limpiar filtros"
+          "clear": "Borrar filtros",
+          "refresh": "Actualizar listado"
         },
         "departments": {
           "afterSales": "Posventa",
           "spareParts": "Recambios",
           "workshop": "Taller",
           "administration": "Administración",
+          "reception": "Recepción",
           "customerService": "Atención al cliente",
+          "management": "Gerencia",
           "helpAndAssistance": "Ayuda y asistencia",
           "notAssigned": "Sin departamento"
         },
@@ -1063,97 +1070,199 @@
           "published": "Publicado",
           "scheduled": "Programado",
           "draft": "Borrador",
-          "inactive": "Inactivo"
+          "inactive": "Inactivo",
+          "active": "Activo",
+          "archived": "Archivado"
+        },
+        "labels": {
+          "noPosition": "Sin puesto indicado",
+          "noEmail": "Sin correo electrónico",
+          "noPhone": "Sin número de teléfono",
+          "order": "Orden: {order}"
         },
         "table": {
           "person": "Persona",
           "department": "Departamento",
           "contact": "Datos de contacto",
-          "status": "Visibilidad web",
+          "status": "Visibilidad en la web",
           "order": "Orden",
           "actions": "Acciones",
-          "photoId": "Foto multimedia #{id}"
+          "photoId": "Fotografía multimedia n.º {id}"
         },
         "empty": {
-          "title": "No hay contactos que mostrar",
-          "description": "Prueba a modificar los filtros o añade el primer contacto del equipo."
+          "title": "No hay contactos para mostrar",
+          "description": "Modifica los filtros o añade el primer contacto del equipo."
         },
         "form": {
-          "createTitle": "Nuevo contacto del equipo",
-          "editTitle": "Editar contacto del equipo",
-          "description": "Completa los datos que aparecerán en la página o sección asignada.",
-          "staffRecord": "Registro de trabajador",
+          "createTitle": "Añadir contacto",
+          "editTitle": "Editar contacto",
+          "description": "Introduce los datos que aparecerán en la página o sección seleccionada de la web.",
+          "staffRecord": "Ficha del trabajador",
+          "photo": "Fotografía",
+          "photoPreviewAlt": "Vista previa de la fotografía",
+          "currentPhotoAlt": "Fotografía actual",
+          "noPhoto": "Sin fotografía",
+          "selectImage": "Seleccionar imagen",
+          "removePhoto": "Eliminar fotografía",
+          "imageRequirements": "JPEG, PNG o WebP. Tamaño máximo de 5 MB.",
           "firstName": "Nombre",
           "lastName": "Apellidos",
-          "department": "Departamento / página de destino",
-          "sortOrder": "Orden de aparición",
+          "department": "Departamento",
+          "noDepartment": "Sin departamento",
+          "jobTitle": "Puesto de trabajo",
+          "jobTitlePlaceholder": "Ej. Asesor de servicio",
+          "sortOrder": "Orden de visualización",
+          "sortOrderHelp": "Los valores más bajos aparecen primero.",
           "email": "Correo electrónico",
+          "emailPlaceholder": "nombre@empresa.es",
           "phone": "Teléfono",
-          "photoMediaId": "ID de imagen multimedia",
-          "photoMediaHelp": "Opcional. Introduce el ID de una imagen que ya exista en la biblioteca multimedia.",
+          "phonePlaceholder": "+34 000 000 000",
+          "photoMediaId": "Identificador de la imagen multimedia",
+          "photoMediaHelp": "Opcional. Introduce el identificador de una imagen que ya exista en la biblioteca multimedia.",
           "publishAt": "Fecha de publicación",
-          "publishAtHelp": "Déjalo vacío para guardar el contacto como borrador. Una fecha futura lo programará.",
-          "active": "Registro activo",
-          "activeHelp": "Desactiva el contacto para retirarlo de la web sin eliminar su registro.",
+          "publishAtHelp": "Es necesaria para que el contacto aparezca en la página web.",
+          "active": "Contacto activo",
+          "activeHelp": "Los contactos activos cuya fecha de publicación ya se haya alcanzado pueden aparecer en la página web.",
           "optional": "Opcional",
+          "required": "Obligatorio",
+          "close": "Cerrar formulario",
           "cancel": "Cancelar",
           "save": "Guardar contacto",
-          "saving": "Guardando…"
+          "saving": "Guardando…",
+          "saveChanges": "Guardar cambios",
+          "create": "Crear contacto"
         },
         "actions": {
           "edit": "Editar",
           "archive": "Archivar",
-          "editContact": "Editar el contacto {name}",
-          "archiveContact": "Archivar el contacto {name}"
+          "restore": "Reactivar",
+          "editContact": "Editar contacto {name}",
+          "archiveContact": "Archivar contacto {name}",
+          "restoreContact": "Reactivar contacto {name}"
         },
         "messages": {
           "created": "El contacto se ha creado correctamente.",
-          "updated": "Los cambios del contacto se han guardado.",
-          "archived": "Se ha archivado a {name}."
+          "updated": "Los cambios del contacto se han guardado correctamente.",
+          "archived": "{name} se ha archivado correctamente.",
+          "restored": "El contacto se ha reactivado correctamente."
         },
         "errors": {
           "loadFailed": "No se ha podido cargar el directorio de contactos.",
+          "loadDescription": "Comprueba tu conexión con la API y asegúrate de que tu sesión sigue activa.",
           "invalidResponse": "El servidor ha devuelto una respuesta no válida.",
-          "sessionExpired": "La sesión del panel ha caducado. Vuelve a iniciar sesión.",
+          "sessionExpired": "Tu sesión del panel ha caducado. Inicia sesión de nuevo.",
+          "forbidden": "No tienes permisos para realizar esta operación.",
+          "network": "No se ha podido conectar con el servidor. Comprueba tu conexión.",
+          "requestFailed": "No se ha podido completar la operación.",
           "saveFailed": "No se ha podido guardar el contacto.",
           "archiveFailed": "No se ha podido archivar el contacto.",
-          "duplicate": "Ya existe un contacto con esos datos o se ha producido un conflicto.",
-          "validation": "Revisa los campos introducidos. Alguno no es válido."
+          "restoreFailed": "No se ha podido reactivar el contacto.",
+          "imageUploadFailed": "No se ha podido subir la imagen.",
+          "imageResponseInvalid": "La API no ha devuelto el identificador del archivo multimedia.",
+          "imageType": "Formato no permitido. Selecciona una imagen JPEG, PNG o WebP.",
+          "imageTooLarge": "La imagen supera el tamaño máximo permitido de 5 MB.",
+          "invalidPublicationDate": "La fecha de publicación no es válida.",
+          "invalidApiPublicationDate": "La fecha de publicación recibida de la API no es válida.",
+          "duplicate": "Ya existe un contacto con estos datos o se ha producido un conflicto.",
+          "validation": "Revisa los campos introducidos. Uno o varios valores no son válidos."
+        }
+      },
+      "openingHoursPanel": {
+        "eyebrow": "HORARIO SEMANAL",
+        "description": "Configura los horarios de apertura del taller. Puedes establecer un turno de mañana, uno de tarde o ambos para cada día.",
+        "summary": {
+          "totalDays": "Días configurados",
+          "openDays": "Días de apertura",
+          "closedDays": "Días cerrados"
+        },
+        "status": {
+          "unsaved": "Cambios sin guardar",
+          "saved": "Guardado",
+          "pendingChanges": "Hay cambios pendientes de guardar.",
+          "noPendingChanges": "Todos los horarios están guardados."
+        },
+        "actions": {
+          "refresh": "Actualizar",
+          "retry": "Volver a intentar",
+          "discard": "Descartar cambios",
+          "saving": "Guardando...",
+          "save": "Guardar horarios"
+        },
+        "closedAllDay": "Cerrado todo el día",
+        "closedDescription": "El taller permanecerá cerrado durante todo este día.",
+        "morning": "Turno de mañana",
+        "afternoon": "Turno de tarde",
+        "optional": "OPCIONAL",
+        "opening": "Apertura",
+        "closing": "Cierre",
+        "turnHelp": "Deja vacías las dos horas de un turno cuando no se utilice.",
+        "dayOrder": "Orden de visualización: {order}",
+        "loading": "Cargando horarios...",
+        "confirmReload": "Tienes cambios sin guardar. ¿Quieres descartarlos y volver a cargar los horarios?",
+        "empty": {
+          "title": "No se han encontrado horarios",
+          "description": "La API no ha devuelto información para mostrar."
+        },
+        "validation": {
+          "invalidWeek": "No se ha recibido el horario completo de los siete días.",
+          "reviewDay": "Revisa el día que contiene un horario no válido.",
+          "morningPair": "{day}: debes indicar tanto la hora de apertura como la de cierre de mañana.",
+          "afternoonPair": "{day}: debes indicar tanto la hora de apertura como la de cierre de tarde.",
+          "morningRange": "{day}: la hora de cierre de mañana debe ser posterior a la hora de apertura.",
+          "afternoonRange": "{day}: la hora de cierre de tarde debe ser posterior a la hora de apertura.",
+          "overlap": "{day}: los turnos de mañana y tarde no pueden solaparse.",
+          "noPeriod": "{day}: configura al menos un turno o marca el día como cerrado."
+        },
+        "errors": {
+          "invalidResponse": "La respuesta del servidor no contiene los siete horarios.",
+          "saveFailed": "No se pudieron guardar los horarios."
+        },
+        "messages": {
+          "saved": "Los horarios se han actualizado correctamente."
+        },
+        "days": {
+          "Lunes": "Lunes",
+          "Martes": "Martes",
+          "Miércoles": "Miércoles",
+          "Jueves": "Jueves",
+          "Viernes": "Viernes",
+          "Sábado": "Sábado",
+          "Domingo": "Domingo"
         }
       },
       "settingsPanel": {
         "languageTitle": "Idioma del panel",
-        "languageDescription": "Selecciona el idioma de la interfaz de administración. Este ajuste cambia los textos del panel, no el idioma del contenido público de la web.",
+        "languageDescription": "Selecciona el idioma de la interfaz de administración. Este cambio afecta a los textos del panel, no al idioma del contenido público de la página web.",
         "currentLanguage": "Idioma de la interfaz",
         "spanish": "Español",
         "english": "Inglés",
-        "languageNote": "La selección se aplica a esta sesión de navegación. Puedes cambiarla en cualquier momento desde Configuración o desde el selector superior."
+        "languageNote": "La selección se aplica a esta sesión de navegación. Puedes cambiarla en cualquier momento desde Configuración o desde el selector de idioma de la cabecera."
       },
       "refresh": {
         "metadataTitle": "Comprobando sesión",
         "loadingTitle": "Comprobando tu sesión",
         "loadingDescription": "Estamos verificando tu acceso al panel de administración.",
-        "errorTitle": "No se pudo renovar la sesión",
-        "errorDescription": "No ha sido posible contactar con el servicio de autenticación. Comprueba la conexión y vuelve a intentarlo.",
-        "retry": "Reintentar"
+        "errorTitle": "No se ha podido renovar la sesión",
+        "errorDescription": "No se ha podido conectar con el servicio de autenticación. Comprueba tu conexión e inténtalo de nuevo.",
+        "retry": "Volver a intentar"
       }
     },
     "users": {
-      "title": "Panel de usuarios",
-      "description": "Gestiona las cuentas de acceso al panel de administración.",
+      "title": "Usuarios del panel",
+      "description": "Administra las cuentas que tienen acceso al panel de administración.",
       "createUser": "Crear usuario",
       "refresh": "Actualizar",
       "refreshing": "Actualizando...",
       "loading": "Cargando usuarios...",
       "dismiss": "Cerrar mensaje",
-      "searchPlaceholder": "Buscar por usuario, nombre o correo electrónico...",
+      "searchPlaceholder": "Buscar por nombre de usuario, nombre o correo electrónico...",
       "statistics": {
         "total": "Usuarios totales",
         "active": "Usuarios activos",
         "inactive": "Usuarios inactivos"
       },
       "table": {
-        "title": "Listado de usuarios",
+        "title": "Lista de usuarios",
         "results": "Mostrando {count} resultados",
         "user": "Usuario",
         "email": "Correo electrónico",
@@ -1185,21 +1294,21 @@
       "empty": {
         "title": "No hay usuarios",
         "description": "Todavía no hay cuentas de administración registradas.",
-        "noResults": "No se han encontrado usuarios con los filtros seleccionados."
+        "noResults": "Ningún usuario coincide con los filtros seleccionados."
       },
       "form": {
         "createTitle": "Crear usuario",
         "editTitle": "Editar usuario",
         "createDescription": "Introduce los datos de la nueva cuenta de administración.",
-        "editDescription": "Modifica los datos de esta cuenta de usuario.",
+        "editDescription": "Actualiza los datos de esta cuenta de usuario.",
         "username": "Nombre de usuario",
         "email": "Correo electrónico",
         "firstName": "Nombre",
         "lastName": "Apellidos",
         "password": "Contraseña",
-        "passwordOptional": "Deja este campo vacío para mantener la contraseña actual.",
+        "passwordOptional": "Deja este campo vacío para conservar la contraseña actual.",
         "confirmPassword": "Confirmar contraseña",
-        "newUserRoleNotice": "La nueva cuenta se creará automáticamente con el rol de Administrador.",
+        "newUserRoleNotice": "La nueva cuenta se creará automáticamente con el rol de administrador.",
         "cancel": "Cancelar",
         "close": "Cerrar",
         "saving": "Guardando...",
@@ -1208,7 +1317,7 @@
       },
       "validation": {
         "passwordRequired": "La contraseña es obligatoria.",
-        "passwordLength": "La contraseña debe tener al menos 8 caracteres.",
+        "passwordLength": "La contraseña debe contener al menos 8 caracteres.",
         "passwordTooLong": "La contraseña supera la longitud máxima permitida.",
         "passwordMismatch": "Las contraseñas no coinciden."
       },
@@ -1224,15 +1333,15 @@
         "usernameRequired": "El nombre de usuario es obligatorio.",
         "usernameLength": "El nombre de usuario debe tener entre 3 y 64 caracteres.",
         "emailRequired": "El correo electrónico es obligatorio.",
-        "emailInvalid": "El correo electrónico no tiene un formato válido.",
+        "emailInvalid": "El formato del correo electrónico no es válido.",
         "passwordRequired": "La contraseña es obligatoria.",
-        "passwordLength": "La contraseña debe tener al menos 8 caracteres.",
+        "passwordLength": "La contraseña debe contener al menos 8 caracteres.",
         "passwordTooLong": "La contraseña supera la longitud máxima permitida.",
         "requestFailed": "No se ha podido conectar con el servidor.",
-        "sessionExpired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
+        "sessionExpired": "Tu sesión ha caducado. Inicia sesión de nuevo.",
         "forbidden": "No tienes permisos para realizar esta operación.",
         "conflict": "Ya existe un usuario con ese nombre de usuario o correo electrónico.",
-        "server": "Se ha producido un error interno en el servidor.",
+        "server": "Se ha producido un error interno del servidor.",
         "invalidResponse": "El servidor ha devuelto una respuesta no válida.",
         "invalidUserData": "Los datos del usuario no son válidos."
       }

@@ -3,7 +3,7 @@ import { GetAdminContactById } from "@/core/contact/application/use-cases/GetAdm
 import { CreateAdminContact } from "@/core/contact/application/use-cases/CreateAdminContact";
 import { UpdateAdminContact } from "@/core/contact/application/use-cases/UpdateAdminContact";
 import { ArchiveAdminContact } from "@/core/contact/application/use-cases/ArchiveAdminContact";
-import { AdminContactHttpRepository } from "@/infrastructure/api/contact/AdminContactHttpRepository";
+import { AdminContactHttpRepository } from "@/infrastructure/api/admin/contacts/AdminContactApiRepository";
 
 const repository = new AdminContactHttpRepository();
 export const listAdminContacts = new ListAdminContacts(repository);

@@ -1,4 +1,4 @@
-import type { OpeningHourRepository } from "@/core/opening-hours/application/ports/OpeningHourRepository";
+import type { OpeningHourRepository } from "@/core/opening-hours/application/ports/OpeningHoursRepository";
 import type { OpeningHour } from "@/core/opening-hours/domain/OpeningHour";
 
 import { apiFetch } from "../ApiClient";

@@ -1,7 +1,5 @@
-import AdminPlaceholderPage from "@/components/admin/dashboard/AdminPlaceholderPage";
+import AdminOpeningHours from "@/components/admin/dashboard/AdminOpeningHours";
 
 export default function AdminOpeningHoursPage() {
-    return (
-        <AdminPlaceholderPage section="opening-hours" />
-    );
+    return <AdminOpeningHours />;
 }

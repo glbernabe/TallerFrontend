@@ -866,8 +866,7 @@
       },
       "roles": {
         "adminPrincipal": "Main administrator",
-        "admin": "Administrator",
-        "readOnly": "Read-only access"
+        "admin": "Administrator"
       },
       "actions": {
         "openMenu": "Open navigation menu",
@@ -997,8 +996,8 @@
         "pendingIntegration": "Waiting for API integration",
         "returnToOverview": "Back to overview",
         "accessDenied": {
-          "title": "Restricted access",
-          "description": "Your account has read-only permissions and cannot manage other users."
+          "title": "Account management restricted",
+          "description": "Your account can manage panel content and update your own profile. Only the main administrator can create, edit or deactivate other accounts."
         },
         "news": {
           "title": "News management",
@@ -1041,21 +1040,29 @@
         "retry": "Try again",
         "resultsCount": "Showing {count} of {total} records",
         "confirmArchive": "Archive {name}? They will no longer appear on public pages, but their record will be kept.",
+        "summary": {
+          "total": "Contacts found",
+          "active": "Active in the panel",
+          "archived": "Archived"
+        },
         "filters": {
-          "search": "Search",
-          "searchPlaceholder": "Name, email, phone or department…",
-          "department": "Department / page",
+          "search": "Search contacts",
+          "searchPlaceholder": "Search by name, job title, email or phone...",
+          "department": "Filter by department",
           "allDepartments": "All departments",
-          "status": "Publication status",
+          "status": "Filter by status",
           "allStatuses": "All statuses",
-          "clear": "Clear filters"
+          "clear": "Clear filters",
+          "refresh": "Refresh list"
         },
         "departments": {
           "afterSales": "After-sales",
           "spareParts": "Spare parts",
           "workshop": "Workshop",
           "administration": "Administration",
+          "reception": "Reception",
           "customerService": "Customer service",
+          "management": "Management",
           "helpAndAssistance": "Help and assistance",
           "notAssigned": "No department"
         },
@@ -1063,7 +1070,15 @@
           "published": "Published",
           "scheduled": "Scheduled",
           "draft": "Draft",
-          "inactive": "Inactive"
+          "inactive": "Inactive",
+          "active": "Active",
+          "archived": "Archived"
+        },
+        "labels": {
+          "noPosition": "No job title specified",
+          "noEmail": "No email address",
+          "noPhone": "No phone number",
+          "order": "Order: {order}"
         },
         "table": {
           "person": "Person",
@@ -1079,44 +1094,75 @@
           "description": "Change the filters or add the first team contact."
         },
         "form": {
-          "createTitle": "New team contact",
-          "editTitle": "Edit team contact",
+          "createTitle": "Add contact",
+          "editTitle": "Edit contact",
           "description": "Enter the details that will appear on the selected website page or section.",
           "staffRecord": "Staff record",
+          "photo": "Photo",
+          "photoPreviewAlt": "Photo preview",
+          "currentPhotoAlt": "Current photo",
+          "noPhoto": "No photo",
+          "selectImage": "Select image",
+          "removePhoto": "Remove photo",
+          "imageRequirements": "JPEG, PNG or WebP. Maximum 5 MB.",
           "firstName": "First name",
           "lastName": "Last name",
-          "department": "Department / destination page",
+          "department": "Department",
+          "noDepartment": "No department",
+          "jobTitle": "Job title",
+          "jobTitlePlaceholder": "e.g. Service advisor",
           "sortOrder": "Display order",
+          "sortOrderHelp": "Lower values appear first.",
           "email": "Email address",
+          "emailPlaceholder": "name@company.com",
           "phone": "Telephone",
+          "phonePlaceholder": "+34 000 000 000",
           "photoMediaId": "Media image ID",
           "photoMediaHelp": "Optional. Enter the ID of an image that already exists in the media library.",
           "publishAt": "Publication date",
-          "publishAtHelp": "Leave empty to save as a draft. A future date schedules publication.",
-          "active": "Active record",
-          "activeHelp": "Deactivate the contact to remove it from the website without deleting the record.",
+          "publishAtHelp": "Required for the contact to appear on the website.",
+          "active": "Active contact",
+          "activeHelp": "Active contacts whose publication date has been reached can appear on the website.",
           "optional": "Optional",
+          "required": "Required",
+          "close": "Close form",
           "cancel": "Cancel",
           "save": "Save contact",
-          "saving": "Saving…"
+          "saving": "Saving…",
+          "saveChanges": "Save changes",
+          "create": "Create contact"
         },
         "actions": {
           "edit": "Edit",
           "archive": "Archive",
+          "restore": "Restore",
           "editContact": "Edit contact {name}",
-          "archiveContact": "Archive contact {name}"
+          "archiveContact": "Archive contact {name}",
+          "restoreContact": "Restore contact {name}"
         },
         "messages": {
           "created": "The contact was created successfully.",
           "updated": "Contact changes have been saved.",
-          "archived": "{name} has been archived."
+          "archived": "{name} has been archived.",
+          "restored": "The contact was restored successfully."
         },
         "errors": {
           "loadFailed": "The contact directory could not be loaded.",
+          "loadDescription": "Check your connection to the API and make sure your session is still active.",
           "invalidResponse": "The server returned an invalid response.",
           "sessionExpired": "Your panel session has expired. Sign in again.",
+          "forbidden": "You do not have permission to perform this operation.",
+          "network": "Could not connect to the server. Check your connection.",
+          "requestFailed": "The operation could not be completed.",
           "saveFailed": "The contact could not be saved.",
           "archiveFailed": "The contact could not be archived.",
+          "restoreFailed": "The contact could not be restored.",
+          "imageUploadFailed": "The image could not be uploaded.",
+          "imageResponseInvalid": "The API did not return the media file identifier.",
+          "imageType": "Unsupported format. Select a JPEG, PNG or WebP image.",
+          "imageTooLarge": "The image exceeds the maximum size of 5 MB.",
+          "invalidPublicationDate": "The publication date is invalid.",
+          "invalidApiPublicationDate": "The publication date returned by the API is invalid.",
           "duplicate": "A contact with these details already exists or a conflict occurred.",
           "validation": "Check the entered fields. One or more values are invalid."
         }
