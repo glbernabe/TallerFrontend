@@ -241,7 +241,7 @@
     "form": {
       "eyebrow": "Request details",
       "title": "Prepare your request",
-      "description": "Complete the required fields and review your details before preparing the email.",
+      "description": "Complete the required fields and describe the work you need so the workshop can assess your request.",
       "sections": {
         "vehicle": "01 · Vehicle",
         "work": "02 · Requested work",
@@ -281,9 +281,9 @@
         "diagnosis": "Diagnostics",
         "other": "Other work"
       },
-      "submit": "Prepare email request",
-      "emailNotice": "Clicking the button opens your device’s email application with the request prepared. You must review and send the message from that application; this page does not submit the form directly to a server.",
-      "emailClientNotice": "If your email application does not open, you can call us or contact us directly by email.",
+      "submit": "Submit quote request",
+      "emailNotice": "The workshop will review the information and contact you. Submitting this request does not constitute a confirmed quotation or a fixed price.",
+      "emailClientNotice": "We have received your quote request. The workshop team will contact you.",
       "requiredNote": "Fields marked with * are required.",
       "emailSubject": "Workshop quote request",
       "emailBodyIntro": "Quote request prepared from the Auto-Talleres Orihuela website.",
@@ -298,7 +298,9 @@
         "company": "Company",
         "phone": "Telephone",
         "email": "Email"
-      }
+      },
+      "submissionSending": "Sending request…",
+      "submissionError": "Your request could not be sent. Check your connection and try again."
     }
   },
   "SparePartsIndividuals": {
@@ -441,9 +443,9 @@
         "afternoon": "Afternoon",
         "any": "Any available time"
       },
-      "submit": "Prepare appointment request",
-      "emailNotice": "Continuing opens your email application with the request prepared. You must review and send the message from that application.",
-      "emailClientNotice": "If your email application does not open, you can contact our workshop directly. Your request does not constitute a confirmed appointment.",
+      "submit": "Submit appointment request",
+      "emailNotice": "The date and time window you select are preferences. The workshop will review your request and contact you to confirm the appointment.",
+      "emailClientNotice": "We have received your request. The appointment is not yet confirmed; the workshop will contact you.",
       "requiredNote": "Fields marked with * are required.",
       "emailSubject": "Workshop appointment request",
       "emailBodyIntro": "Appointment request prepared from the Auto-Talleres Orihuela website.",
@@ -463,7 +465,9 @@
         "email": "Email",
         "privacyAccepted": "Privacy policy acceptance",
         "yes": "Yes"
-      }
+      },
+      "submissionSending": "Sending request…",
+      "submissionError": "Your request could not be sent. Check your connection and try again."
     }
   },
   "News": {
@@ -770,9 +774,9 @@
         "fleetSupport": "Information about fleet services",
         "other": "Other enquiry"
       },
-      "submit": "Request information",
-      "emailNotice": "Clicking the button opens your email application with the enquiry prepared. You must review and send the message from that application.",
-      "emailClientNotice": "If your email application does not open, contact the workshop directly. This page does not submit the enquiry directly to the server.",
+      "submit": "Submit request",
+      "emailNotice": "Our fleet team will review your request and get in touch with you.",
+      "emailClientNotice": "We have received your request. Our fleet team will contact you.",
       "requiredNote": "Fields marked with * are required.",
       "emailSubject": "Fleet services enquiry",
       "emailBodyIntro": "Fleet enquiry prepared from the Auto-Talleres Orihuela website.",
@@ -788,7 +792,9 @@
         "details": "Details",
         "privacyAccepted": "Privacy policy acceptance",
         "yes": "Yes"
-      }
+      },
+      "submissionSending": "Sending request…",
+      "submissionError": "Your request could not be sent. Check your connection and try again."
     }
   },
   "Errors": {
@@ -860,6 +866,7 @@
         "contactDirectory": "Contacts and staff",
         "enquiries": "Customer enquiries",
         "curriculums": "CV applications",
+        "serviceRequests": "Service requests",
         "users": "Panel users",
         "settings": "Settings",
         "backToWebsite": "Back to website"
@@ -910,6 +917,10 @@
         "curriculums": {
           "title": "CV applications",
           "description": "Review applications and documents submitted through Work with us."
+        },
+        "serviceRequests": {
+          "title": "Service requests",
+          "description": "Review and manage appointment, quotation and fleet service requests submitted through the website."
         },
         "users": {
           "title": "Panel users",
@@ -1387,6 +1398,184 @@
           "statsFailed": "Application statistics could not be loaded.",
           "actionFailed": "The operation could not be completed.",
           "network": "Could not connect to the server. Check your connection and try again."
+        }
+      },
+      "serviceRequestsPanel": {
+        "heading": {
+          "eyebrow": "SERVICE REQUEST MANAGEMENT",
+          "title": "Service requests",
+          "description": "Review and manage appointment requests, quotation requests and fleet enquiries.",
+          "user": "User: {name}"
+        },
+        "tabs": {
+          "ariaLabel": "Request type",
+          "appointment": "Appointments",
+          "budgets": "Quotations",
+          "fleets": "Fleet enquiries"
+        },
+        "filters": {
+          "searchLabel": "Search requests",
+          "searchPlaceholder": "Name, registration, company or email address…",
+          "statusLabel": "Filter by status",
+          "allStatuses": "All statuses",
+          "showTrash": "View trash",
+          "showActive": "View active requests",
+          "refresh": "Refresh"
+        },
+        "statuses": {
+          "pending": "Pending",
+          "accepted": "Accepted",
+          "rescheduled": "Rescheduled",
+          "inManagement": "In progress",
+          "answered": "Responded",
+          "contacted": "Contacted",
+          "archived": "Archived",
+          "unknown": "Unknown"
+        },
+        "requestTitles": {
+          "appointment": "Appointment #{id}",
+          "budget": "Quotation #{id}",
+          "fleet": "Fleet enquiry #{id}"
+        },
+        "vehicleTypes": {
+          "van": "Van",
+          "truck": "Truck",
+          "bus": "Bus",
+          "fuso": "FUSO",
+          "other": "Other",
+          "vans": "Vans",
+          "trucks": "Trucks",
+          "buses": "Buses"
+        },
+        "customerTypes": {
+          "yes": "Yes, existing customer",
+          "no": "No"
+        },
+        "operationTypes": {
+          "maintenance": "Maintenance",
+          "repair": "Repair",
+          "diagnosis": "Diagnostics",
+          "other": "Other"
+        },
+        "preferredTimes": {
+          "morning": "Morning",
+          "afternoon": "Afternoon",
+          "any": "Any available time"
+        },
+        "fleetServiceTypes": {
+          "maintenance": "Maintenance",
+          "diagnosisRepair": "Diagnostics and repairs",
+          "spareParts": "Spare parts",
+          "fleetSupport": "Fleet support",
+          "other": "Other services"
+        },
+        "fields": {
+          "vehicleType": "Vehicle type",
+          "makeModel": "Make and model",
+          "registration": "Registration",
+          "customerType": "Existing customer",
+          "operationType": "Type of work",
+          "preferredDate": "Preferred date",
+          "preferredTime": "Preferred time window",
+          "confirmedDateTime": "Confirmed date and time",
+          "company": "Company",
+          "privacyAccepted": "Privacy consent",
+          "mileage": "Mileage",
+          "taxId": "Company tax ID",
+          "fleetSize": "Fleet size",
+          "vehicleTypes": "Vehicle types",
+          "serviceType": "Requested service"
+        },
+        "contact": {
+          "title": "Contact details",
+          "name": "Name",
+          "email": "Email address",
+          "phone": "Telephone"
+        },
+        "sections": {
+          "appointmentDetails": "Work description",
+          "budgetDetails": "Requested work",
+          "fleetDetails": "Additional information"
+        },
+        "spiga": {
+          "title": "Spiga+ integration",
+          "statuses": {
+            "pending": "Pending synchronisation",
+            "synced": "Successfully synchronised",
+            "error": "Synchronisation error",
+            "notApplicable": "Synchronisation not required"
+          },
+          "reference": "Spiga+ reference: {reference}",
+          "lastSync": "Last synchronisation: {date}",
+          "errorLabel": "Synchronisation error"
+        },
+        "editor": {
+          "title": "Request management",
+          "description": "Changes will be saved on the server.",
+          "status": "Status",
+          "confirmedDateTime": "Final date and time",
+          "confirmedDateTimeHint": "The date requested by the customer is kept separately from this confirmation.",
+          "note": "Administrator note",
+          "notePlaceholder": "Add an internal note…",
+          "save": "Save changes",
+          "saving": "Saving…",
+          "cancel": "Cancel",
+          "appointmentAccept": "Accept appointment",
+          "appointmentReschedule": "Reschedule appointment"
+        },
+        "actions": {
+          "manage": "Manage",
+          "closeManagement": "Close management",
+          "archive": "Archive",
+          "trash": "Move to trash",
+          "restore": "Restore",
+          "processing": "Processing…"
+        },
+        "values": {
+          "yes": "Yes",
+          "no": "No"
+        },
+        "units": {
+          "kilometres": "{value} km",
+          "vehicles": "{value} vehicles"
+        },
+        "receivedAt": "Received on {date}",
+        "loading": "Loading requests…",
+        "resultsCount": "Showing {count} of {total} requests",
+        "trashLabel": "Trash",
+        "empty": {
+          "title": "No requests found",
+          "description": "No requests match the selected filters."
+        },
+        "pagination": {
+          "loadMore": "Load more requests",
+          "loadingMore": "Loading…"
+        },
+        "readOnly": "Your account has read-only access. You cannot modify requests.",
+        "messages": {
+          "updated": "The request was updated successfully.",
+          "archived": "The request was archived successfully.",
+          "deleted": "The request was moved to the trash.",
+          "restored": "The request was restored successfully."
+        },
+        "confirm": {
+          "archive": "Archive request #{id}?",
+          "delete": "Move request #{id} to the trash?",
+          "restore": "Restore request #{id}?"
+        },
+        "errors": {
+          "loadTitle": "Requests could not be loaded.",
+          "loadFailed": "Requests could not be loaded. Check your connection and try again.",
+          "actionFailed": "The operation could not be completed.",
+          "unauthorized": "Your session has expired. Please sign in again.",
+          "forbidden": "You do not have permission to perform this operation.",
+          "notFound": "The request no longer exists or is unavailable.",
+          "unavailable": "Could not connect to the server. Please try again.",
+          "invalidResponse": "The server returned an invalid response.",
+          "invalidAppointmentStatus": "Choose whether to accept or reschedule the appointment.",
+          "appointmentDateRequired": "Enter the final date and time.",
+          "invalidBudgetStatus": "The selected status is not valid for a quotation request.",
+          "invalidFleetStatus": "The selected status is not valid for a fleet enquiry."
         }
       }
     },

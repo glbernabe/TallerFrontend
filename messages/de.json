@@ -1,809 +1,815 @@
 {
-    "Navigation": {
-        "menu": "Menü",
-        "closeMenu": "Menü schließen",
-        "mobileNavigation": "Mobile Navigation",
-        "home": "Startseite",
-        "services": "Dienstleistungen",
-        "workshop": "Werkstatt",
-        "quote": "Kostenvoranschlag",
-        "appointment": "Termin vereinbaren",
-        "offers": "Angebote",
-        "fleetCustomers": "Flottenkunden",
-        "originalParts": "Original-Ersatzteile",
-        "spareParts": "Ersatzteile",
-        "individuals": "Privatkunden",
-        "professionals": "Gewerbekunden",
-        "afterSales": "Kundendienst",
+  "Navigation": {
+    "menu": "Menü",
+    "closeMenu": "Menü schließen",
+    "mobileNavigation": "Mobile Navigation",
+    "home": "Startseite",
+    "services": "Dienstleistungen",
+    "workshop": "Werkstatt",
+    "quote": "Kostenvoranschlag",
+    "appointment": "Termin vereinbaren",
+    "offers": "Angebote",
+    "fleetCustomers": "Flottenkunden",
+    "originalParts": "Original-Ersatzteile",
+    "spareParts": "Ersatzteile",
+    "individuals": "Privatkunden",
+    "professionals": "Gewerbekunden",
+    "afterSales": "Kundendienst",
+    "vans": "Transporter",
+    "trucks": "Lkw",
+    "buses": "Busse",
+    "fuso": "FUSO",
+    "aboutUs": "Über uns",
+    "contact": "Ansprechpartner",
+    "history": "Geschichte",
+    "interestingLinks": "Nützliche Links",
+    "news": "Nachrichten"
+  },
+  "Hero": {
+    "imageAlt": "Mercedes-Benz Nutzfahrzeuge",
+    "title": "Nutzfahrzeuge, bereit für den nächsten Einsatz",
+    "description": "Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen in Orihuela.",
+    "button": "Werkstatt anrufen"
+  },
+  "FloatingAppointment": {
+    "ariaLabel": "Termin vereinbaren",
+    "request": "TERMIN",
+    "appointment": "VEREINBAREN"
+  },
+  "Services": {
+    "title": "Service für Ihren Arbeitsalltag",
+    "description": "Wir warten und reparieren Nutzfahrzeuge, die zum Arbeitsalltag von Fachleuten und Unternehmen gehören. Von der vorbeugenden Wartung über die Diagnose bis zur Reparatur arbeiten wir dafür, dass Ihr Fahrzeug einsatzbereit bleibt.",
+    "cards": {
+      "maintenance": {
+        "alt": "Wartung eines Nutzfahrzeugs",
+        "title": "Wartung",
+        "description": "Inspektionen, Ölwechsel, Filter, Flüssigkeiten und vorbeugende Wartung, damit Ihr Fahrzeug in optimalem Zustand bleibt."
+      },
+      "diagnosis": {
+        "alt": "Diagnose eines Nutzfahrzeugs",
+        "title": "Diagnose",
+        "description": "Elektronische Diagnose zur präzisen Erkennung von Fehlern und für eine effiziente Reparatur."
+      },
+      "repairs": {
+        "alt": "Reparatur eines Nutzfahrzeugs",
+        "title": "Reparaturen",
+        "description": "Mechanische und elektronische Arbeiten zur Behebung von Störungen und zur Sicherstellung der Einsatzbereitschaft Ihres Fahrzeugs."
+      }
+    }
+  },
+  "Features": {
+    "title": "Warum uns vertrauen?",
+    "description": "Erfahrung, Technologie und qualifizierte Fachkräfte, damit Ihr Fahrzeug stets in bestem Zustand bleibt.",
+    "items": {
+      "specializedTechnicians": {
+        "title": "Spezialisierte Techniker",
+        "description": "Qualifizierte Fachkräfte, die auf die Anforderungen von Nutzfahrzeugen vorbereitet sind."
+      },
+      "qualityParts": {
+        "title": "Qualitätsersatzteile",
+        "description": "Ausgewählte Komponenten für zuverlässige Leistung bei jeder Reparatur und Wartung."
+      },
+      "specializedEquipment": {
+        "title": "Spezialausrüstung",
+        "description": "Moderne Technologie und geeignete Werkzeuge für präzise Diagnosen und Reparaturen."
+      },
+      "trustAndWarranty": {
+        "title": "Vertrauen und Garantie",
+        "description": "Wir arbeiten nach professionellen Verfahren und stellen sicher, dass jeder Eingriff unseren Qualitätsstandards entspricht."
+      }
+    }
+  },
+  "Footer": {
+    "description": "Spezialwerkstatt für Nutzfahrzeuge, Lkw und Transporter. Wartung, Diagnose und Reparatur für Fachleute und Unternehmen.",
+    "services": {
+      "title": "Leistungen",
+      "maintenance": "Wartung",
+      "diagnosis": "Diagnose",
+      "repairs": "Reparaturen",
+      "commercialVehicles": "Nutzfahrzeuge"
+    },
+    "company": {
+      "title": "Unternehmen",
+      "aboutUs": "Über uns",
+      "contact": "Kontakt",
+      "workWithUs": "Karriere"
+    },
+    "information": {
+      "title": "Informationen",
+      "legalNotice": "Impressum",
+      "privacyPolicy": "Datenschutzerklärung",
+      "cookies": "Cookies"
+    },
+    "social": {
+      "title": "Folgen Sie uns",
+      "googleReviews": "Google-Bewertungen"
+    },
+    "copyright": "Alle Rechte vorbehalten.",
+    "trademark": "Mercedes-Benz® ist eine eingetragene Marke der Mercedes-Benz Group AG."
+  },
+  "ContactPage": {
+    "metadata": {
+      "title": "Kontakt",
+      "description": "Kontaktieren Sie Auto-Talleres Orihuela S.L. Lernen Sie unser Team kennen und finden Sie die Kontaktdaten der Verantwortlichen in den einzelnen Abteilungen.",
+      "openGraphTitle": "Kontakt",
+      "openGraphDescription": "Lernen Sie das Team von Auto-Talleres Orihuela S.L. kennen und kontaktieren Sie die Verantwortlichen der einzelnen Abteilungen."
+    },
+    "hero": {
+      "imageAlt": "Fahrzeughilfe",
+      "eyebrow": "Kontakt",
+      "titleLine1": "Wir sind hier,",
+      "titleLine2": "um Ihnen zu helfen.",
+      "description": "Benötigen Sie Unterstützung, haben Sie eine Frage oder möchten Sie mit unserem Team sprechen? Kontaktieren Sie uns direkt.",
+      "callButton": "Werkstatt anrufen",
+      "emailButton": "E-Mail senden"
+    }
+  },
+  "ContactPeopleSection": {
+    "eyebrow": "Unser Team",
+    "title": "Ihre Ansprechpartner",
+    "description": "Kontaktieren Sie direkt die zuständige Person in der gewünschten Abteilung."
+  },
+  "ContactDepartments": {
+    "Taller": "Werkstatt",
+    "Recambios": "Ersatzteile",
+    "Administración": "Verwaltung",
+    "Ventas": "Vertrieb"
+  },
+  "WorkWithUs": {
+    "breadcrumbHome": "Startseite",
+    "breadcrumbCurrent": "Karriere",
+    "title": "Werden Sie Teil unseres Teams",
+    "description": "Wenn Sie Teil von Auto Talleres Orihuela werden möchten, senden Sie uns Ihre Kontaktdaten und Ihren Lebenslauf. Wir prüfen Ihre Bewerbung und setzen uns mit Ihnen in Verbindung.",
+    "metadata": {
+      "title": "Karriere",
+      "description": "Werden Sie Teil des Teams von Auto-Talleres Orihuela. Senden Sie Ihre Bewerbung für die Arbeit mit Nutzfahrzeugen in Orihuela.",
+      "openGraphTitle": "Karriere | Auto-Talleres Orihuela",
+      "openGraphDescription": "Senden Sie Ihre Bewerbung und werden Sie Teil unseres Teams in Orihuela."
+    },
+    "form": {
+      "nameLabel": "Name:",
+      "emailLabel": "E-Mail-Adresse:",
+      "phoneLabel": "Telefon:",
+      "messageLabel": "Nachricht:",
+      "cvLabel": "Lebenslauf:",
+      "selectCv": "Lebenslauf auswählen",
+      "pdfHelp": "Nur PDF-Dateien bis maximal 5 MB.",
+      "privacyConsentPrefix": "Ich habe die",
+      "privacyPolicyLink": "Datenschutzerklärung",
+      "privacyConsentSuffix": "gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Bewerbung zu.",
+      "captchaLabel": "Ich bin kein Roboter",
+      "captchaNotice": "Vorläufiger CAPTCHA-Platzhalter. Diese visuelle Prüfung bestätigt noch nicht, dass Sie ein Mensch sind.",
+      "successMessage": "Ihre Bewerbung wurde erfolgreich gesendet. Vielen Dank für Ihr Interesse.",
+      "cancelButton": "Abbrechen",
+      "submitButton": "Bewerbung senden",
+      "sendingButton": "Wird gesendet...",
+      "errors": {
+        "pdfRequired": "Bitte fügen Sie Ihren Lebenslauf als PDF-Datei bei.",
+        "invalidPdf": "Bitte fügen Sie eine gültige PDF-Datei bei.",
+        "fileTooLarge": "Die Datei überschreitet die Grenze von 5 MB.",
+        "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "termsRequired": "Sie müssen die Datenschutzerklärung akzeptieren, um Ihre Bewerbung zu senden.",
+        "emailNotConfigured": "Der Bewerbungseingang ist noch nicht konfiguriert. Bitte kontaktieren Sie das Unternehmen auf anderem Weg.",
+        "sendFailed": "Ihre Bewerbung konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.",
+        "network": "Der Server konnte nicht erreicht werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+      }
+    }
+  },
+  "AppointmentPage": {
+    "metadata": {
+      "title": "Werkstatttermin anfragen",
+      "description": "Vereinbaren Sie einen Termin für Ihren Transporter, Lkw, Bus oder Ihr Nutzfahrzeug bei Auto-Talleres Orihuela.",
+      "openGraphTitle": "Werkstatttermin",
+      "openGraphDescription": "Planen Sie Ihren Werkstattbesuch und stellen Sie eine Terminanfrage für Ihr Nutzfahrzeug."
+    },
+    "hero": {
+      "servicesLink": "Dienstleistungen",
+      "workshopLabel": "Werkstatt",
+      "eyebrow": "Termin",
+      "titleLine1": "Planen Sie Ihren Besuch",
+      "titleLine2": "in unserer Werkstatt.",
+      "description": "Fragen Sie einen Termin für Ihr Nutzfahrzeug an und schildern Sie uns Ihren Bedarf. Geben Sie Ihren Wunschtermin an, damit unser Team Ihre Anfrage prüfen kann.",
+      "vehicleScope": "Transporter · Lkw · Busse · FUSO",
+      "imageAlt": "Nutzfahrzeuge vor einer modernen Anlage"
+    },
+    "intro": {
+      "eyebrow": "Besuch planen",
+      "title": "Damit Ihr Betrieb in Bewegung bleibt",
+      "description": "Nennen Sie uns die Fahrzeugdaten und den Grund Ihres Besuchs, damit wir Ihre Terminanfrage prüfen können.",
+      "steps": {
+        "vehicle": {
+          "title": "Fahrzeug identifizieren",
+          "description": "Geben Sie Fahrzeugtyp, Marke, Modell und Kennzeichen an."
+        },
+        "work": {
+          "title": "Bedarf beschreiben",
+          "description": "Beschreiben Sie die benötigte Wartung, Störung oder Reparatur."
+        },
+        "date": {
+          "title": "Verfügbarkeit angeben",
+          "description": "Wählen Sie Ihren Wunschtermin und ein bevorzugtes Zeitfenster."
+        },
+        "contact": {
+          "title": "Kontaktdaten hinterlassen",
+          "description": "Unser Team erhält so die nötigen Informationen, um auf Ihre Anfrage zu antworten."
+        }
+      },
+      "contactTitle": "Möchten Sie mit der Werkstatt sprechen?",
+      "contactDescription": "Sie können uns auch direkt anrufen und Ihr Anliegen schildern.",
+      "callButton": "Werkstatt anrufen"
+    },
+    "form": {
+      "eyebrow": "Terminanfrage",
+      "title": "Besuch vorbereiten",
+      "description": "Geben Sie die Fahrzeugdaten ein, beschreiben Sie die benötigten Arbeiten und nennen Sie Ihren Wunschtermin.",
+      "sections": {
+        "vehicle": "01 · Fahrzeug",
+        "appointment": "02 · Termin und Arbeit",
+        "contact": "03 · Kontaktdaten"
+      },
+      "fields": {
+        "vehicleType": "Fahrzeugtyp",
+        "vehicleTypePlaceholder": "Fahrzeugtyp auswählen",
+        "makeModel": "Marke und Modell",
+        "makeModelPlaceholder": "z. B. Mercedes-Benz Actros",
+        "registration": "Kennzeichen",
+        "registrationPlaceholder": "Kennzeichen eingeben",
+        "customerType": "Sind Sie bereits Kunde?",
+        "operationType": "Grund des Besuchs",
+        "operationTypePlaceholder": "Grund auswählen",
+        "preferredDate": "Wunschtermin",
+        "preferredDateHint": "Der gewünschte Termin ist unverbindlich und muss von der Werkstatt bestätigt werden.",
+        "preferredTime": "Bevorzugtes Zeitfenster",
+        "preferredTimePlaceholder": "Zeitfenster auswählen",
+        "details": "Beschreiben Sie Ihren Bedarf",
+        "detailsPlaceholder": "Beschreiben Sie die Wartung, Störung, Symptome oder benötigten Arbeiten...",
+        "name": "Vor- und Nachname",
+        "company": "Unternehmen (optional)",
+        "phone": "Telefonnummer",
+        "email": "E-Mail-Adresse",
+        "privacyPrefix": "Ich habe die",
+        "privacyLink": "Datenschutzerklärung",
+        "privacySuffix": " gelesen und akzeptiere sie."
+      },
+      "vehicleTypes": {
+        "van": "Transporter",
+        "truck": "Lkw",
+        "bus": "Bus",
+        "fuso": "FUSO-Fahrzeug",
+        "other": "Anderes Nutzfahrzeug"
+      },
+      "customerTypes": {
+        "yes": "Ja",
+        "no": "Nein"
+      },
+      "operationTypes": {
+        "maintenance": "Wartung oder Inspektion",
+        "repair": "Störung oder Reparatur",
+        "diagnosis": "Diagnose",
+        "other": "Sonstige Arbeiten"
+      },
+      "preferredTimes": {
+        "morning": "Vormittags",
+        "afternoon": "Nachmittags",
+        "any": "Jedes verfügbare Zeitfenster"
+      },
+      "submit": "Terminanfrage senden",
+      "emailNotice": "Das gewünschte Datum und Zeitfenster sind unverbindliche Präferenzen. Die Werkstatt prüft Ihre Anfrage und kontaktiert Sie zur Terminbestätigung.",
+      "emailClientNotice": "Wir haben Ihre Anfrage erhalten. Der Termin ist noch nicht bestätigt; die Werkstatt wird Sie kontaktieren.",
+      "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
+      "emailSubject": "Werkstatt-Terminanfrage",
+      "emailBodyIntro": "Terminanfrage über die Website von Auto-Talleres Orihuela vorbereitet.",
+      "emailAvailabilityNotice": "Der gewünschte Termin und das Zeitfenster müssen von der Werkstatt bestätigt werden.",
+      "emailFields": {
+        "vehicleType": "Fahrzeugtyp",
+        "makeModel": "Marke und Modell",
+        "registration": "Kennzeichen",
+        "customerType": "Bestandskunde",
+        "operationType": "Grund des Besuchs",
+        "preferredDate": "Wunschtermin",
+        "preferredTime": "Bevorzugtes Zeitfenster",
+        "details": "Details",
+        "name": "Name",
+        "company": "Unternehmen",
+        "phone": "Telefon",
+        "email": "E-Mail",
+        "privacyAccepted": "Zustimmung zur Datenschutzerklärung",
+        "yes": "Ja"
+      },
+      "submissionSending": "Anfrage wird gesendet…",
+      "submissionError": "Ihre Anfrage konnte nicht gesendet werden. Bitte überprüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    }
+  },
+  "BudgetPage": {
+    "metadata": {
+      "title": "Werkstatt-Kostenvoranschlag anfragen",
+      "description": "Fordern Sie einen Kostenvoranschlag für Wartung, Diagnose oder Reparaturen an Transporter, Lkw, Bus oder Nutzfahrzeug bei Auto-Talleres Orihuela an.",
+      "openGraphTitle": "Kostenvoranschlag für Nutzfahrzeuge",
+      "openGraphDescription": "Teilen Sie uns mit, was Ihr Nutzfahrzeug benötigt, und bereiten Sie eine Kostenvoranschlagsanfrage an unsere Werkstatt in Orihuela vor."
+    },
+    "hero": {
+      "servicesLink": "Dienstleistungen",
+      "workshopLabel": "Werkstatt",
+      "eyebrow": "Kostenvoranschlag",
+      "titleLine1": "Ein klares Angebot",
+      "titleLine2": "damit Sie mobil bleiben.",
+      "description": "Teilen Sie uns mit, was Ihr Nutzfahrzeug benötigt. Wir prüfen Ihre Angaben, um Sie über die nächsten Schritte zu informieren.",
+      "vehicleScope": "Transporter · Lkw · Busse · FUSO",
+      "imageAlt": "Mehrere Nutzfahrzeuge vor einer modernen Anlage"
+    },
+    "intro": {
+      "eyebrow": "Kostenvoranschlagsanfrage",
+      "title": "Was benötigt Ihr Fahrzeug?",
+      "description": "Nennen Sie uns die wichtigsten Fahrzeugdaten und beschreiben Sie die gewünschte Arbeit. Je genauer Ihre Angaben sind, desto besser können wir Ihre Anfrage einschätzen.",
+      "steps": {
+        "vehicle": {
+          "title": "Fahrzeug identifizieren",
+          "description": "Wählen Sie Fahrzeugtyp und Modell; Kennzeichen und Kilometerstand können Sie optional ergänzen."
+        },
+        "work": {
+          "title": "Arbeiten beschreiben",
+          "description": "Teilen Sie uns mit, ob Sie Wartung, Reparatur, Diagnose oder eine andere Arbeit benötigen."
+        },
+        "contact": {
+          "title": "Kontakt zur Werkstatt",
+          "description": "Hinterlassen Sie Ihre Kontaktdaten, damit unser Team auf Ihre Anfrage antworten kann."
+        }
+      },
+      "contactTitle": "Möchten Sie lieber direkt mit der Werkstatt sprechen?",
+      "contactDescription": "Sie können uns auch direkt anrufen und Ihren Fall schildern.",
+      "callButton": "Werkstatt anrufen"
+    },
+    "form": {
+      "eyebrow": "Angaben zur Anfrage",
+      "title": "Anfrage vorbereiten",
+      "description": "Füllen Sie die Pflichtfelder aus und beschreiben Sie die gewünschten Arbeiten, damit die Werkstatt Ihre Anfrage prüfen kann.",
+      "sections": {
+        "vehicle": "01 · Fahrzeug",
+        "work": "02 · Gewünschte Arbeiten",
+        "contact": "03 · Kontaktdaten"
+      },
+      "fields": {
+        "vehicleType": "Fahrzeugtyp",
+        "vehicleTypePlaceholder": "Fahrzeugtyp auswählen",
+        "makeModel": "Marke und Modell",
+        "makeModelPlaceholder": "z. B. Mercedes-Benz Actros",
+        "registration": "Kennzeichen",
+        "registrationPlaceholder": "Optional",
+        "mileage": "Ungefährer Kilometerstand",
+        "mileagePlaceholder": "In Kilometern",
+        "operationType": "Art der Arbeit",
+        "operationTypePlaceholder": "Gewünschte Arbeit auswählen",
+        "details": "Beschreiben Sie Ihren Bedarf",
+        "detailsPlaceholder": "Beschreiben Sie Symptome, erforderliche Wartung oder zu prüfende Arbeiten…",
+        "name": "Vor- und Nachname",
+        "company": "Unternehmen (optional)",
+        "phone": "Telefonnummer",
+        "email": "E-Mail-Adresse",
+        "privacyPrefix": "Ich habe die",
+        "privacyLink": "Datenschutzerklärung",
+        "privacySuffix": " gelesen und akzeptiere sie."
+      },
+      "vehicleTypes": {
+        "van": "Transporter",
+        "truck": "Lkw",
+        "bus": "Bus",
+        "fuso": "FUSO-Fahrzeug",
+        "other": "Anderes Nutzfahrzeug"
+      },
+      "operationTypes": {
+        "maintenance": "Wartung",
+        "repair": "Reparatur",
+        "diagnosis": "Diagnose",
+        "other": "Sonstige Arbeiten"
+      },
+      "submit": "Angebotsanfrage senden",
+      "emailNotice": "Die Werkstatt prüft Ihre Angaben und kontaktiert Sie. Diese Anfrage ist noch kein bestätigter Kostenvoranschlag und enthält keine verbindliche Preiszusage.",
+      "emailClientNotice": "Wir haben Ihre Angebotsanfrage erhalten. Das Werkstattteam wird Sie kontaktieren.",
+      "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
+      "emailSubject": "Werkstatt-Kostenvoranschlag",
+      "emailBodyIntro": "Kostenvoranschlagsanfrage über die Website von Auto-Talleres Orihuela.",
+      "emailFields": {
+        "vehicleType": "Fahrzeugtyp",
+        "makeModel": "Marke und Modell",
+        "registration": "Kennzeichen",
+        "mileage": "Kilometerstand",
+        "operationType": "Gewünschte Arbeiten",
+        "details": "Details",
+        "name": "Name",
+        "company": "Unternehmen",
+        "phone": "Telefon",
+        "email": "E-Mail"
+      },
+      "submissionSending": "Anfrage wird gesendet…",
+      "submissionError": "Ihre Anfrage konnte nicht gesendet werden. Bitte überprüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    }
+  },
+  "SparePartsIndividuals": {
+    "breadcrumbLabel": "Brotkrumennavigation",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbParts": "Ersatzteile",
+    "breadcrumbIndividuals": "Privatkunden",
+    "contactHeading": "Benötigen Sie persönliche Beratung?",
+    "contactsUnavailable": "Für diese Abteilung sind keine Ansprechpartner verfügbar.",
+    "call": "Anrufen",
+    "callAriaLabel": "{name} anrufen",
+    "eyebrow": "Verkauf am Ersatzteilschalter",
+    "title": "Ersatzteile für Privatkunden",
+    "intro": "Finden Sie die gewünschte Ersatzteilkategorie und informieren Sie sich über das verfügbare Angebot.",
+    "openDetails": "Informationen zu {category} anzeigen",
+    "closeDetails": "Informationen zu {category} ausblenden",
+    "shippingNotice": "Kostenloser Versand auf das spanische Festland bei Bestellungen über 100 €. Für andere Bestellungen fallen 5 € Versandkosten an.",
+    "categories": {
+      "oils": {
+        "title": "Öle",
+        "description": "Erfragen Sie bei unserer Abteilung die Verfügbarkeit und passende Ersatzteilreferenzen für Ihr Fahrzeug."
+      },
+      "tires": {
+        "title": "Reifen",
+        "description": "Reifen von Bridgestone, Continental, Michelin und Pirelli."
+      },
+      "filters": {
+        "title": "Filter",
+        "description": "Erfragen Sie die Verfügbarkeit von Filtern, die zu Ihrem Fahrzeug passen."
+      },
+      "brakes": {
+        "title": "Bremsen",
+        "description": "Erfragen Sie die Verfügbarkeit von Ersatzteilen für das Bremssystem Ihres Fahrzeugs."
+      },
+      "antifreeze": {
+        "title": "Frostschutzmittel",
+        "description": "Erfragen Sie die Verfügbarkeit von Frostschutzmitteln und weiteren Fahrzeugflüssigkeiten."
+      },
+      "beltsRadiators": {
+        "title": "Riemen und Kühler",
+        "description": "Erfragen Sie die Verfügbarkeit von Riemen, Kühlern und zugehörigen Komponenten."
+      }
+    }
+  },
+  "Contact": {
+    "title": "Ihre Nutzfahrzeugwerkstatt in Orihuela",
+    "description": "Wir sind in Orihuela, Alicante, für die Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen für Sie da.",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "openingHours": "Öffnungszeiten",
+    "callButton": "Werkstatt anrufen",
+    "locationLabel": "Unser Standort",
+    "directionsButton": "Anfahrt",
+    "mapAlt": "Standort von Auto Talleres Orihuela in Orihuela, Alicante",
+    "mapAriaLabel": "Standort von Auto Talleres Orihuela auf Google Maps anzeigen",
+    "closed": "Geschlossen",
+    "days": {
+      "Lunes": "Montag",
+      "Martes": "Dienstag",
+      "Miércoles": "Mittwoch",
+      "Jueves": "Donnerstag",
+      "Viernes": "Freitag",
+      "Sábado": "Samstag",
+      "Domingo": "Sonntag"
+    },
+    "siteSettingsUnavailable": "Einige Kontaktdaten sind möglicherweise momentan nicht aktuell. Sie können uns weiterhin anrufen oder eine E-Mail senden.",
+    "openingHoursUnavailable": "Unsere Öffnungszeiten sind vorübergehend nicht verfügbar. Bitte kontaktieren Sie unser Team, um unsere Öffnungszeiten zu bestätigen. Wir bitten um Entschuldigung für die Unannehmlichkeiten."
+  },
+  "News": {
+    "metadata": {
+      "title": "Nachrichten",
+      "description": "Die neuesten Nachrichten von Auto Talleres Orihuela."
+    },
+    "title": "Nachrichten",
+    "description": "Die neuesten Nachrichten von Auto Talleres Orihuela."
+  },
+  "History": {
+    "metadata": {
+      "title": "Über uns | Auto-Talleres Orihuela",
+      "description": "Entdecken Sie die Geschichte, Erfahrung und Kompetenz von Auto-Talleres Orihuela S.L. im Kundendienst und bei Original-Ersatzteilen für Nutzfahrzeuge.",
+      "openGraph": {
+        "title": "Über uns | Auto-Talleres Orihuela",
+        "description": "Entdecken Sie die Entwicklung und Kompetenz von Auto-Talleres Orihuela S.L."
+      }
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "aboutUs": "Über uns",
+      "history": "Geschichte"
+    },
+    "hero": {
+      "eyebrow": "Über uns",
+      "titleLine1": "Mehr als vier Jahrzehnte",
+      "titleLine2": "im Dienste des",
+      "titleLine3": "Transportwesens.",
+      "description": "Unsere Leidenschaft in jedem Kilometer. Bei Auto Talleres Orihuela wissen wir aus erster Hand, was es bedeutet, auf ein Fahrzeug als Arbeitsmittel angewiesen zu sein."
+    },
+    "passion": {
+      "eyebrow": "Unsere Leidenschaft",
+      "titleLine1": "Ein zuverlässiger Partner für alle, die das Land",
+      "titleLine2": "in Bewegung halten.",
+      "paragraph1": "Bei Auto Talleres Orihuela, S.L. wissen wir, was es bedeutet, für die Arbeit auf ein Fahrzeug angewiesen zu sein. Wir sind Ansprechpartner für Hunderte von Transportunternehmen, Logistikunternehmen und Selbstständigen, die ihre Fahrzeuge in optimalem Zustand halten müssen.",
+      "paragraph2": "Diese Verantwortung motiviert uns, jeden Morgen mit demselben Engagement wie am ersten Tag unsere Türen zu öffnen."
+    },
+    "roots": {
+      "eyebrow": "Unsere Wurzeln",
+      "titleLine1": "Leidenschaft und familiäre",
+      "titleLine2": "Tradition.",
+      "subtitle": "Der Beginn eines Familienprojekts.",
+      "paragraph1": "Unsere Geschichte begann mit Francisco Parres Sánchez, der dieses Projekt mit einer klaren Vision gründete: der Region Vega Baja einen technischen Reparatur- und Wartungsservice für Nutzfahrzeuge zu bieten, der von Ehrlichkeit, Präzision und persönlicher Nähe geprägt ist.",
+      "paragraph2": "Was als familiäre technische Werkstatt begann, hat sich im Laufe der Jahre zu einer Referenz im Kundendienst unserer Region entwickelt, wobei die Werte von Engagement und technischer Qualität, die uns von Anfang an geprägt haben, erhalten geblieben sind."
+    },
+    "facilities": {
+      "eyebrow": "Unsere Einrichtungen",
+      "titleLine1": "Modernste Einrichtungen für Ihre",
+      "titleLine2": "Flotte.",
+      "paragraph1": "An einem strategisch gelegenen Standort an der Straße Murcia-Alicante, km 28, in Orihuela, verfügen wir über vollständig ausgestattete Einrichtungen, um schnell auf die Bedürfnisse unserer Kunden reagieren zu können.",
+      "paragraph2": "Unsere Arbeit umfasst mechanische, elektromechanische und Bremsarbeiten sowie die vorbeugende Wartung von Nutz- und Schwerfahrzeugen.",
+      "paragraph3": "Wir kümmern uns um Ihr Fahrzeug, damit Sie sich nur um Ihre Route kümmern müssen."
+    },
+    "specialization": {
+      "eyebrow": "Kundendienst und Original-Ersatzteile",
+      "titleLine1": "Spezialisten für das,",
+      "titleLine2": "was wir am besten können.",
+      "description": "Wir konzentrieren uns zu 100 % auf technischen Kundendienst und den Verkauf von Original-Ersatzteilen, unterstützt durch höchste Qualitätsstandards der Branche."
+    },
+    "specializations": {
+      "vans": {
+        "alt": "Mercedes-Benz Vans",
+        "title": "Mercedes-Benz Vans",
+        "description": "Umfassende Wartung und Original-Ersatzteile für Transporter mit Verbrennungsmotor wie Vito, Sprinter und Citan."
+      },
+      "truck": {
+        "alt": "Daimler Truck Spanien",
+        "title": "Daimler Truck Spanien",
+        "description": "Spezialisierte Unterstützung und Original-Ersatzteile für die Lkw-Baureihen Actros, Arocs, Atego und Unimog."
+      },
+      "buses": {
+        "alt": "Daimler Buses",
+        "title": "Daimler Buses",
+        "description": "Werkstattservice und Original-Ersatzteile für Busse und Reisebusse von Setra und Mercedes-Benz."
+      },
+      "fuso": {
+        "alt": "FUSO Trucks",
+        "title": "FUSO Trucks",
+        "description": "Offizieller technischer Service und Ersatzteile für die kompakte Lkw-Baureihe FUSO Canter."
+      }
+    },
+    "pillars": {
+      "eyebrow": "Unsere Säulen",
+      "titleLine1": "Sie und unser",
+      "titleLine2": "Team.",
+      "customers": {
+        "title": "Unsere Kunden",
+        "description": "Transportunternehmen und Firmen, die uns vertrauen, ihre Arbeitsfahrzeuge in einwandfreiem Zustand zu halten."
+      },
+      "team": {
+        "title": "Unser Team",
+        "description": "Engagierte, qualifizierte und kundennahe Fachkräfte, deren technische Erfahrung dafür sorgt, dass Ihr Fahrzeug in den besten Händen ist."
+      }
+    },
+    "closing": {
+      "eyebrow": "Auto-Talleres Orihuela",
+      "titleLine1": "Danke für Ihr",
+      "titleLine2": "Vertrauen.",
+      "titleLine3": "Wir fahren gemeinsam weiter."
+    }
+  },
+  "OpeningHours": {
+    "days": {
+      "Lunes": "Montag",
+      "Martes": "Dienstag",
+      "Miércoles": "Mittwoch",
+      "Jueves": "Donnerstag",
+      "Viernes": "Freitag",
+      "Sábado": "Samstag",
+      "Domingo": "Sonntag"
+    },
+    "closed": "Geschlossen"
+  },
+  "Cookies": {
+    "metadata": {
+      "title": "Cookie-Richtlinie",
+      "description": "Cookie-Richtlinie von Auto-Talleres Orihuela S.L."
+    },
+    "eyebrow": "Rechtliche Informationen",
+    "title": "Cookie-Richtlinie",
+    "intro": "Informationen über die Verwendung von Technologien zur Speicherung und zum Abruf von Daten auf dieser Website.",
+    "sections": {
+      "whatAre": {
+        "title": "Was sind Cookies?",
+        "content": "Cookies sind kleine Dateien, die Ihr Browser beim Besuch einer Website auf Ihrem Gerät speichern kann. Sie ermöglichen es, technische Informationen zu speichern, die für die ordnungsgemäße Funktion bestimmter Funktionen erforderlich sind."
+      },
+      "used": {
+        "title": "Verwendete Cookies",
+        "content": "Diese Website verwendet ausschließlich technische Cookies, die für ihren Betrieb und ihre Sicherheit erforderlich sind. Es werden keine Werbe-Cookies eingesetzt und keine kommerziellen Profile anhand von Cookies erstellt."
+      },
+      "management": {
+        "title": "Verwaltung von Cookies",
+        "content": "Sie können Cookies über die Einstellungen Ihres Browsers zulassen, blockieren oder löschen. Bitte beachten Sie, dass die Deaktivierung technischer Cookies die Funktion bestimmter Bereiche der Website beeinträchtigen kann."
+      },
+      "updates": {
+        "title": "Aktualisierungen",
+        "content": "Diese Richtlinie kann aktualisiert werden, um technische oder rechtliche Änderungen oder Änderungen bei der Verwendung von Cookies widerzuspiegeln. Wir empfehlen, sie regelmäßig zu überprüfen."
+      }
+    }
+  },
+  "Legal": {
+    "metadata": {
+      "title": "Impressum",
+      "description": "Impressum von Auto-Talleres Orihuela S.L."
+    },
+    "eyebrow": "Rechtliche Informationen",
+    "title": "Impressum",
+    "intro": "Bedingungen für den Zugang und die Nutzung der Website von Auto-Talleres Orihuela S.L.",
+    "sections": {
+      "ownership": {
+        "title": "Eigentümer der Website",
+        "content": "Diese Website ist Eigentum von Autotalleres Orihuela S.L. mit der spanischen Steueridentifikationsnummer B03934908 und Sitz in Carretera Murcia-Alicante, km 28, 03300 Orihuela, Alicante, Spanien. Für Anfragen können Sie uns telefonisch unter 966 74 44 66 oder per E-Mail unter orihuela.ato@autotalleresorihuela.es kontaktieren."
+      },
+      "purpose": {
+        "title": "Zweck",
+        "content": "Diese Website dient zu Informationszwecken und stellt die von der Werkstatt angebotenen Wartungs-, Diagnose- und Reparaturleistungen vor. Die veröffentlichten Informationen stellen kein vertragliches Angebot dar und können bei Bedarf aktualisiert werden."
+      },
+      "use": {
+        "title": "Nutzung der Website",
+        "content": "Die Nutzer verpflichten sich, die Website rechtmäßig, sorgfältig und respektvoll zu nutzen und Handlungen zu vermeiden, die ihre Sicherheit, Funktionsweise oder Inhalte beeinträchtigen könnten."
+      },
+      "intellectualProperty": {
+        "title": "Geistiges Eigentum",
+        "content": "Die Texte, Bilder, Gestaltungselemente, Logos und sonstigen Inhalte dieser Website sind durch die geltenden Rechtsvorschriften geschützt. Ihre Vervielfältigung, Verbreitung oder Bearbeitung ist ohne vorherige Genehmigung des Eigentümers nicht gestattet, soweit dies nicht gesetzlich erlaubt ist."
+      },
+      "liability": {
+        "title": "Haftung",
+        "content": "Auto-Talleres Orihuela S.L. bemüht sich, die Informationen auf der Website aktuell und korrekt zu halten, kann jedoch die vollständige Fehler- oder Unterbrechungsfreiheit nicht garantieren. Die Nutzung der Informationen erfolgt auf eigene Verantwortung des Nutzers."
+      }
+    }
+  },
+  "Privacy": {
+    "metadata": {
+      "title": "Datenschutzerklärung",
+      "description": "Datenschutzerklärung von Auto-Talleres Orihuela S.L."
+    },
+    "eyebrow": "Rechtliche Informationen",
+    "title": "Datenschutzerklärung",
+    "intro": "So verarbeiten wir die personenbezogenen Daten, die Sie uns bei der Kontaktaufnahme mit Auto-Talleres Orihuela mitteilen.",
+    "sections": {
+      "controller": {
+        "title": "Verantwortlicher für die Datenverarbeitung",
+        "content": "Verantwortlicher für die Datenverarbeitung ist Autotalleres Orihuela S.L. mit der spanischen Steueridentifikationsnummer B03934908 und Sitz in Carretera Murcia-Alicante, km 28, 03300 Orihuela, Alicante, Spanien. Sie können uns unter orihuela.ato@autotalleresorihuela.es oder telefonisch unter 966 74 44 66 kontaktieren."
+      },
+      "dataAndPurpose": {
+        "title": "Daten und Zweck",
+        "content": "Wir verarbeiten die Kontaktdaten und die Informationen, die Sie uns im Rahmen Ihrer Anfragen mitteilen, um Ihre Anfrage zu bearbeiten, Fragen zu beantworten und eine daraus entstehende berufliche oder geschäftliche Beziehung zu verwalten."
+      },
+      "legalBasis": {
+        "title": "Rechtsgrundlage und Speicherdauer",
+        "content": "Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung bei der Kontaktaufnahme und gegebenenfalls zur Durchführung vorvertraglicher Maßnahmen oder zur Erfüllung eines Vertragsverhältnisses. Die Daten werden so lange gespeichert, wie dies zur Bearbeitung Ihrer Anfrage und zur Erfüllung der geltenden gesetzlichen Verpflichtungen erforderlich ist."
+      },
+      "recipients": {
+        "title": "Empfänger",
+        "content": "Personenbezogene Daten werden nicht an Dritte weitergegeben, es sei denn, dies ist gesetzlich vorgeschrieben oder für die Erbringung der angeforderten Leistung erforderlich. Dienstleister, die möglicherweise Zugriff auf personenbezogene Daten haben, handeln unter den entsprechenden gesetzlichen Garantien."
+      },
+      "rights": {
+        "title": "Ihre Rechte",
+        "content": "Sie können Auskunft, Berichtigung, Löschung, Widerspruch, Einschränkung der Verarbeitung oder Übertragbarkeit Ihrer personenbezogenen Daten beantragen, indem Sie an orihuela.ato@autotalleresorihuela.es schreiben. Sie können außerdem eine Beschwerde bei der zuständigen Datenschutzbehörde einreichen."
+      }
+    }
+  },
+  "HomeMetadata": {
+    "title": "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz Service",
+    "description": "Autorisierter Mercedes-Benz Service in Orihuela, Alicante. Wartung, Diagnose und Reparatur von Nutzfahrzeugen.",
+    "openGraphTitle": "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz Service",
+    "openGraphDescription": "Wartung, Diagnose und Reparatur von Nutzfahrzeugen in Orihuela."
+  },
+  "ServicesMetadata": {
+    "title": "Dienstleistungen für Nutzfahrzeuge",
+    "description": "Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen in Orihuela, Alicante.",
+    "openGraphTitle": "Dienstleistungen für Nutzfahrzeuge",
+    "openGraphDescription": "Wartung, Diagnose und Reparatur von Nutzfahrzeugen in Orihuela, Alicante."
+  },
+  "FleetCustomersPage": {
+    "metadata": {
+      "title": "Flottenservice in Orihuela",
+      "description": "Werkstattservice für Flotten von Lkw, Transportern und Nutzfahrzeugen in Orihuela, Alicante.",
+      "openGraphTitle": "Flottenservice | Auto-Talleres Orihuela",
+      "openGraphDescription": "Ein Werkstattservice, der Ihre Flotte in Bewegung hält."
+    },
+    "hero": {
+      "imageAlt": "Lkw und Nutzfahrzeuge auf der Straße",
+      "servicesLink": "Dienstleistungen",
+      "workshopLabel": "Werkstatt",
+      "eyebrow": "Flottenkunden",
+      "titleLine1": "Ihre Flotte,",
+      "titleLine2": "stets in Bewegung.",
+      "description": "Ein Werkstattservice für Unternehmen und Fachleute, die täglich auf ihre Fahrzeuge angewiesen sind.",
+      "callButton": "Mit der Werkstatt sprechen"
+    },
+    "introduction": {
+      "eyebrow": "Ein Partner für Ihren Betrieb",
+      "titleLine1": "Weniger Zeit",
+      "titleLine2": "abseits der Straße.",
+      "description": "Wir wissen, dass jedes ausgefallene Fahrzeug Ihr Unternehmen beeinträchtigt. Deshalb arbeiten wir technisch, direkt und mit Blick auf die Einsatzbereitschaft Ihrer Flotte.",
+      "detail": "Wir betreuen Lkw, Transporter und Nutzfahrzeuge mit dem Ziel, jede Arbeit klar, sorgfältig und passend zu den tatsächlichen Anforderungen Ihres Betriebs auszuführen."
+    },
+    "services": {
+      "eyebrow": "Betreuung für Flotten",
+      "titleLine1": "Ein Service, der Ihren",
+      "titleLine2": "Arbeitsrhythmus versteht.",
+      "items": {
+        "planning": {
+          "title": "Planung",
+          "description": "Wir koordinieren Wartungs- und Reparaturbedarfe, damit Sie Ihren Betrieb leichter organisieren können."
+        },
+        "maintenance": {
+          "title": "Wartung und Reparatur",
+          "description": "Wir arbeiten an den mechanischen und elektronischen Systemen Ihrer Fahrzeuge nach technischen und zuverlässigen Kriterien."
+        },
+        "communication": {
+          "title": "Direkte Kommunikation",
+          "description": "Wir halten Sie während des gesamten Ablaufs auf dem Laufenden, damit Sie fundiert entscheiden können."
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "Sprechen wir über Ihre Flotte",
+      "titleLine1": "Eine Werkstatt bereit,",
+      "titleLine2": "weiterzufahren.",
+      "description": "Erzählen Sie uns, was Ihre Fahrzeuge brauchen. Unser Team zeigt Ihnen den besten Weg dafür auf.",
+      "callButton": "Werkstatt anrufen"
+    },
+    "form": {
+      "eyebrow": "Geschäftliche Anfrage",
+      "title": "Sprechen wir über Ihren Fuhrpark",
+      "description": "Teilen Sie uns mit, welche Fahrzeuge Sie verwalten und welche Unterstützung Sie benötigen. Unser Team kann Ihre Anfrage prüfen und Sie über verfügbare Möglichkeiten informieren.",
+      "directContactNote": "Möchten Sie Ihr Anliegen lieber direkt schildern? Sie können unsere Werkstatt auch anrufen.",
+      "sections": {
+        "company": "01 · Unternehmen und Fuhrpark",
+        "needs": "02 · Bedarf",
+        "contact": "03 · Kontaktperson"
+      },
+      "fields": {
+        "company": "Unternehmensname",
+        "taxId": "Steuernummer",
+        "fleetSize": "Anzahl der Fahrzeuge",
+        "vehicleTypes": "Fahrzeugtypen im Fuhrpark",
+        "serviceType": "Wie können wir helfen?",
+        "serviceTypePlaceholder": "Art der Anfrage auswählen",
+        "details": "Weitere Angaben (optional)",
+        "detailsPlaceholder": "Beschreiben Sie den Bedarf Ihres Fuhrparks, gewünschte Leistungen oder weitere hilfreiche Informationen...",
+        "contactName": "Name der Kontaktperson",
+        "email": "Geschäftliche E-Mail-Adresse",
+        "phone": "Telefonnummer",
+        "privacyPrefix": "Ich habe die",
+        "privacyLink": "Datenschutzerklärung",
+        "privacySuffix": " gelesen und akzeptiere sie."
+      },
+      "vehicleTypes": {
         "vans": "Transporter",
         "trucks": "Lkw",
         "buses": "Busse",
         "fuso": "FUSO",
-        "aboutUs": "Über uns",
-        "contact": "Ansprechpartner",
-        "history": "Geschichte",
-        "interestingLinks": "Nützliche Links",
-        "news": "Nachrichten"
-    },
-    "Hero": {
-        "imageAlt": "Mercedes-Benz Nutzfahrzeuge",
-        "title": "Nutzfahrzeuge, bereit für den nächsten Einsatz",
-        "description": "Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen in Orihuela.",
-        "button": "Werkstatt anrufen"
-    },
-    "FloatingAppointment": {
-        "ariaLabel": "Termin vereinbaren",
-        "request": "TERMIN",
-        "appointment": "VEREINBAREN"
-    },
-    "Services": {
-        "title": "Service für Ihren Arbeitsalltag",
-        "description": "Wir warten und reparieren Nutzfahrzeuge, die zum Arbeitsalltag von Fachleuten und Unternehmen gehören. Von der vorbeugenden Wartung über die Diagnose bis zur Reparatur arbeiten wir dafür, dass Ihr Fahrzeug einsatzbereit bleibt.",
-        "cards": {
-            "maintenance": {
-                "alt": "Wartung eines Nutzfahrzeugs",
-                "title": "Wartung",
-                "description": "Inspektionen, Ölwechsel, Filter, Flüssigkeiten und vorbeugende Wartung, damit Ihr Fahrzeug in optimalem Zustand bleibt."
-            },
-            "diagnosis": {
-                "alt": "Diagnose eines Nutzfahrzeugs",
-                "title": "Diagnose",
-                "description": "Elektronische Diagnose zur präzisen Erkennung von Fehlern und für eine effiziente Reparatur."
-            },
-            "repairs": {
-                "alt": "Reparatur eines Nutzfahrzeugs",
-                "title": "Reparaturen",
-                "description": "Mechanische und elektronische Arbeiten zur Behebung von Störungen und zur Sicherstellung der Einsatzbereitschaft Ihres Fahrzeugs."
-            }
-        }
-    },
-    "Features": {
-        "title": "Warum uns vertrauen?",
-        "description": "Erfahrung, Technologie und qualifizierte Fachkräfte, damit Ihr Fahrzeug stets in bestem Zustand bleibt.",
-        "items": {
-            "specializedTechnicians": {
-                "title": "Spezialisierte Techniker",
-                "description": "Qualifizierte Fachkräfte, die auf die Anforderungen von Nutzfahrzeugen vorbereitet sind."
-            },
-            "qualityParts": {
-                "title": "Qualitätsersatzteile",
-                "description": "Ausgewählte Komponenten für zuverlässige Leistung bei jeder Reparatur und Wartung."
-            },
-            "specializedEquipment": {
-                "title": "Spezialausrüstung",
-                "description": "Moderne Technologie und geeignete Werkzeuge für präzise Diagnosen und Reparaturen."
-            },
-            "trustAndWarranty": {
-                "title": "Vertrauen und Garantie",
-                "description": "Wir arbeiten nach professionellen Verfahren und stellen sicher, dass jeder Eingriff unseren Qualitätsstandards entspricht."
-            }
-        }
-    },
-    "Footer": {
-        "description": "Spezialwerkstatt für Nutzfahrzeuge, Lkw und Transporter. Wartung, Diagnose und Reparatur für Fachleute und Unternehmen.",
-        "services": {
-            "title": "Leistungen",
-            "maintenance": "Wartung",
-            "diagnosis": "Diagnose",
-            "repairs": "Reparaturen",
-            "commercialVehicles": "Nutzfahrzeuge"
-        },
-        "company": {
-            "title": "Unternehmen",
-            "aboutUs": "Über uns",
-            "contact": "Kontakt",
-            "workWithUs": "Karriere"
-        },
-        "information": {
-            "title": "Informationen",
-            "legalNotice": "Impressum",
-            "privacyPolicy": "Datenschutzerklärung",
-            "cookies": "Cookies"
-        },
-        "social": {
-            "title": "Folgen Sie uns",
-            "googleReviews": "Google-Bewertungen"
-        },
-        "copyright": "Alle Rechte vorbehalten.",
-        "trademark": "Mercedes-Benz® ist eine eingetragene Marke der Mercedes-Benz Group AG."
-    },
-    "ContactPage": {
-        "metadata": {
-            "title": "Kontakt",
-            "description": "Kontaktieren Sie Auto-Talleres Orihuela S.L. Lernen Sie unser Team kennen und finden Sie die Kontaktdaten der Verantwortlichen in den einzelnen Abteilungen.",
-            "openGraphTitle": "Kontakt",
-            "openGraphDescription": "Lernen Sie das Team von Auto-Talleres Orihuela S.L. kennen und kontaktieren Sie die Verantwortlichen der einzelnen Abteilungen."
-        },
-        "hero": {
-            "imageAlt": "Fahrzeughilfe",
-            "eyebrow": "Kontakt",
-            "titleLine1": "Wir sind hier,",
-            "titleLine2": "um Ihnen zu helfen.",
-            "description": "Benötigen Sie Unterstützung, haben Sie eine Frage oder möchten Sie mit unserem Team sprechen? Kontaktieren Sie uns direkt.",
-            "callButton": "Werkstatt anrufen",
-            "emailButton": "E-Mail senden"
-        }
-    },
-    "ContactPeopleSection": {
-        "eyebrow": "Unser Team",
-        "title": "Ihre Ansprechpartner",
-        "description": "Kontaktieren Sie direkt die zuständige Person in der gewünschten Abteilung."
-    },
-    "ContactDepartments": {
-        "Taller": "Werkstatt",
-        "Recambios": "Ersatzteile",
-        "Administración": "Verwaltung",
-        "Ventas": "Vertrieb"
-    },
-    "WorkWithUs": {
-        "breadcrumbHome": "Startseite",
-        "breadcrumbCurrent": "Karriere",
-        "title": "Werden Sie Teil unseres Teams",
-        "description": "Wenn Sie Teil von Auto Talleres Orihuela werden möchten, senden Sie uns Ihre Kontaktdaten und Ihren Lebenslauf. Wir prüfen Ihre Bewerbung und setzen uns mit Ihnen in Verbindung.",
-        "metadata": {
-            "title": "Karriere",
-            "description": "Werden Sie Teil des Teams von Auto-Talleres Orihuela. Senden Sie Ihre Bewerbung für die Arbeit mit Nutzfahrzeugen in Orihuela.",
-            "openGraphTitle": "Karriere | Auto-Talleres Orihuela",
-            "openGraphDescription": "Senden Sie Ihre Bewerbung und werden Sie Teil unseres Teams in Orihuela."
-        },
-        "form": {
-            "nameLabel": "Name:",
-            "emailLabel": "E-Mail-Adresse:",
-            "phoneLabel": "Telefon:",
-            "messageLabel": "Nachricht:",
-            "cvLabel": "Lebenslauf:",
-            "selectCv": "Lebenslauf auswählen",
-            "pdfHelp": "Nur PDF-Dateien bis maximal 5 MB.",
-            "privacyConsentPrefix": "Ich habe die",
-            "privacyPolicyLink": "Datenschutzerklärung",
-            "privacyConsentSuffix": "gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Bewerbung zu.",
-            "captchaLabel": "Ich bin kein Roboter",
-            "captchaNotice": "Vorläufiger CAPTCHA-Platzhalter. Diese visuelle Prüfung bestätigt noch nicht, dass Sie ein Mensch sind.",
-            "successMessage": "Ihre Bewerbung wurde erfolgreich gesendet. Vielen Dank für Ihr Interesse.",
-            "cancelButton": "Abbrechen",
-            "submitButton": "Bewerbung senden",
-            "sendingButton": "Wird gesendet...",
-            "errors": {
-                "pdfRequired": "Bitte fügen Sie Ihren Lebenslauf als PDF-Datei bei.",
-                "invalidPdf": "Bitte fügen Sie eine gültige PDF-Datei bei.",
-                "fileTooLarge": "Die Datei überschreitet die Grenze von 5 MB.",
-                "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-                "termsRequired": "Sie müssen die Datenschutzerklärung akzeptieren, um Ihre Bewerbung zu senden.",
-                "emailNotConfigured": "Der Bewerbungseingang ist noch nicht konfiguriert. Bitte kontaktieren Sie das Unternehmen auf anderem Weg.",
-                "sendFailed": "Ihre Bewerbung konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.",
-                "network": "Der Server konnte nicht erreicht werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
-            }
-        }
-    },
-    "AppointmentPage": {
-        "metadata": {
-            "title": "Werkstatttermin anfragen",
-            "description": "Vereinbaren Sie einen Termin für Ihren Transporter, Lkw, Bus oder Ihr Nutzfahrzeug bei Auto-Talleres Orihuela.",
-            "openGraphTitle": "Werkstatttermin",
-            "openGraphDescription": "Planen Sie Ihren Werkstattbesuch und stellen Sie eine Terminanfrage für Ihr Nutzfahrzeug."
-        },
-        "hero": {
-            "servicesLink": "Dienstleistungen",
-            "workshopLabel": "Werkstatt",
-            "eyebrow": "Termin",
-            "titleLine1": "Planen Sie Ihren Besuch",
-            "titleLine2": "in unserer Werkstatt.",
-            "description": "Fragen Sie einen Termin für Ihr Nutzfahrzeug an und schildern Sie uns Ihren Bedarf. Geben Sie Ihren Wunschtermin an, damit unser Team Ihre Anfrage prüfen kann.",
-            "vehicleScope": "Transporter · Lkw · Busse · FUSO",
-            "imageAlt": "Nutzfahrzeuge vor einer modernen Anlage"
-        },
-        "intro": {
-            "eyebrow": "Besuch planen",
-            "title": "Damit Ihr Betrieb in Bewegung bleibt",
-            "description": "Nennen Sie uns die Fahrzeugdaten und den Grund Ihres Besuchs, damit wir Ihre Terminanfrage prüfen können.",
-            "steps": {
-                "vehicle": {
-                    "title": "Fahrzeug identifizieren",
-                    "description": "Geben Sie Fahrzeugtyp, Marke, Modell und Kennzeichen an."
-                },
-                "work": {
-                    "title": "Bedarf beschreiben",
-                    "description": "Beschreiben Sie die benötigte Wartung, Störung oder Reparatur."
-                },
-                "date": {
-                    "title": "Verfügbarkeit angeben",
-                    "description": "Wählen Sie Ihren Wunschtermin und ein bevorzugtes Zeitfenster."
-                },
-                "contact": {
-                    "title": "Kontaktdaten hinterlassen",
-                    "description": "Unser Team erhält so die nötigen Informationen, um auf Ihre Anfrage zu antworten."
-                }
-            },
-            "contactTitle": "Möchten Sie mit der Werkstatt sprechen?",
-            "contactDescription": "Sie können uns auch direkt anrufen und Ihr Anliegen schildern.",
-            "callButton": "Werkstatt anrufen"
-        },
-        "form": {
-            "eyebrow": "Terminanfrage",
-            "title": "Besuch vorbereiten",
-            "description": "Geben Sie die Fahrzeugdaten ein, beschreiben Sie die benötigten Arbeiten und nennen Sie Ihren Wunschtermin.",
-            "sections": {
-                "vehicle": "01 · Fahrzeug",
-                "appointment": "02 · Termin und Arbeit",
-                "contact": "03 · Kontaktdaten"
-            },
-            "fields": {
-                "vehicleType": "Fahrzeugtyp",
-                "vehicleTypePlaceholder": "Fahrzeugtyp auswählen",
-                "makeModel": "Marke und Modell",
-                "makeModelPlaceholder": "z. B. Mercedes-Benz Actros",
-                "registration": "Kennzeichen",
-                "registrationPlaceholder": "Kennzeichen eingeben",
-                "customerType": "Sind Sie bereits Kunde?",
-                "operationType": "Grund des Besuchs",
-                "operationTypePlaceholder": "Grund auswählen",
-                "preferredDate": "Wunschtermin",
-                "preferredDateHint": "Der gewünschte Termin ist unverbindlich und muss von der Werkstatt bestätigt werden.",
-                "preferredTime": "Bevorzugtes Zeitfenster",
-                "preferredTimePlaceholder": "Zeitfenster auswählen",
-                "details": "Beschreiben Sie Ihren Bedarf",
-                "detailsPlaceholder": "Beschreiben Sie die Wartung, Störung, Symptome oder benötigten Arbeiten...",
-                "name": "Vor- und Nachname",
-                "company": "Unternehmen (optional)",
-                "phone": "Telefonnummer",
-                "email": "E-Mail-Adresse",
-                "privacyPrefix": "Ich habe die",
-                "privacyLink": "Datenschutzerklärung",
-                "privacySuffix": " gelesen und akzeptiere sie."
-            },
-            "vehicleTypes": {
-                "van": "Transporter",
-                "truck": "Lkw",
-                "bus": "Bus",
-                "fuso": "FUSO-Fahrzeug",
-                "other": "Anderes Nutzfahrzeug"
-            },
-            "customerTypes": {
-                "yes": "Ja",
-                "no": "Nein"
-            },
-            "operationTypes": {
-                "maintenance": "Wartung oder Inspektion",
-                "repair": "Störung oder Reparatur",
-                "diagnosis": "Diagnose",
-                "other": "Sonstige Arbeiten"
-            },
-            "preferredTimes": {
-                "morning": "Vormittags",
-                "afternoon": "Nachmittags",
-                "any": "Jedes verfügbare Zeitfenster"
-            },
-            "submit": "Terminanfrage vorbereiten",
-            "emailNotice": "Beim Fortfahren öffnet sich das E-Mail-Programm Ihres Geräts mit der vorbereiteten Anfrage. Sie müssen die Nachricht dort prüfen und selbst senden.",
-            "emailClientNotice": "Wenn sich Ihr E-Mail-Programm nicht öffnet, können Sie unsere Werkstatt direkt kontaktieren. Ihre Anfrage gilt noch nicht als bestätigter Termin.",
-            "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
-            "emailSubject": "Werkstatt-Terminanfrage",
-            "emailBodyIntro": "Terminanfrage über die Website von Auto-Talleres Orihuela vorbereitet.",
-            "emailAvailabilityNotice": "Der gewünschte Termin und das Zeitfenster müssen von der Werkstatt bestätigt werden.",
-            "emailFields": {
-                "vehicleType": "Fahrzeugtyp",
-                "makeModel": "Marke und Modell",
-                "registration": "Kennzeichen",
-                "customerType": "Bestandskunde",
-                "operationType": "Grund des Besuchs",
-                "preferredDate": "Wunschtermin",
-                "preferredTime": "Bevorzugtes Zeitfenster",
-                "details": "Details",
-                "name": "Name",
-                "company": "Unternehmen",
-                "phone": "Telefon",
-                "email": "E-Mail",
-                "privacyAccepted": "Zustimmung zur Datenschutzerklärung",
-                "yes": "Ja"
-            }
-        }
-    },
-    "BudgetPage": {
-        "metadata": {
-            "title": "Werkstatt-Kostenvoranschlag anfragen",
-            "description": "Fordern Sie einen Kostenvoranschlag für Wartung, Diagnose oder Reparaturen an Transporter, Lkw, Bus oder Nutzfahrzeug bei Auto-Talleres Orihuela an.",
-            "openGraphTitle": "Kostenvoranschlag für Nutzfahrzeuge",
-            "openGraphDescription": "Teilen Sie uns mit, was Ihr Nutzfahrzeug benötigt, und bereiten Sie eine Kostenvoranschlagsanfrage an unsere Werkstatt in Orihuela vor."
-        },
-        "hero": {
-            "servicesLink": "Dienstleistungen",
-            "workshopLabel": "Werkstatt",
-            "eyebrow": "Kostenvoranschlag",
-            "titleLine1": "Ein klares Angebot",
-            "titleLine2": "damit Sie mobil bleiben.",
-            "description": "Teilen Sie uns mit, was Ihr Nutzfahrzeug benötigt. Wir prüfen Ihre Angaben, um Sie über die nächsten Schritte zu informieren.",
-            "vehicleScope": "Transporter · Lkw · Busse · FUSO",
-            "imageAlt": "Mehrere Nutzfahrzeuge vor einer modernen Anlage"
-        },
-        "intro": {
-            "eyebrow": "Kostenvoranschlagsanfrage",
-            "title": "Was benötigt Ihr Fahrzeug?",
-            "description": "Nennen Sie uns die wichtigsten Fahrzeugdaten und beschreiben Sie die gewünschte Arbeit. Je genauer Ihre Angaben sind, desto besser können wir Ihre Anfrage einschätzen.",
-            "steps": {
-                "vehicle": {
-                    "title": "Fahrzeug identifizieren",
-                    "description": "Wählen Sie Fahrzeugtyp und Modell; Kennzeichen und Kilometerstand können Sie optional ergänzen."
-                },
-                "work": {
-                    "title": "Arbeiten beschreiben",
-                    "description": "Teilen Sie uns mit, ob Sie Wartung, Reparatur, Diagnose oder eine andere Arbeit benötigen."
-                },
-                "contact": {
-                    "title": "Kontakt zur Werkstatt",
-                    "description": "Hinterlassen Sie Ihre Kontaktdaten, damit unser Team auf Ihre Anfrage antworten kann."
-                }
-            },
-            "contactTitle": "Möchten Sie lieber direkt mit der Werkstatt sprechen?",
-            "contactDescription": "Sie können uns auch direkt anrufen und Ihren Fall schildern.",
-            "callButton": "Werkstatt anrufen"
-        },
-        "form": {
-            "eyebrow": "Angaben zur Anfrage",
-            "title": "Anfrage vorbereiten",
-            "description": "Füllen Sie die Pflichtfelder aus und prüfen Sie Ihre Angaben, bevor die E-Mail vorbereitet wird.",
-            "sections": {
-                "vehicle": "01 · Fahrzeug",
-                "work": "02 · Gewünschte Arbeiten",
-                "contact": "03 · Kontaktdaten"
-            },
-            "fields": {
-                "vehicleType": "Fahrzeugtyp",
-                "vehicleTypePlaceholder": "Fahrzeugtyp auswählen",
-                "makeModel": "Marke und Modell",
-                "makeModelPlaceholder": "z. B. Mercedes-Benz Actros",
-                "registration": "Kennzeichen",
-                "registrationPlaceholder": "Optional",
-                "mileage": "Ungefährer Kilometerstand",
-                "mileagePlaceholder": "In Kilometern",
-                "operationType": "Art der Arbeit",
-                "operationTypePlaceholder": "Gewünschte Arbeit auswählen",
-                "details": "Beschreiben Sie Ihren Bedarf",
-                "detailsPlaceholder": "Beschreiben Sie Symptome, erforderliche Wartung oder zu prüfende Arbeiten…",
-                "name": "Vor- und Nachname",
-                "company": "Unternehmen (optional)",
-                "phone": "Telefonnummer",
-                "email": "E-Mail-Adresse",
-                "privacyPrefix": "Ich habe die",
-                "privacyLink": "Datenschutzerklärung",
-                "privacySuffix": " gelesen und akzeptiere sie."
-            },
-            "vehicleTypes": {
-                "van": "Transporter",
-                "truck": "Lkw",
-                "bus": "Bus",
-                "fuso": "FUSO-Fahrzeug",
-                "other": "Anderes Nutzfahrzeug"
-            },
-            "operationTypes": {
-                "maintenance": "Wartung",
-                "repair": "Reparatur",
-                "diagnosis": "Diagnose",
-                "other": "Sonstige Arbeiten"
-            },
-            "submit": "Anfrage per E-Mail vorbereiten",
-            "emailNotice": "Beim Klicken auf die Schaltfläche öffnet sich das E-Mail-Programm Ihres Geräts mit der vorbereiteten Anfrage. Sie müssen die Nachricht dort prüfen und selbst senden; dieses Formular übermittelt die Daten nicht direkt an einen Server.",
-            "emailClientNotice": "Wenn sich Ihr E-Mail-Programm nicht öffnet, können Sie uns anrufen oder direkt per E-Mail kontaktieren.",
-            "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
-            "emailSubject": "Werkstatt-Kostenvoranschlag",
-            "emailBodyIntro": "Kostenvoranschlagsanfrage über die Website von Auto-Talleres Orihuela.",
-            "emailFields": {
-                "vehicleType": "Fahrzeugtyp",
-                "makeModel": "Marke und Modell",
-                "registration": "Kennzeichen",
-                "mileage": "Kilometerstand",
-                "operationType": "Gewünschte Arbeiten",
-                "details": "Details",
-                "name": "Name",
-                "company": "Unternehmen",
-                "phone": "Telefon",
-                "email": "E-Mail"
-            }
-        }
-    },
-    "SparePartsIndividuals": {
-        "breadcrumbLabel": "Brotkrumennavigation",
-        "breadcrumbHome": "Startseite",
-        "breadcrumbParts": "Ersatzteile",
-        "breadcrumbIndividuals": "Privatkunden",
-        "contactHeading": "Benötigen Sie persönliche Beratung?",
-        "contactsUnavailable": "Für diese Abteilung sind keine Ansprechpartner verfügbar.",
-        "call": "Anrufen",
-        "callAriaLabel": "{name} anrufen",
-        "eyebrow": "Verkauf am Ersatzteilschalter",
-        "title": "Ersatzteile für Privatkunden",
-        "intro": "Finden Sie die gewünschte Ersatzteilkategorie und informieren Sie sich über das verfügbare Angebot.",
-        "openDetails": "Informationen zu {category} anzeigen",
-        "closeDetails": "Informationen zu {category} ausblenden",
-        "shippingNotice": "Kostenloser Versand auf das spanische Festland bei Bestellungen über 100 €. Für andere Bestellungen fallen 5 € Versandkosten an.",
-        "categories": {
-            "oils": {
-                "title": "Öle",
-                "description": "Erfragen Sie bei unserer Abteilung die Verfügbarkeit und passende Ersatzteilreferenzen für Ihr Fahrzeug."
-            },
-            "tires": {
-                "title": "Reifen",
-                "description": "Reifen von Bridgestone, Continental, Michelin und Pirelli."
-            },
-            "filters": {
-                "title": "Filter",
-                "description": "Erfragen Sie die Verfügbarkeit von Filtern, die zu Ihrem Fahrzeug passen."
-            },
-            "brakes": {
-                "title": "Bremsen",
-                "description": "Erfragen Sie die Verfügbarkeit von Ersatzteilen für das Bremssystem Ihres Fahrzeugs."
-            },
-            "antifreeze": {
-                "title": "Frostschutzmittel",
-                "description": "Erfragen Sie die Verfügbarkeit von Frostschutzmitteln und weiteren Fahrzeugflüssigkeiten."
-            },
-            "beltsRadiators": {
-                "title": "Riemen und Kühler",
-                "description": "Erfragen Sie die Verfügbarkeit von Riemen, Kühlern und zugehörigen Komponenten."
-            }
-        }
-    },
-    "Contact": {
-        "title": "Ihre Nutzfahrzeugwerkstatt in Orihuela",
-        "description": "Wir sind in Orihuela, Alicante, für die Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen für Sie da.",
-        "phone": "Telefon",
+        "other": "Andere Nutzfahrzeuge"
+      },
+      "vehicleTypesRequired": "Wählen Sie mindestens einen Fahrzeugtyp aus.",
+      "serviceTypes": {
+        "maintenance": "Wartung und Inspektionen",
+        "diagnosisRepair": "Diagnose und Reparaturen",
+        "spareParts": "Original-Ersatzteile",
+        "fleetSupport": "Informationen zu Fuhrparkservices",
+        "other": "Sonstige Anfrage"
+      },
+      "submit": "Anfrage senden",
+      "emailNotice": "Unser Flottenteam prüft Ihre Anfrage und wird Sie kontaktieren.",
+      "emailClientNotice": "Wir haben Ihre Anfrage erhalten. Unser Flottenteam wird Sie kontaktieren.",
+      "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
+      "emailSubject": "Anfrage zu Fuhrparkservices",
+      "emailBodyIntro": "Fuhrparkanfrage, vorbereitet über die Website von Auto-Talleres Orihuela.",
+      "emailFields": {
+        "company": "Unternehmen",
+        "taxId": "Steuernummer",
+        "contactName": "Kontaktperson",
         "email": "E-Mail",
-        "openingHours": "Öffnungszeiten",
-        "callButton": "Werkstatt anrufen",
-        "locationLabel": "Unser Standort",
-        "directionsButton": "Anfahrt",
-        "mapAlt": "Standort von Auto Talleres Orihuela in Orihuela, Alicante",
-        "mapAriaLabel": "Standort von Auto Talleres Orihuela auf Google Maps anzeigen",
-        "closed": "Geschlossen",
-        "days": {
-            "Lunes": "Montag",
-            "Martes": "Dienstag",
-            "Miércoles": "Mittwoch",
-            "Jueves": "Donnerstag",
-            "Viernes": "Freitag",
-            "Sábado": "Samstag",
-            "Domingo": "Sonntag"
-        },
-        "siteSettingsUnavailable": "Einige Kontaktdaten sind möglicherweise momentan nicht aktuell. Sie können uns weiterhin anrufen oder eine E-Mail senden.",
-        "openingHoursUnavailable": "Unsere Öffnungszeiten sind vorübergehend nicht verfügbar. Bitte kontaktieren Sie unser Team, um unsere Öffnungszeiten zu bestätigen. Wir bitten um Entschuldigung für die Unannehmlichkeiten."
-    },
-    "News": {
-        "metadata": {
-            "title": "Nachrichten",
-            "description": "Die neuesten Nachrichten von Auto Talleres Orihuela."
-        },
-        "title": "Nachrichten",
-        "description": "Die neuesten Nachrichten von Auto Talleres Orihuela."
-    },
-    "History": {
-        "metadata": {
-            "title": "Über uns | Auto-Talleres Orihuela",
-            "description": "Entdecken Sie die Geschichte, Erfahrung und Kompetenz von Auto-Talleres Orihuela S.L. im Kundendienst und bei Original-Ersatzteilen für Nutzfahrzeuge.",
-            "openGraph": {
-                "title": "Über uns | Auto-Talleres Orihuela",
-                "description": "Entdecken Sie die Entwicklung und Kompetenz von Auto-Talleres Orihuela S.L."
-            }
-        },
-        "breadcrumb": {
-            "home": "Startseite",
-            "aboutUs": "Über uns",
-            "history": "Geschichte"
-        },
-        "hero": {
-            "eyebrow": "Über uns",
-            "titleLine1": "Mehr als vier Jahrzehnte",
-            "titleLine2": "im Dienste des",
-            "titleLine3": "Transportwesens.",
-            "description": "Unsere Leidenschaft in jedem Kilometer. Bei Auto Talleres Orihuela wissen wir aus erster Hand, was es bedeutet, auf ein Fahrzeug als Arbeitsmittel angewiesen zu sein."
-        },
-        "passion": {
-            "eyebrow": "Unsere Leidenschaft",
-            "titleLine1": "Ein zuverlässiger Partner für alle, die das Land",
-            "titleLine2": "in Bewegung halten.",
-            "paragraph1": "Bei Auto Talleres Orihuela, S.L. wissen wir, was es bedeutet, für die Arbeit auf ein Fahrzeug angewiesen zu sein. Wir sind Ansprechpartner für Hunderte von Transportunternehmen, Logistikunternehmen und Selbstständigen, die ihre Fahrzeuge in optimalem Zustand halten müssen.",
-            "paragraph2": "Diese Verantwortung motiviert uns, jeden Morgen mit demselben Engagement wie am ersten Tag unsere Türen zu öffnen."
-        },
-        "roots": {
-            "eyebrow": "Unsere Wurzeln",
-            "titleLine1": "Leidenschaft und familiäre",
-            "titleLine2": "Tradition.",
-            "subtitle": "Der Beginn eines Familienprojekts.",
-            "paragraph1": "Unsere Geschichte begann mit Francisco Parres Sánchez, der dieses Projekt mit einer klaren Vision gründete: der Region Vega Baja einen technischen Reparatur- und Wartungsservice für Nutzfahrzeuge zu bieten, der von Ehrlichkeit, Präzision und persönlicher Nähe geprägt ist.",
-            "paragraph2": "Was als familiäre technische Werkstatt begann, hat sich im Laufe der Jahre zu einer Referenz im Kundendienst unserer Region entwickelt, wobei die Werte von Engagement und technischer Qualität, die uns von Anfang an geprägt haben, erhalten geblieben sind."
-        },
-        "facilities": {
-            "eyebrow": "Unsere Einrichtungen",
-            "titleLine1": "Modernste Einrichtungen für Ihre",
-            "titleLine2": "Flotte.",
-            "paragraph1": "An einem strategisch gelegenen Standort an der Straße Murcia-Alicante, km 28, in Orihuela, verfügen wir über vollständig ausgestattete Einrichtungen, um schnell auf die Bedürfnisse unserer Kunden reagieren zu können.",
-            "paragraph2": "Unsere Arbeit umfasst mechanische, elektromechanische und Bremsarbeiten sowie die vorbeugende Wartung von Nutz- und Schwerfahrzeugen.",
-            "paragraph3": "Wir kümmern uns um Ihr Fahrzeug, damit Sie sich nur um Ihre Route kümmern müssen."
-        },
-        "specialization": {
-            "eyebrow": "Kundendienst und Original-Ersatzteile",
-            "titleLine1": "Spezialisten für das,",
-            "titleLine2": "was wir am besten können.",
-            "description": "Wir konzentrieren uns zu 100 % auf technischen Kundendienst und den Verkauf von Original-Ersatzteilen, unterstützt durch höchste Qualitätsstandards der Branche."
-        },
-        "specializations": {
-            "vans": {
-                "alt": "Mercedes-Benz Vans",
-                "title": "Mercedes-Benz Vans",
-                "description": "Umfassende Wartung und Original-Ersatzteile für Transporter mit Verbrennungsmotor wie Vito, Sprinter und Citan."
-            },
-            "truck": {
-                "alt": "Daimler Truck Spanien",
-                "title": "Daimler Truck Spanien",
-                "description": "Spezialisierte Unterstützung und Original-Ersatzteile für die Lkw-Baureihen Actros, Arocs, Atego und Unimog."
-            },
-            "buses": {
-                "alt": "Daimler Buses",
-                "title": "Daimler Buses",
-                "description": "Werkstattservice und Original-Ersatzteile für Busse und Reisebusse von Setra und Mercedes-Benz."
-            },
-            "fuso": {
-                "alt": "FUSO Trucks",
-                "title": "FUSO Trucks",
-                "description": "Offizieller technischer Service und Ersatzteile für die kompakte Lkw-Baureihe FUSO Canter."
-            }
-        },
-        "pillars": {
-            "eyebrow": "Unsere Säulen",
-            "titleLine1": "Sie und unser",
-            "titleLine2": "Team.",
-            "customers": {
-                "title": "Unsere Kunden",
-                "description": "Transportunternehmen und Firmen, die uns vertrauen, ihre Arbeitsfahrzeuge in einwandfreiem Zustand zu halten."
-            },
-            "team": {
-                "title": "Unser Team",
-                "description": "Engagierte, qualifizierte und kundennahe Fachkräfte, deren technische Erfahrung dafür sorgt, dass Ihr Fahrzeug in den besten Händen ist."
-            }
-        },
-        "closing": {
-            "eyebrow": "Auto-Talleres Orihuela",
-            "titleLine1": "Danke für Ihr",
-            "titleLine2": "Vertrauen.",
-            "titleLine3": "Wir fahren gemeinsam weiter."
-        }
-    },
-    "OpeningHours": {
-        "days": {
-            "Lunes": "Montag",
-            "Martes": "Dienstag",
-            "Miércoles": "Mittwoch",
-            "Jueves": "Donnerstag",
-            "Viernes": "Freitag",
-            "Sábado": "Samstag",
-            "Domingo": "Sonntag"
-        },
-        "closed": "Geschlossen"
-    },
-    "Cookies": {
-        "metadata": {
-            "title": "Cookie-Richtlinie",
-            "description": "Cookie-Richtlinie von Auto-Talleres Orihuela S.L."
-        },
-        "eyebrow": "Rechtliche Informationen",
-        "title": "Cookie-Richtlinie",
-        "intro": "Informationen über die Verwendung von Technologien zur Speicherung und zum Abruf von Daten auf dieser Website.",
-        "sections": {
-            "whatAre": {
-                "title": "Was sind Cookies?",
-                "content": "Cookies sind kleine Dateien, die Ihr Browser beim Besuch einer Website auf Ihrem Gerät speichern kann. Sie ermöglichen es, technische Informationen zu speichern, die für die ordnungsgemäße Funktion bestimmter Funktionen erforderlich sind."
-            },
-            "used": {
-                "title": "Verwendete Cookies",
-                "content": "Diese Website verwendet ausschließlich technische Cookies, die für ihren Betrieb und ihre Sicherheit erforderlich sind. Es werden keine Werbe-Cookies eingesetzt und keine kommerziellen Profile anhand von Cookies erstellt."
-            },
-            "management": {
-                "title": "Verwaltung von Cookies",
-                "content": "Sie können Cookies über die Einstellungen Ihres Browsers zulassen, blockieren oder löschen. Bitte beachten Sie, dass die Deaktivierung technischer Cookies die Funktion bestimmter Bereiche der Website beeinträchtigen kann."
-            },
-            "updates": {
-                "title": "Aktualisierungen",
-                "content": "Diese Richtlinie kann aktualisiert werden, um technische oder rechtliche Änderungen oder Änderungen bei der Verwendung von Cookies widerzuspiegeln. Wir empfehlen, sie regelmäßig zu überprüfen."
-            }
-        }
-    },
-    "Legal": {
-        "metadata": {
-            "title": "Impressum",
-            "description": "Impressum von Auto-Talleres Orihuela S.L."
-        },
-        "eyebrow": "Rechtliche Informationen",
-        "title": "Impressum",
-        "intro": "Bedingungen für den Zugang und die Nutzung der Website von Auto-Talleres Orihuela S.L.",
-        "sections": {
-            "ownership": {
-                "title": "Eigentümer der Website",
-                "content": "Diese Website ist Eigentum von Autotalleres Orihuela S.L. mit der spanischen Steueridentifikationsnummer B03934908 und Sitz in Carretera Murcia-Alicante, km 28, 03300 Orihuela, Alicante, Spanien. Für Anfragen können Sie uns telefonisch unter 966 74 44 66 oder per E-Mail unter orihuela.ato@autotalleresorihuela.es kontaktieren."
-            },
-            "purpose": {
-                "title": "Zweck",
-                "content": "Diese Website dient zu Informationszwecken und stellt die von der Werkstatt angebotenen Wartungs-, Diagnose- und Reparaturleistungen vor. Die veröffentlichten Informationen stellen kein vertragliches Angebot dar und können bei Bedarf aktualisiert werden."
-            },
-            "use": {
-                "title": "Nutzung der Website",
-                "content": "Die Nutzer verpflichten sich, die Website rechtmäßig, sorgfältig und respektvoll zu nutzen und Handlungen zu vermeiden, die ihre Sicherheit, Funktionsweise oder Inhalte beeinträchtigen könnten."
-            },
-            "intellectualProperty": {
-                "title": "Geistiges Eigentum",
-                "content": "Die Texte, Bilder, Gestaltungselemente, Logos und sonstigen Inhalte dieser Website sind durch die geltenden Rechtsvorschriften geschützt. Ihre Vervielfältigung, Verbreitung oder Bearbeitung ist ohne vorherige Genehmigung des Eigentümers nicht gestattet, soweit dies nicht gesetzlich erlaubt ist."
-            },
-            "liability": {
-                "title": "Haftung",
-                "content": "Auto-Talleres Orihuela S.L. bemüht sich, die Informationen auf der Website aktuell und korrekt zu halten, kann jedoch die vollständige Fehler- oder Unterbrechungsfreiheit nicht garantieren. Die Nutzung der Informationen erfolgt auf eigene Verantwortung des Nutzers."
-            }
-        }
-    },
-    "Privacy": {
-        "metadata": {
-            "title": "Datenschutzerklärung",
-            "description": "Datenschutzerklärung von Auto-Talleres Orihuela S.L."
-        },
-        "eyebrow": "Rechtliche Informationen",
-        "title": "Datenschutzerklärung",
-        "intro": "So verarbeiten wir die personenbezogenen Daten, die Sie uns bei der Kontaktaufnahme mit Auto-Talleres Orihuela mitteilen.",
-        "sections": {
-            "controller": {
-                "title": "Verantwortlicher für die Datenverarbeitung",
-                "content": "Verantwortlicher für die Datenverarbeitung ist Autotalleres Orihuela S.L. mit der spanischen Steueridentifikationsnummer B03934908 und Sitz in Carretera Murcia-Alicante, km 28, 03300 Orihuela, Alicante, Spanien. Sie können uns unter orihuela.ato@autotalleresorihuela.es oder telefonisch unter 966 74 44 66 kontaktieren."
-            },
-            "dataAndPurpose": {
-                "title": "Daten und Zweck",
-                "content": "Wir verarbeiten die Kontaktdaten und die Informationen, die Sie uns im Rahmen Ihrer Anfragen mitteilen, um Ihre Anfrage zu bearbeiten, Fragen zu beantworten und eine daraus entstehende berufliche oder geschäftliche Beziehung zu verwalten."
-            },
-            "legalBasis": {
-                "title": "Rechtsgrundlage und Speicherdauer",
-                "content": "Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung bei der Kontaktaufnahme und gegebenenfalls zur Durchführung vorvertraglicher Maßnahmen oder zur Erfüllung eines Vertragsverhältnisses. Die Daten werden so lange gespeichert, wie dies zur Bearbeitung Ihrer Anfrage und zur Erfüllung der geltenden gesetzlichen Verpflichtungen erforderlich ist."
-            },
-            "recipients": {
-                "title": "Empfänger",
-                "content": "Personenbezogene Daten werden nicht an Dritte weitergegeben, es sei denn, dies ist gesetzlich vorgeschrieben oder für die Erbringung der angeforderten Leistung erforderlich. Dienstleister, die möglicherweise Zugriff auf personenbezogene Daten haben, handeln unter den entsprechenden gesetzlichen Garantien."
-            },
-            "rights": {
-                "title": "Ihre Rechte",
-                "content": "Sie können Auskunft, Berichtigung, Löschung, Widerspruch, Einschränkung der Verarbeitung oder Übertragbarkeit Ihrer personenbezogenen Daten beantragen, indem Sie an orihuela.ato@autotalleresorihuela.es schreiben. Sie können außerdem eine Beschwerde bei der zuständigen Datenschutzbehörde einreichen."
-            }
-        }
-    },
-    "HomeMetadata": {
-        "title": "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz Service",
-        "description": "Autorisierter Mercedes-Benz Service in Orihuela, Alicante. Wartung, Diagnose und Reparatur von Nutzfahrzeugen.",
-        "openGraphTitle": "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz Service",
-        "openGraphDescription": "Wartung, Diagnose und Reparatur von Nutzfahrzeugen in Orihuela."
-    },
-    "ServicesMetadata": {
-        "title": "Dienstleistungen für Nutzfahrzeuge",
-        "description": "Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen in Orihuela, Alicante.",
-        "openGraphTitle": "Dienstleistungen für Nutzfahrzeuge",
-        "openGraphDescription": "Wartung, Diagnose und Reparatur von Nutzfahrzeugen in Orihuela, Alicante."
-    },
-    "FleetCustomersPage": {
-        "metadata": {
-            "title": "Flottenservice in Orihuela",
-            "description": "Werkstattservice für Flotten von Lkw, Transportern und Nutzfahrzeugen in Orihuela, Alicante.",
-            "openGraphTitle": "Flottenservice | Auto-Talleres Orihuela",
-            "openGraphDescription": "Ein Werkstattservice, der Ihre Flotte in Bewegung hält."
-        },
-        "hero": {
-            "imageAlt": "Lkw und Nutzfahrzeuge auf der Straße",
-            "servicesLink": "Dienstleistungen",
-            "workshopLabel": "Werkstatt",
-            "eyebrow": "Flottenkunden",
-            "titleLine1": "Ihre Flotte,",
-            "titleLine2": "stets in Bewegung.",
-            "description": "Ein Werkstattservice für Unternehmen und Fachleute, die täglich auf ihre Fahrzeuge angewiesen sind.",
-            "callButton": "Mit der Werkstatt sprechen"
-        },
-        "introduction": {
-            "eyebrow": "Ein Partner für Ihren Betrieb",
-            "titleLine1": "Weniger Zeit",
-            "titleLine2": "abseits der Straße.",
-            "description": "Wir wissen, dass jedes ausgefallene Fahrzeug Ihr Unternehmen beeinträchtigt. Deshalb arbeiten wir technisch, direkt und mit Blick auf die Einsatzbereitschaft Ihrer Flotte.",
-            "detail": "Wir betreuen Lkw, Transporter und Nutzfahrzeuge mit dem Ziel, jede Arbeit klar, sorgfältig und passend zu den tatsächlichen Anforderungen Ihres Betriebs auszuführen."
-        },
-        "services": {
-            "eyebrow": "Betreuung für Flotten",
-            "titleLine1": "Ein Service, der Ihren",
-            "titleLine2": "Arbeitsrhythmus versteht.",
-            "items": {
-                "planning": {
-                    "title": "Planung",
-                    "description": "Wir koordinieren Wartungs- und Reparaturbedarfe, damit Sie Ihren Betrieb leichter organisieren können."
-                },
-                "maintenance": {
-                    "title": "Wartung und Reparatur",
-                    "description": "Wir arbeiten an den mechanischen und elektronischen Systemen Ihrer Fahrzeuge nach technischen und zuverlässigen Kriterien."
-                },
-                "communication": {
-                    "title": "Direkte Kommunikation",
-                    "description": "Wir halten Sie während des gesamten Ablaufs auf dem Laufenden, damit Sie fundiert entscheiden können."
-                }
-            }
-        },
-        "contact": {
-            "eyebrow": "Sprechen wir über Ihre Flotte",
-            "titleLine1": "Eine Werkstatt bereit,",
-            "titleLine2": "weiterzufahren.",
-            "description": "Erzählen Sie uns, was Ihre Fahrzeuge brauchen. Unser Team zeigt Ihnen den besten Weg dafür auf.",
-            "callButton": "Werkstatt anrufen"
-        },
-        "form": {
-            "eyebrow": "Geschäftliche Anfrage",
-            "title": "Sprechen wir über Ihren Fuhrpark",
-            "description": "Teilen Sie uns mit, welche Fahrzeuge Sie verwalten und welche Unterstützung Sie benötigen. Unser Team kann Ihre Anfrage prüfen und Sie über verfügbare Möglichkeiten informieren.",
-            "directContactNote": "Möchten Sie Ihr Anliegen lieber direkt schildern? Sie können unsere Werkstatt auch anrufen.",
-            "sections": {
-                "company": "01 · Unternehmen und Fuhrpark",
-                "needs": "02 · Bedarf",
-                "contact": "03 · Kontaktperson"
-            },
-            "fields": {
-                "company": "Unternehmensname",
-                "taxId": "Steuernummer",
-                "fleetSize": "Anzahl der Fahrzeuge",
-                "vehicleTypes": "Fahrzeugtypen im Fuhrpark",
-                "serviceType": "Wie können wir helfen?",
-                "serviceTypePlaceholder": "Art der Anfrage auswählen",
-                "details": "Weitere Angaben (optional)",
-                "detailsPlaceholder": "Beschreiben Sie den Bedarf Ihres Fuhrparks, gewünschte Leistungen oder weitere hilfreiche Informationen...",
-                "contactName": "Name der Kontaktperson",
-                "email": "Geschäftliche E-Mail-Adresse",
-                "phone": "Telefonnummer",
-                "privacyPrefix": "Ich habe die",
-                "privacyLink": "Datenschutzerklärung",
-                "privacySuffix": " gelesen und akzeptiere sie."
-            },
-            "vehicleTypes": {
-                "vans": "Transporter",
-                "trucks": "Lkw",
-                "buses": "Busse",
-                "fuso": "FUSO",
-                "other": "Andere Nutzfahrzeuge"
-            },
-            "vehicleTypesRequired": "Wählen Sie mindestens einen Fahrzeugtyp aus.",
-            "serviceTypes": {
-                "maintenance": "Wartung und Inspektionen",
-                "diagnosisRepair": "Diagnose und Reparaturen",
-                "spareParts": "Original-Ersatzteile",
-                "fleetSupport": "Informationen zu Fuhrparkservices",
-                "other": "Sonstige Anfrage"
-            },
-            "submit": "Informationen anfragen",
-            "emailNotice": "Beim Klicken auf die Schaltfläche öffnet sich Ihr E-Mail-Programm mit der vorbereiteten Anfrage. Sie müssen die Nachricht dort prüfen und selbst senden.",
-            "emailClientNotice": "Wenn sich Ihr E-Mail-Programm nicht öffnet, kontaktieren Sie die Werkstatt direkt. Diese Seite sendet die Anfrage nicht direkt an den Server.",
-            "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
-            "emailSubject": "Anfrage zu Fuhrparkservices",
-            "emailBodyIntro": "Fuhrparkanfrage, vorbereitet über die Website von Auto-Talleres Orihuela.",
-            "emailFields": {
-                "company": "Unternehmen",
-                "taxId": "Steuernummer",
-                "contactName": "Kontaktperson",
-                "email": "E-Mail",
-                "phone": "Telefon",
-                "fleetSize": "Anzahl der Fahrzeuge",
-                "vehicleTypes": "Fahrzeugtypen",
-                "serviceType": "Gewünschter Service",
-                "details": "Weitere Angaben",
-                "privacyAccepted": "Zustimmung zur Datenschutzerklärung",
-                "yes": "Ja"
-            }
-        }
-    },
-    "Errors": {
-        "retry": "Erneut versuchen",
-        "generic": {
-            "title": "Dieser Inhalt konnte nicht geladen werden.",
-            "description": "Beim Abrufen der Informationen ist ein Problem aufgetreten. Sie können es erneut versuchen."
-        },
-        "news": {
-            "title": "Die Nachrichten konnten nicht geladen werden.",
-            "description": "Beim Abrufen der neuesten Nachrichten ist ein Problem aufgetreten. Sie können es erneut versuchen."
-        },
-        "contact": {
-            "title": "Die Kontaktinformationen konnten nicht geladen werden.",
-            "description": "Beim Abrufen der Informationen zu unserem Team ist ein Problem aufgetreten. Sie können es erneut versuchen."
-        }
+        "phone": "Telefon",
+        "fleetSize": "Anzahl der Fahrzeuge",
+        "vehicleTypes": "Fahrzeugtypen",
+        "serviceType": "Gewünschter Service",
+        "details": "Weitere Angaben",
+        "privacyAccepted": "Zustimmung zur Datenschutzerklärung",
+        "yes": "Ja"
+      },
+      "submissionSending": "Anfrage wird gesendet…",
+      "submissionError": "Ihre Anfrage konnte nicht gesendet werden. Bitte überprüfen Sie Ihre Verbindung und versuchen Sie es erneut."
     }
+  },
+  "Errors": {
+    "retry": "Erneut versuchen",
+    "generic": {
+      "title": "Dieser Inhalt konnte nicht geladen werden.",
+      "description": "Beim Abrufen der Informationen ist ein Problem aufgetreten. Sie können es erneut versuchen."
+    },
+    "news": {
+      "title": "Die Nachrichten konnten nicht geladen werden.",
+      "description": "Beim Abrufen der neuesten Nachrichten ist ein Problem aufgetreten. Sie können es erneut versuchen."
+    },
+    "contact": {
+      "title": "Die Kontaktinformationen konnten nicht geladen werden.",
+      "description": "Beim Abrufen der Informationen zu unserem Team ist ein Problem aufgetreten. Sie können es erneut versuchen."
+    }
+  }
 }

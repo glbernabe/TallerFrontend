@@ -1,18 +1,26 @@
-
 "use client";
 
 import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
-import MainButton from "@/components/ui/MainButton";
 
-type Props = {
-    recipient: string;
-};
+import {
+    submitServiceRequest,
+} from "@/components/services/submitServiceRequest";
 
-type VehicleType = "van" | "truck" | "bus" | "fuso" | "other";
-type OperationType = "maintenance" | "repair" | "diagnosis" | "other";
+import type {
+    BudgetRequestSubmission,
+} from "@/core/service-requests/domain/ServiceRequestSubmission";
+
+type VehicleType = BudgetRequestSubmission["vehicleType"];
+type OperationType = BudgetRequestSubmission["operationType"];
+
+type SubmissionState =
+    | "idle"
+    | "submitting"
+    | "success"
+    | "error";
 
 const inputClassName = `
     mt-2
@@ -38,69 +46,94 @@ const inputClassName = `
 
 const labelClassName = "block text-sm font-medium text-neutral-800";
 
-export default function BudgetRequestForm({ recipient }: Props) {
-    const t = useTranslations("BudgetPage");
-    const [emailNotice, setEmailNotice] = useState(false);
+const submitButtonClassName = `
+    inline-flex
+    h-13
+    items-center
+    justify-center
+    rounded
+    px-7
+    font-sans
+    text-base
+    font-medium
+    leading-6
+    text-white
+    bg-(--blue-button)
+    transition-colors
+    duration-150
+    ease-out
+    hover:bg-(--hover-blue-button)
+    active:bg-(--hover-blue-button)
+    focus:outline-none
+    focus:ring-2
+    focus:ring-[#00ADEF]
+    focus:ring-offset-2
+    disabled:cursor-not-allowed
+    disabled:opacity-60
+`;
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+export default function BudgetRequestForm() {
+    const t = useTranslations("BudgetPage");
+
+    const [submissionState, setSubmissionState] =
+        useState<SubmissionState>("idle");
+
+    async function handleSubmit(
+        event: FormEvent<HTMLFormElement>,
+    ) {
         event.preventDefault();
 
-        const formData = new FormData(event.currentTarget);
+        if (submissionState === "submitting") {
+            return;
+        }
+
+        const form = event.currentTarget;
+        const formData = new FormData(form);
+
         const read = (name: string) =>
             String(formData.get(name) ?? "").trim();
 
-        const vehicleType = read("vehicleType") as VehicleType;
-        const operationType = read("operationType") as OperationType;
+        const mileageValue = read("mileage");
 
-        const vehicleLabels: Record<VehicleType, string> = {
-            van: t("form.vehicleTypes.van"),
-            truck: t("form.vehicleTypes.truck"),
-            bus: t("form.vehicleTypes.bus"),
-            fuso: t("form.vehicleTypes.fuso"),
-            other: t("form.vehicleTypes.other"),
+        const mileage = mileageValue
+            ? Number(mileageValue)
+            : null;
+
+        const payload: BudgetRequestSubmission = {
+            vehicleType: read("vehicleType") as VehicleType,
+            makeModel: read("makeModel"),
+            registration: read("registration") || null,
+            mileage,
+            operationType: read("operationType") as OperationType,
+            details: read("details"),
+            name: read("name"),
+            company: read("company") || null,
+            phone: read("phone"),
+            email: read("email"),
+            privacy: formData.get("privacy") === "on",
         };
 
-        const operationLabels: Record<OperationType, string> = {
-            maintenance: t("form.operationTypes.maintenance"),
-            repair: t("form.operationTypes.repair"),
-            diagnosis: t("form.operationTypes.diagnosis"),
-            other: t("form.operationTypes.other"),
-        };
+        setSubmissionState("submitting");
 
-        const subject =
-            `${t("form.emailSubject")} — ${vehicleLabels[vehicleType]}`;
+        try {
+            await submitServiceRequest(
+                "presupuestos",
+                payload,
+            );
 
-        const rows: Array<[string, string]> = [
-            [t("form.emailFields.vehicleType"), vehicleLabels[vehicleType]],
-            [t("form.emailFields.makeModel"), read("makeModel")],
-            [t("form.emailFields.registration"), read("registration")],
-            [t("form.emailFields.mileage"), read("mileage")],
-            [t("form.emailFields.operationType"), operationLabels[operationType]],
-            [t("form.emailFields.details"), read("details")],
-            [t("form.emailFields.name"), read("name")],
-            [t("form.emailFields.company"), read("company")],
-            [t("form.emailFields.phone"), read("phone")],
-            [t("form.emailFields.email"), read("email")],
-        ];
-
-        const body = [
-            t("form.emailBodyIntro"),
-            "",
-            ...rows
-                .filter(([, value]) => value.length > 0)
-                .map(([label, value]) => `${label}: ${value}`),
-        ].join("\n");
-
-        const mailto =
-            `mailto:${recipient}?subject=${encodeURIComponent(subject)}` +
-            `&body=${encodeURIComponent(body)}`;
-
-        setEmailNotice(true);
-        window.location.href = mailto;
+            form.reset();
+            setSubmissionState("success");
+        } catch {
+            setSubmissionState("error");
+        }
     }
 
     return (
-        <form onSubmit={handleSubmit} className="space-y-9">
+        <form
+            onSubmit={handleSubmit}
+            className="space-y-9"
+            aria-busy={submissionState === "submitting"}
+        >
             <fieldset className="space-y-5">
                 <legend className="font-title text-2xl">
                     {t("form.sections.vehicle")}
@@ -111,7 +144,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         className={labelClassName}
                         htmlFor="budget-vehicle-type"
                     >
-                        {t("form.fields.vehicleType")} <span aria-hidden="true">*</span>
+                        {t("form.fields.vehicleType")}{" "}
+                        <span aria-hidden="true">*</span>
                     </label>
 
                     <select
@@ -124,11 +158,26 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         <option value="" disabled>
                             {t("form.fields.vehicleTypePlaceholder")}
                         </option>
-                        <option value="van">{t("form.vehicleTypes.van")}</option>
-                        <option value="truck">{t("form.vehicleTypes.truck")}</option>
-                        <option value="bus">{t("form.vehicleTypes.bus")}</option>
-                        <option value="fuso">{t("form.vehicleTypes.fuso")}</option>
-                        <option value="other">{t("form.vehicleTypes.other")}</option>
+
+                        <option value="van">
+                            {t("form.vehicleTypes.van")}
+                        </option>
+
+                        <option value="truck">
+                            {t("form.vehicleTypes.truck")}
+                        </option>
+
+                        <option value="bus">
+                            {t("form.vehicleTypes.bus")}
+                        </option>
+
+                        <option value="fuso">
+                            {t("form.vehicleTypes.fuso")}
+                        </option>
+
+                        <option value="other">
+                            {t("form.vehicleTypes.other")}
+                        </option>
                     </select>
                 </div>
 
@@ -138,7 +187,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                             className={labelClassName}
                             htmlFor="budget-make-model"
                         >
-                            {t("form.fields.makeModel")} <span aria-hidden="true">*</span>
+                            {t("form.fields.makeModel")}{" "}
+                            <span aria-hidden="true">*</span>
                         </label>
 
                         <input
@@ -184,7 +234,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         name="mileage"
                         type="number"
                         min={0}
-                        max={9999999}
+                        max={4294967295}
+                        step={1}
                         className={inputClassName}
                         placeholder={t("form.fields.mileagePlaceholder")}
                     />
@@ -201,7 +252,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         className={labelClassName}
                         htmlFor="budget-operation-type"
                     >
-                        {t("form.fields.operationType")} <span aria-hidden="true">*</span>
+                        {t("form.fields.operationType")}{" "}
+                        <span aria-hidden="true">*</span>
                     </label>
 
                     <select
@@ -214,15 +266,19 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         <option value="" disabled>
                             {t("form.fields.operationTypePlaceholder")}
                         </option>
+
                         <option value="maintenance">
                             {t("form.operationTypes.maintenance")}
                         </option>
+
                         <option value="repair">
                             {t("form.operationTypes.repair")}
                         </option>
+
                         <option value="diagnosis">
                             {t("form.operationTypes.diagnosis")}
                         </option>
+
                         <option value="other">
                             {t("form.operationTypes.other")}
                         </option>
@@ -234,7 +290,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         className={labelClassName}
                         htmlFor="budget-details"
                     >
-                        {t("form.fields.details")} <span aria-hidden="true">*</span>
+                        {t("form.fields.details")}{" "}
+                        <span aria-hidden="true">*</span>
                     </label>
 
                     <textarea
@@ -261,7 +318,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                             className={labelClassName}
                             htmlFor="budget-name"
                         >
-                            {t("form.fields.name")} <span aria-hidden="true">*</span>
+                            {t("form.fields.name")}{" "}
+                            <span aria-hidden="true">*</span>
                         </label>
 
                         <input
@@ -298,7 +356,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                             className={labelClassName}
                             htmlFor="budget-phone"
                         >
-                            {t("form.fields.phone")} <span aria-hidden="true">*</span>
+                            {t("form.fields.phone")}{" "}
+                            <span aria-hidden="true">*</span>
                         </label>
 
                         <input
@@ -317,7 +376,8 @@ export default function BudgetRequestForm({ recipient }: Props) {
                             className={labelClassName}
                             htmlFor="budget-email"
                         >
-                            {t("form.fields.email")} <span aria-hidden="true">*</span>
+                            {t("form.fields.email")}{" "}
+                            <span aria-hidden="true">*</span>
                         </label>
 
                         <input
@@ -348,13 +408,15 @@ export default function BudgetRequestForm({ recipient }: Props) {
                         className="text-sm leading-6 text-neutral-600"
                     >
                         {t("form.fields.privacyPrefix")}{" "}
+
                         <Link
                             href="/privacidad"
                             className="underline decoration-neutral-400 underline-offset-4 transition-colors hover:text-black"
                         >
                             {t("form.fields.privacyLink")}
-                        </Link>{" "}
-                        {t("form.fields.privacySuffix")}
+                        </Link>
+
+                        {" "}{t("form.fields.privacySuffix")}
                     </label>
                 </div>
 
@@ -363,16 +425,31 @@ export default function BudgetRequestForm({ recipient }: Props) {
                 </p>
 
                 <div className="mt-7 flex flex-col items-start gap-4">
-                    <MainButton
+                    <button
                         type="submit"
-                        className="w-full sm:w-auto"
+                        disabled={submissionState === "submitting"}
+                        className={`${submitButtonClassName} w-full sm:w-auto`}
                     >
-                        {t("form.submit")}
-                    </MainButton>
+                        {submissionState === "submitting"
+                            ? t("form.submissionSending")
+                            : t("form.submit")}
+                    </button>
 
-                    {emailNotice && (
-                        <p role="status" className="text-sm leading-6 text-neutral-600">
+                    {submissionState === "success" && (
+                        <p
+                            role="status"
+                            className="text-sm leading-6 text-green-700"
+                        >
                             {t("form.emailClientNotice")}
+                        </p>
+                    )}
+
+                    {submissionState === "error" && (
+                        <p
+                            role="alert"
+                            className="text-sm leading-6 text-red-700"
+                        >
+                            {t("form.submissionError")}
                         </p>
                     )}
 

@@ -192,10 +192,9 @@ function SidebarNavigationItem({
                 focus-visible:outline-2
                 focus-visible:outline-offset-[-2px]
                 focus-visible:outline-[#0078d6]
-                ${
-                    active
-                        ? "border-[#0078d6] bg-white/[0.09] font-semibold text-white"
-                        : "border-transparent text-white/60 hover:bg-white/[0.05] hover:text-white"
+                ${active
+                    ? "border-[#0078d6] bg-white/[0.09] font-semibold text-white"
+                    : "border-transparent text-white/60 hover:bg-white/[0.05] hover:text-white"
                 }
             `}
         >
@@ -319,6 +318,12 @@ export default function AdminSidebar({
                     label: t("nav.curriculums"),
                     icon: "file",
                 },
+                {
+                    id: "service-requests",
+                    href: "/admin/service-requests",
+                    label: t("nav.serviceRequests"),
+                    icon: "file",
+                },
             ],
         },
         {
@@ -378,10 +383,9 @@ export default function AdminSidebar({
                     lg:top-0
                     lg:z-auto
                     lg:translate-x-0
-                    ${
-                        mobileOpen
-                            ? "translate-x-0"
-                            : "-translate-x-full"
+                    ${mobileOpen
+                        ? "translate-x-0"
+                        : "-translate-x-full"
                     }
                 `}
             >

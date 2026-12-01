@@ -249,7 +249,7 @@
     "form": {
       "eyebrow": "Datos de la solicitud",
       "title": "Prepara tu solicitud",
-      "description": "Completa los campos marcados y revisa los datos antes de enviar el correo.",
+      "description": "Completa los campos necesarios y describe el trabajo que necesitas para que el taller pueda valorar tu solicitud.",
       "sections": {
         "vehicle": "01 · Vehículo",
         "work": "02 · Trabajo solicitado",
@@ -289,9 +289,9 @@
         "diagnosis": "Diagnosis",
         "other": "Otra intervención"
       },
-      "submit": "Preparar solicitud por correo",
-      "emailNotice": "Al pulsar el botón se abrirá la aplicación de correo de tu dispositivo con la solicitud preparada. Tendrás que revisar y enviar el mensaje desde esa aplicación; esta página no envía el formulario directamente al servidor.",
-      "emailClientNotice": "Si no se abre la aplicación de correo, puedes llamarnos o escribirnos directamente a nuestro correo de contacto.",
+      "submit": "Enviar solicitud de presupuesto",
+      "emailNotice": "El taller revisará la información y se pondrá en contacto contigo. El envío de esta solicitud no constituye un presupuesto confirmado ni un precio definitivo.",
+      "emailClientNotice": "Hemos recibido tu solicitud de presupuesto. El equipo del taller se pondrá en contacto contigo.",
       "requiredNote": "Los campos marcados con * son obligatorios.",
       "emailSubject": "Solicitud de presupuesto",
       "emailBodyIntro": "Solicitud de presupuesto enviada desde la web de Auto-Talleres Orihuela.",
@@ -306,7 +306,9 @@
         "company": "Empresa",
         "phone": "Teléfono",
         "email": "Correo electrónico"
-      }
+      },
+      "submissionSending": "Enviando solicitud…",
+      "submissionError": "No se ha podido enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo."
     }
   },
   "SparePartsIndividuals": {
@@ -449,9 +451,9 @@
         "afternoon": "Por la tarde",
         "any": "Cualquier franja disponible"
       },
-      "submit": "Preparar solicitud de cita",
-      "emailNotice": "Al continuar se abrirá la aplicación de correo con tu solicitud preparada. Tendrás que revisar y enviar el mensaje desde esa aplicación.",
-      "emailClientNotice": "Si no se abre la aplicación de correo, puedes contactar directamente con nuestro taller. La solicitud no constituye una cita confirmada.",
+      "submit": "Enviar solicitud de cita",
+      "emailNotice": "La fecha y la franja horaria que indiques son preferencias. El taller revisará tu solicitud y se pondrá en contacto contigo para confirmar la cita.",
+      "emailClientNotice": "Hemos recibido tu solicitud. La cita todavía no está confirmada; el taller se pondrá en contacto contigo.",
       "requiredNote": "Los campos marcados con * son obligatorios.",
       "emailSubject": "Solicitud de cita previa",
       "emailBodyIntro": "Solicitud de cita preparada desde la web de Auto-Talleres Orihuela.",
@@ -471,7 +473,9 @@
         "email": "Correo electrónico",
         "privacyAccepted": "Aceptación de la política de privacidad",
         "yes": "Sí"
-      }
+      },
+      "submissionSending": "Enviando solicitud…",
+      "submissionError": "No se ha podido enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo."
     }
   },
   "History": {
@@ -770,9 +774,9 @@
         "fleetSupport": "Información sobre servicios para flotas",
         "other": "Otra consulta"
       },
-      "submit": "Solicitar información",
-      "emailNotice": "Al pulsar el botón, se abrirá tu aplicación de correo con la solicitud preparada. Tendrás que revisar y enviar el mensaje desde esa aplicación.",
-      "emailClientNotice": "Si no se abre la aplicación de correo, puedes contactar directamente con el taller. Esta página no envía la solicitud directamente al servidor.",
+      "submit": "Enviar solicitud",
+      "emailNotice": "El equipo de atención a flotas revisará tu solicitud y se pondrá en contacto contigo.",
+      "emailClientNotice": "Hemos recibido tu solicitud. El equipo de atención a flotas se pondrá en contacto contigo.",
       "requiredNote": "Los campos marcados con * son obligatorios.",
       "emailSubject": "Consulta sobre servicios para flotas",
       "emailBodyIntro": "Solicitud de información sobre una flota desde la web de Auto-Talleres Orihuela.",
@@ -788,7 +792,9 @@
         "details": "Detalles",
         "privacyAccepted": "Aceptación de la política de privacidad",
         "yes": "Sí"
-      }
+      },
+      "submissionSending": "Enviando solicitud…",
+      "submissionError": "No se ha podido enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo."
     }
   },
   "Errors": {
@@ -860,6 +866,7 @@
         "contactDirectory": "Contactos y trabajadores",
         "enquiries": "Consultas de clientes",
         "curriculums": "Currículums",
+        "serviceRequests": "Solicitudes de servicios",
         "users": "Usuarios del panel",
         "settings": "Configuración",
         "backToWebsite": "Volver a la página web"
@@ -910,6 +917,10 @@
         "curriculums": {
           "title": "Currículums",
           "description": "Consulta las candidaturas y los documentos enviados mediante Trabaja con nosotros."
+        },
+        "serviceRequests": {
+          "title": "Solicitudes de servicios",
+          "description": "Consulta y gestiona las solicitudes de cita previa, presupuestos y servicios para flotas recibidas desde la web."
         },
         "users": {
           "title": "Usuarios del panel",
@@ -1387,6 +1398,184 @@
           "statsFailed": "No se han podido cargar las estadísticas de candidaturas.",
           "actionFailed": "No se ha podido completar la operación.",
           "network": "No se ha podido conectar con el servidor. Comprueba tu conexión e inténtalo de nuevo."
+        }
+      },
+      "serviceRequestsPanel": {
+        "heading": {
+          "eyebrow": "GESTIÓN DE SOLICITUDES",
+          "title": "Solicitudes de servicios",
+          "description": "Consulta y gestiona las citas previas, las solicitudes de presupuesto y los contactos de flotistas.",
+          "user": "Usuario: {name}"
+        },
+        "tabs": {
+          "ariaLabel": "Tipo de solicitud",
+          "appointment": "Cita previa",
+          "budgets": "Presupuestos",
+          "fleets": "Flotistas"
+        },
+        "filters": {
+          "searchLabel": "Buscar solicitudes",
+          "searchPlaceholder": "Nombre, matrícula, empresa o correo electrónico…",
+          "statusLabel": "Filtrar por estado",
+          "allStatuses": "Todos los estados",
+          "showTrash": "Ver papelera",
+          "showActive": "Ver solicitudes activas",
+          "refresh": "Actualizar"
+        },
+        "statuses": {
+          "pending": "Pendiente",
+          "accepted": "Aceptada",
+          "rescheduled": "Reprogramada",
+          "inManagement": "En gestión",
+          "answered": "Respondida",
+          "contacted": "Contactada",
+          "archived": "Archivada",
+          "unknown": "Desconocido"
+        },
+        "requestTitles": {
+          "appointment": "Cita previa n.º {id}",
+          "budget": "Presupuesto n.º {id}",
+          "fleet": "Solicitud de flota n.º {id}"
+        },
+        "vehicleTypes": {
+          "van": "Furgoneta",
+          "truck": "Camión",
+          "bus": "Autobús",
+          "fuso": "FUSO",
+          "other": "Otro",
+          "vans": "Furgonetas",
+          "trucks": "Camiones",
+          "buses": "Autobuses"
+        },
+        "customerTypes": {
+          "yes": "Sí, cliente actual",
+          "no": "No"
+        },
+        "operationTypes": {
+          "maintenance": "Mantenimiento",
+          "repair": "Reparación",
+          "diagnosis": "Diagnosis",
+          "other": "Otro"
+        },
+        "preferredTimes": {
+          "morning": "Mañana",
+          "afternoon": "Tarde",
+          "any": "Indiferente"
+        },
+        "fleetServiceTypes": {
+          "maintenance": "Mantenimiento",
+          "diagnosisRepair": "Diagnosis y reparación",
+          "spareParts": "Recambios",
+          "fleetSupport": "Asistencia para flotas",
+          "other": "Otros servicios"
+        },
+        "fields": {
+          "vehicleType": "Tipo de vehículo",
+          "makeModel": "Marca y modelo",
+          "registration": "Matrícula",
+          "customerType": "Cliente actual",
+          "operationType": "Tipo de operación",
+          "preferredDate": "Fecha preferida",
+          "preferredTime": "Franja horaria preferida",
+          "confirmedDateTime": "Fecha y hora confirmadas",
+          "company": "Empresa",
+          "privacyAccepted": "Consentimiento de privacidad",
+          "mileage": "Kilometraje",
+          "taxId": "CIF",
+          "fleetSize": "Tamaño de la flota",
+          "vehicleTypes": "Tipos de vehículos",
+          "serviceType": "Servicio solicitado"
+        },
+        "contact": {
+          "title": "Datos de contacto",
+          "name": "Nombre",
+          "email": "Correo electrónico",
+          "phone": "Teléfono"
+        },
+        "sections": {
+          "appointmentDetails": "Descripción de la intervención",
+          "budgetDetails": "Trabajo solicitado",
+          "fleetDetails": "Información adicional"
+        },
+        "spiga": {
+          "title": "Integración con Spiga+",
+          "statuses": {
+            "pending": "Pendiente de sincronización",
+            "synced": "Sincronizado correctamente",
+            "error": "Error de sincronización",
+            "notApplicable": "No requiere sincronización"
+          },
+          "reference": "Referencia de Spiga+: {reference}",
+          "lastSync": "Última sincronización: {date}",
+          "errorLabel": "Error de sincronización"
+        },
+        "editor": {
+          "title": "Gestión de la solicitud",
+          "description": "Los cambios se guardarán en el servidor.",
+          "status": "Estado",
+          "confirmedDateTime": "Fecha y hora definitivas",
+          "confirmedDateTimeHint": "La fecha solicitada por el cliente se conserva por separado de esta confirmación.",
+          "note": "Nota interna del administrador",
+          "notePlaceholder": "Añade observaciones internas…",
+          "save": "Guardar cambios",
+          "saving": "Guardando…",
+          "cancel": "Cancelar",
+          "appointmentAccept": "Aceptar cita",
+          "appointmentReschedule": "Reprogramar cita"
+        },
+        "actions": {
+          "manage": "Gestionar",
+          "closeManagement": "Cerrar gestión",
+          "archive": "Archivar",
+          "trash": "Enviar a papelera",
+          "restore": "Restaurar",
+          "processing": "Procesando operación…"
+        },
+        "values": {
+          "yes": "Sí",
+          "no": "No"
+        },
+        "units": {
+          "kilometres": "{value} km",
+          "vehicles": "{value} vehículos"
+        },
+        "receivedAt": "Recibida el {date}",
+        "loading": "Cargando solicitudes…",
+        "resultsCount": "Mostrando {count} de {total} solicitudes",
+        "trashLabel": "Papelera",
+        "empty": {
+          "title": "No hay solicitudes",
+          "description": "No se han encontrado solicitudes con los filtros seleccionados."
+        },
+        "pagination": {
+          "loadMore": "Cargar más solicitudes",
+          "loadingMore": "Cargando…"
+        },
+        "readOnly": "Tu cuenta tiene permisos de solo consulta. No puedes modificar las solicitudes.",
+        "messages": {
+          "updated": "La solicitud se ha actualizado correctamente.",
+          "archived": "La solicitud se ha archivado correctamente.",
+          "deleted": "La solicitud se ha enviado a la papelera.",
+          "restored": "La solicitud se ha restaurado correctamente."
+        },
+        "confirm": {
+          "archive": "¿Quieres archivar la solicitud n.º {id}?",
+          "delete": "¿Quieres enviar la solicitud n.º {id} a la papelera?",
+          "restore": "¿Quieres restaurar la solicitud n.º {id}?"
+        },
+        "errors": {
+          "loadTitle": "No se pudieron cargar las solicitudes.",
+          "loadFailed": "No se pudieron cargar las solicitudes. Comprueba tu conexión e inténtalo de nuevo.",
+          "actionFailed": "No se pudo completar la operación.",
+          "unauthorized": "Tu sesión ha caducado. Inicia sesión de nuevo.",
+          "forbidden": "No tienes permiso para realizar esta operación.",
+          "notFound": "La solicitud ya no existe o no está disponible.",
+          "unavailable": "No se pudo conectar con el servidor. Inténtalo de nuevo.",
+          "invalidResponse": "El servidor ha devuelto una respuesta no válida.",
+          "invalidAppointmentStatus": "Selecciona si deseas aceptar o reprogramar la cita.",
+          "appointmentDateRequired": "Debes indicar la fecha y la hora definitivas.",
+          "invalidBudgetStatus": "El estado seleccionado no es válido para una solicitud de presupuesto.",
+          "invalidFleetStatus": "El estado seleccionado no es válido para una solicitud de flotista."
         }
       }
     },

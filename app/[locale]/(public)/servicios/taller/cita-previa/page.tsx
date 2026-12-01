@@ -6,17 +6,6 @@ import { getPathname, Link } from "@/i18n/navigation";
 import MainButton from "@/components/ui/MainButton";
 import AppointmentRequestForm from "@/components/services/AppointmentRequestForm";
 
-const DEFAULT_APPOINTMENT_EMAIL = "orihuela.ato@autotalleresorihuela.es";
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function getAppointmentRecipient(): string {
-    const configuredEmail = process.env.NEXT_PUBLIC_APPOINTMENT_REQUEST_EMAIL?.trim();
-
-    return configuredEmail && EMAIL_PATTERN.test(configuredEmail)
-        ? configuredEmail
-        : DEFAULT_APPOINTMENT_EMAIL;
-}
-
 export async function generateMetadata(): Promise<Metadata> {
     const t = await getTranslations("AppointmentPage");
     const locale = await getLocale();
@@ -77,7 +66,6 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function AppointmentPage() {
     const t = await getTranslations("AppointmentPage");
-    const appointmentRecipient = getAppointmentRecipient();
 
     return (
         <main className="bg-black text-white">
@@ -203,9 +191,7 @@ export default async function AppointmentPage() {
                             </p>
                         </div>
 
-                        <AppointmentRequestForm
-                            recipient={appointmentRecipient}
-                        />
+                        <AppointmentRequestForm />
                     </div>
                 </div>
             </section>

@@ -12,7 +12,7 @@ import type {
 
 type PlaceholderSection = Exclude<
     AdminSectionId,
-    "overview"
+    "overview" | "service-requests"
 >;
 
 type CardIcon = Extract<

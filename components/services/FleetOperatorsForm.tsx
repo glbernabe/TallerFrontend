@@ -4,11 +4,14 @@ import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
-import MainButton from "@/components/ui/MainButton";
 
-type Props = {
-    recipient: string;
-};
+import {
+    submitServiceRequest,
+} from "@/components/services/submitServiceRequest";
+
+import type {
+    FleetRequestSubmission,
+} from "@/core/service-requests/domain/ServiceRequestSubmission";
 
 const VEHICLE_TYPES = [
     "vans",
@@ -17,6 +20,14 @@ const VEHICLE_TYPES = [
     "fuso",
     "other",
 ] as const;
+
+type VehicleType = (typeof VEHICLE_TYPES)[number];
+
+type SubmissionState =
+    | "idle"
+    | "submitting"
+    | "success"
+    | "error";
 
 const inputClassName = `
     mt-2
@@ -43,18 +54,51 @@ const inputClassName = `
 const labelClassName =
     "block text-sm font-medium text-neutral-800";
 
-export default function FleetOperatorsForm({
-    recipient,
-}: Props) {
+const submitButtonClassName = `
+    inline-flex
+    h-13
+    items-center
+    justify-center
+    rounded
+    px-7
+    font-sans
+    text-base
+    font-medium
+    leading-6
+    text-white
+    bg-(--blue-button)
+    transition-colors
+    duration-150
+    ease-out
+    hover:bg-(--hover-blue-button)
+    active:bg-(--hover-blue-button)
+    focus:outline-none
+    focus:ring-2
+    focus:ring-[#00ADEF]
+    focus:ring-offset-2
+    disabled:cursor-not-allowed
+    disabled:opacity-60
+`;
+
+export default function FleetOperatorsForm() {
     const t = useTranslations("FleetCustomersPage");
 
     const [vehicleError, setVehicleError] = useState(false);
-    const [emailNotice, setEmailNotice] = useState(false);
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    const [submissionState, setSubmissionState] =
+        useState<SubmissionState>("idle");
+
+    async function handleSubmit(
+        event: FormEvent<HTMLFormElement>,
+    ) {
         event.preventDefault();
 
-        const formData = new FormData(event.currentTarget);
+        if (submissionState === "submitting") {
+            return;
+        }
+
+        const form = event.currentTarget;
+        const formData = new FormData(form);
 
         const read = (name: string) =>
             String(formData.get(name) ?? "").trim();
@@ -63,10 +107,10 @@ export default function FleetOperatorsForm({
             .getAll("vehicleTypes")
             .map(String)
             .filter(
-                (value): value is (typeof VEHICLE_TYPES)[number] =>
+                (value): value is VehicleType =>
                     VEHICLE_TYPES.includes(
-                        value as (typeof VEHICLE_TYPES)[number]
-                    )
+                        value as VehicleType,
+                    ),
             );
 
         if (selectedVehicles.length === 0) {
@@ -76,78 +120,51 @@ export default function FleetOperatorsForm({
 
         setVehicleError(false);
 
-        const vehicleLabels: Record<
-            (typeof VEHICLE_TYPES)[number],
-            string
-        > = {
-            vans: t("form.vehicleTypes.vans"),
-            trucks: t("form.vehicleTypes.trucks"),
-            buses: t("form.vehicleTypes.buses"),
-            fuso: t("form.vehicleTypes.fuso"),
-            other: t("form.vehicleTypes.other"),
+        const payload: FleetRequestSubmission = {
+            company: read("company"),
+            taxId: read("taxId") || null,
+            fleetSize: Number(read("fleetSize")),
+            vehicleTypes: selectedVehicles,
+            serviceType: read("serviceType") as FleetRequestSubmission["serviceType"],
+            details: read("details") || null,
+            contactName: read("contactName"),
+            email: read("email"),
+            phone: read("phone"),
+            privacy: formData.get("privacy") === "on",
         };
 
-        const serviceType = read("serviceType");
-        const serviceLabels = {
-            maintenance: t("form.serviceTypes.maintenance"),
-            diagnosisRepair: t("form.serviceTypes.diagnosisRepair"),
-            spareParts: t("form.serviceTypes.spareParts"),
-            fleetSupport: t("form.serviceTypes.fleetSupport"),
-            other: t("form.serviceTypes.other"),
-        };
+        setSubmissionState("submitting");
 
-        const rows: Array<[string, string]> = [
-            [t("form.emailFields.company"), read("company")],
-            [t("form.emailFields.taxId"), read("taxId")],
-            [t("form.emailFields.contactName"), read("contactName")],
-            [t("form.emailFields.email"), read("email")],
-            [t("form.emailFields.phone"), read("phone")],
-            [t("form.emailFields.fleetSize"), read("fleetSize")],
-            [
-                t("form.emailFields.vehicleTypes"),
-                selectedVehicles.map((vehicle) => vehicleLabels[vehicle]).join(", "),
-            ],
-            [
-                t("form.emailFields.serviceType"),
-                serviceLabels[serviceType as keyof typeof serviceLabels] ??
-                    t("form.serviceTypes.other"),
-            ],
-            [t("form.emailFields.details"), read("details")],
-            [
-                t("form.emailFields.privacyAccepted"),
-                t("form.emailFields.yes"),
-            ],
-        ];
+        try {
+            await submitServiceRequest(
+                "flotistas",
+                payload,
+            );
 
-        const subject =
-            `${t("form.emailSubject")} — ${read("company")}`;
-
-        const body = [
-            t("form.emailBodyIntro"),
-            "",
-            ...rows
-                .filter(([, value]) => value.length > 0)
-                .map(([label, value]) => `${label}: ${value}`),
-        ].join("\n");
-
-        const mailto =
-            `mailto:${recipient}` +
-            `?subject=${encodeURIComponent(subject)}` +
-            `&body=${encodeURIComponent(body)}`;
-
-        setEmailNotice(true);
-        window.location.href = mailto;
+            form.reset();
+            setVehicleError(false);
+            setSubmissionState("success");
+        } catch {
+            setSubmissionState("error");
+        }
     }
 
     return (
-        <form onSubmit={handleSubmit} className="space-y-8">
+        <form
+            onSubmit={handleSubmit}
+            className="space-y-8"
+            aria-busy={submissionState === "submitting"}
+        >
             <fieldset className="space-y-5">
                 <legend className="font-title text-2xl">
                     {t("form.sections.company")}
                 </legend>
 
                 <div>
-                    <label className={labelClassName} htmlFor="fleet-company">
+                    <label
+                        className={labelClassName}
+                        htmlFor="fleet-company"
+                    >
                         {t("form.fields.company")} *
                     </label>
 
@@ -163,7 +180,10 @@ export default function FleetOperatorsForm({
 
                 <div className="grid gap-5 sm:grid-cols-2">
                     <div>
-                        <label className={labelClassName} htmlFor="fleet-tax-id">
+                        <label
+                            className={labelClassName}
+                            htmlFor="fleet-tax-id"
+                        >
                             {t("form.fields.taxId")}
                         </label>
 
@@ -177,7 +197,10 @@ export default function FleetOperatorsForm({
                     </div>
 
                     <div>
-                        <label className={labelClassName} htmlFor="fleet-size">
+                        <label
+                            className={labelClassName}
+                            htmlFor="fleet-size"
+                        >
                             {t("form.fields.fleetSize")} *
                         </label>
 
@@ -187,6 +210,7 @@ export default function FleetOperatorsForm({
                             type="number"
                             min={1}
                             max={100000}
+                            step={1}
                             className={inputClassName}
                             required
                         />
@@ -218,7 +242,10 @@ export default function FleetOperatorsForm({
                     </div>
 
                     {vehicleError && (
-                        <p role="alert" className="mt-3 text-sm text-red-700">
+                        <p
+                            role="alert"
+                            className="mt-3 text-sm text-red-700"
+                        >
                             {t("form.vehicleTypesRequired")}
                         </p>
                     )}
@@ -231,7 +258,10 @@ export default function FleetOperatorsForm({
                 </legend>
 
                 <div>
-                    <label className={labelClassName} htmlFor="fleet-service-type">
+                    <label
+                        className={labelClassName}
+                        htmlFor="fleet-service-type"
+                    >
                         {t("form.fields.serviceType")} *
                     </label>
 
@@ -269,7 +299,10 @@ export default function FleetOperatorsForm({
                 </div>
 
                 <div>
-                    <label className={labelClassName} htmlFor="fleet-details">
+                    <label
+                        className={labelClassName}
+                        htmlFor="fleet-details"
+                    >
                         {t("form.fields.details")}
                     </label>
 
@@ -290,7 +323,10 @@ export default function FleetOperatorsForm({
                 </legend>
 
                 <div>
-                    <label className={labelClassName} htmlFor="fleet-contact-name">
+                    <label
+                        className={labelClassName}
+                        htmlFor="fleet-contact-name"
+                    >
                         {t("form.fields.contactName")} *
                     </label>
 
@@ -306,7 +342,10 @@ export default function FleetOperatorsForm({
 
                 <div className="grid gap-5 sm:grid-cols-2">
                     <div>
-                        <label className={labelClassName} htmlFor="fleet-email">
+                        <label
+                            className={labelClassName}
+                            htmlFor="fleet-email"
+                        >
                             {t("form.fields.email")} *
                         </label>
 
@@ -322,7 +361,10 @@ export default function FleetOperatorsForm({
                     </div>
 
                     <div>
-                        <label className={labelClassName} htmlFor="fleet-phone">
+                        <label
+                            className={labelClassName}
+                            htmlFor="fleet-phone"
+                        >
                             {t("form.fields.phone")} *
                         </label>
 
@@ -354,12 +396,14 @@ export default function FleetOperatorsForm({
                         className="text-sm leading-6 text-neutral-600"
                     >
                         {t("form.fields.privacyPrefix")}{" "}
+
                         <Link
                             href="/privacidad"
                             className="underline decoration-neutral-400 underline-offset-4 transition-colors hover:text-black"
                         >
                             {t("form.fields.privacyLink")}
                         </Link>
+
                         {t("form.fields.privacySuffix")}
                     </label>
                 </div>
@@ -369,13 +413,31 @@ export default function FleetOperatorsForm({
                 </p>
 
                 <div className="mt-7 flex flex-col items-start gap-4">
-                    <MainButton type="submit" className="w-full sm:w-auto">
-                        {t("form.submit")}
-                    </MainButton>
+                    <button
+                        type="submit"
+                        disabled={submissionState === "submitting"}
+                        className={`${submitButtonClassName} w-full sm:w-auto`}
+                    >
+                        {submissionState === "submitting"
+                            ? t("form.submissionSending")
+                            : t("form.submit")}
+                    </button>
 
-                    {emailNotice && (
-                        <p role="status" className="text-sm leading-6 text-neutral-600">
+                    {submissionState === "success" && (
+                        <p
+                            role="status"
+                            className="text-sm leading-6 text-green-700"
+                        >
                             {t("form.emailClientNotice")}
+                        </p>
+                    )}
+
+                    {submissionState === "error" && (
+                        <p
+                            role="alert"
+                            className="text-sm leading-6 text-red-700"
+                        >
+                            {t("form.submissionError")}
                         </p>
                     )}
 

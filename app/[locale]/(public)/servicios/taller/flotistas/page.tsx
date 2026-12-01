@@ -8,10 +8,6 @@ import { getPathname, Link } from "@/i18n/navigation";
 
 const serviceKeys = ["planning", "maintenance", "communication"] as const;
 
-const DEFAULT_FLEET_EMAIL =
-    process.env.FLEET_REQUEST_EMAIL?.trim() ||
-    "orihuela.ato@autotalleresorihuela.es";
-
 export async function generateMetadata(): Promise<Metadata> {
     const t = await getTranslations("FleetCustomersPage");
     const locale = await getLocale();
@@ -204,7 +200,7 @@ export default async function FleetCustomersPage() {
                             </p>
                         </div>
 
-                        <FleetCustomersForm recipient={DEFAULT_FLEET_EMAIL} />
+                        <FleetCustomersForm />
                     </div>
                 </div>
             </section>

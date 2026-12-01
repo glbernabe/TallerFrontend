@@ -6,6 +6,7 @@ export type AdminSectionId =
     | "opening-hours"
     | "contactDirectory"
     | "curriculums"
+    | "service-requests"
     | "users"
     | "settings";
 

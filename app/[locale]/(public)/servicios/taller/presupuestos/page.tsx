@@ -7,17 +7,6 @@ import { getPathname, Link } from "@/i18n/navigation";
 import MainButton from "@/components/ui/MainButton";
 import BudgetRequestForm from "@/components/services/BudgetRequestForm";
 
-const DEFAULT_QUOTE_EMAIL = "orihuela.ato@autotalleresorihuela.es";
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function getQuoteRecipient(): string {
-    const configuredEmail = process.env.NEXT_PUBLIC_BUDGET_REQUEST_EMAIL?.trim();
-
-    return configuredEmail && EMAIL_PATTERN.test(configuredEmail)
-        ? configuredEmail
-        : DEFAULT_QUOTE_EMAIL;
-}
-
 export async function generateMetadata(): Promise<Metadata> {
     const t = await getTranslations("BudgetPage");
     const locale = await getLocale();
@@ -78,7 +67,6 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function BudgetPage() {
     const t = await getTranslations("BudgetPage");
-    const quoteRecipient = getQuoteRecipient();
 
     return (
         <main className="bg-black text-white">
@@ -204,7 +192,7 @@ export default async function BudgetPage() {
                             </p>
                         </div>
 
-                        <BudgetRequestForm recipient={quoteRecipient} />
+                        <BudgetRequestForm />
                     </div>
                 </div>
             </section>
