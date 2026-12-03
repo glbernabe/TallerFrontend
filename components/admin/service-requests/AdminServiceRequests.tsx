@@ -1626,7 +1626,7 @@ export default function AdminServiceRequests({
             {notice && (
                 <p
                     role="status"
-                    className="mb-5 border border-[#c9e6d3] bg-[#effaf2] px-4 py-3 text-sm text-[#277344]"
+                    className="admin-toast admin-toast--success"
                 >
                     {notice}
                 </p>
@@ -1635,7 +1635,7 @@ export default function AdminServiceRequests({
             {actionError && (
                 <p
                     role="alert"
-                    className="mb-5 border border-[#edd0d0] bg-[#fff7f7] px-4 py-3 text-sm text-[#a12d2d]"
+                    className="admin-toast admin-toast--error"
                 >
                     {actionError}
                 </p>

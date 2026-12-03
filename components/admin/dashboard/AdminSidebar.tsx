@@ -88,8 +88,8 @@ const iconPaths: Record<AdminIconName, ReactNode> = {
 
     settings: (
         <>
+            <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.09a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.08a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.38a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.72v-.51a2 2 0 0 1 1-1.74l.15-.08a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
             <circle cx="12" cy="12" r="3" />
-            <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1-.1 1.9z" />
         </>
     ),
 
@@ -188,7 +188,11 @@ function SidebarNavigationItem({
                 px-4
                 text-left
                 text-sm
-                transition-colors
+                transition-all
+                duration-200
+                ease-out
+                hover:translate-x-[2px]
+                active:scale-[0.99]
                 focus-visible:outline-2
                 focus-visible:outline-offset-[-2px]
                 focus-visible:outline-[#0078d6]
@@ -307,12 +311,6 @@ export default function AdminSidebar({
             label: t("nav.groups.customerService"),
             items: [
                 {
-                    id: "contacts",
-                    href: "/admin/contacts",
-                    label: t("nav.enquiries"),
-                    icon: "contacts",
-                },
-                {
                     id: "curriculums",
                     href: "/admin/curriculums",
                     label: t("nav.curriculums"),
@@ -416,7 +414,7 @@ export default function AdminSidebar({
                         type="button"
                         onClick={onClose}
                         aria-label={t("actions.closeMenu")}
-                        className="ml-2 rounded p-2 text-white/60 hover:bg-white/10 hover:text-white lg:hidden"
+                        className="ml-2 rounded-lg p-2 text-white/60 transition-all duration-200 hover:bg-white/10 hover:text-white active:scale-95 lg:hidden"
                     >
                         <AdminIcon name="close" />
                     </button>
@@ -453,7 +451,7 @@ export default function AdminSidebar({
 
                     <Link
                         href={`/${locale}`}
-                        className="flex min-h-10 items-center gap-3 px-3 text-xs text-white/55 transition-colors hover:bg-white/[0.05] hover:text-white focus-visible:outline-2 focus-visible:outline-[#0078d6]"
+                        className="flex min-h-10 items-center gap-3 rounded-lg px-3 text-xs text-white/55 transition-all duration-200 hover:translate-x-[2px] hover:bg-white/[0.05] hover:text-white active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-[#0078d6]"
                     >
                         <AdminIcon
                             name="globe"

@@ -1,0 +1,397 @@
+/*
+ * Admin-only visual layer.
+ * Loaded only by app/[locale]/admin/layout.tsx and scoped to [data-admin-area].
+ * The public website is not affected.
+ */
+
+[data-admin-area] {
+    --admin-accent: #0078d6;
+    --admin-accent-hover: #006abd;
+    color: var(--admin-text-primary, #17191d);
+}
+
+[data-admin-area] #admin-main-content {
+    color: var(--admin-text-primary);
+    background-image: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--admin-surface) 48%, transparent) 0,
+        transparent 230px
+    );
+}
+
+/* The selected theme must also apply to the page frame, not only to cards.
+   These tokens duplicate the theme values intentionally at the higher-specificity
+   admin root so the route-level stylesheet cannot reset them to light colours. */
+[data-admin-area][data-admin-theme="dark"] {
+    --admin-page-bg: #101418;
+    --admin-surface: #1b2229;
+    --admin-surface-muted: #222b34;
+    --admin-surface-soft: #202831;
+    --admin-text-primary: #f3f5f7;
+    --admin-text-strong: #edf1f5;
+    --admin-text-body: #cbd3dc;
+    --admin-text-muted: #aeb8c3;
+    --admin-text-subtle: #8e99a5;
+    --admin-border: #35414d;
+    --admin-border-soft: #2b3540;
+    --admin-input-bg: #151c23;
+    --admin-input-disabled: #252e38;
+    --admin-dark-button: #34414e;
+    --admin-blue-soft: #102b40;
+    --admin-danger-bg: #3a2022;
+    --admin-danger-border: #62373a;
+    --admin-danger-text: #ffaaaa;
+    --admin-success-bg: #1b3525;
+    --admin-success-border: #315a3f;
+    --admin-success-text: #9adeab;
+    color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    [data-admin-area][data-admin-theme="system"] {
+        --admin-page-bg: #101418;
+        --admin-surface: #1b2229;
+        --admin-surface-muted: #222b34;
+        --admin-surface-soft: #202831;
+        --admin-text-primary: #f3f5f7;
+        --admin-text-strong: #edf1f5;
+        --admin-text-body: #cbd3dc;
+        --admin-text-muted: #aeb8c3;
+        --admin-text-subtle: #8e99a5;
+        --admin-border: #35414d;
+        --admin-border-soft: #2b3540;
+        --admin-input-bg: #151c23;
+        --admin-input-disabled: #252e38;
+        --admin-dark-button: #34414e;
+        --admin-blue-soft: #102b40;
+        --admin-danger-bg: #3a2022;
+        --admin-danger-border: #62373a;
+        --admin-danger-text: #ffaaaa;
+        --admin-success-bg: #1b3525;
+        --admin-success-border: #315a3f;
+        --admin-success-text: #9adeab;
+        color-scheme: dark;
+    }
+}
+
+@keyframes admin-page-arrive {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes admin-toast-rise {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 16px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(1);
+    }
+}
+
+/* A restrained entrance on page content; no layout or behavior changes. */
+[data-admin-area] #admin-main-content > * {
+    animation: admin-page-arrive 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* Consistent hierarchy across all administration sections. */
+[data-admin-area] #admin-main-content h1 {
+    color: var(--admin-text-strong);
+    font-weight: 650;
+    letter-spacing: -0.035em;
+}
+
+[data-admin-area] #admin-main-content h2 {
+    letter-spacing: -0.018em;
+}
+
+[data-admin-area] #admin-main-content :is(article, [role="dialog"]) {
+    border-color: var(--admin-border);
+}
+
+/* Common white surfaces keep the same palette, with a more finished edge. */
+[data-admin-area] #admin-main-content article,
+[data-admin-area] #admin-main-content [class*="border-[#e2e5e9]"][class*="bg-white"],
+[data-admin-area] #admin-main-content [class*="border-[#e2e5e9]"][class*="bg-white/"],
+[data-admin-area] #admin-main-content [class*="border-neutral-200"][class*="bg-white"] {
+    border-color: var(--admin-border);
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 2px rgba(18, 30, 44, 0.035);
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 180ms ease;
+}
+
+[data-admin-area] #admin-main-content article:hover,
+[data-admin-area] #admin-main-content [class*="border-[#e2e5e9]"][class*="bg-white"]:hover,
+[data-admin-area] #admin-main-content [class*="border-neutral-200"][class*="bg-white"]:hover {
+    border-color: var(--admin-blue);
+    box-shadow: 0 7px 20px rgba(18, 30, 44, 0.055);
+}
+
+/* Buttons, tabs and links respond subtly to hover and press. */
+[data-admin-area] #admin-main-content button:not(:disabled) {
+    transition:
+        color 160ms ease,
+        background-color 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease,
+        transform 160ms ease;
+}
+
+[data-admin-area] #admin-main-content button:not(:disabled):hover {
+    box-shadow: 0 3px 10px rgba(18, 30, 44, 0.07);
+}
+
+[data-admin-area] #admin-main-content button:not(:disabled):active {
+    transform: translateY(0) scale(0.985);
+    box-shadow: none;
+}
+
+[data-admin-area] #admin-main-content a {
+    transition:
+        color 160ms ease,
+        border-color 160ms ease,
+        background-color 160ms ease,
+        transform 160ms ease;
+}
+
+/* Form controls use one consistent focus treatment throughout the panel. */
+[data-admin-area] #admin-main-content :is(input, select, textarea) {
+    border-color: #dfe4e9;
+    border-radius: 0.55rem;
+    transition:
+        border-color 160ms ease,
+        box-shadow 160ms ease,
+        background-color 160ms ease;
+}
+
+[data-admin-area] #admin-main-content :is(input, select, textarea):focus {
+    border-color: #0078d6;
+    box-shadow: 0 0 0 3px rgba(0, 120, 214, 0.11);
+    outline: none;
+}
+
+[data-admin-area] #admin-main-content :is(input, select, textarea):disabled {
+    cursor: not-allowed;
+    opacity: 0.68;
+}
+
+/* Table rows make lists easier to scan without changing their structure. */
+[data-admin-area] #admin-main-content table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+[data-admin-area] #admin-main-content table thead {
+    background: var(--admin-surface-muted);
+}
+
+[data-admin-area] #admin-main-content table thead th {
+    color: var(--admin-text-muted);
+    font-weight: 650;
+}
+
+[data-admin-area] #admin-main-content table tbody tr {
+    transition: background-color 150ms ease;
+}
+
+[data-admin-area] #admin-main-content table tbody tr:hover {
+    background-color: var(--admin-blue-soft);
+}
+
+/* The users section used a separate rounded/neutral style; normalize its cards. */
+[data-admin-area] .admin-users-page {
+    color: var(--admin-text-primary);
+}
+
+[data-admin-area] .admin-users-page > header {
+    padding-bottom: 1.35rem;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+[data-admin-area] .admin-users-page [class*="rounded-xl"][class*="bg-white"] {
+    border-color: #e2e5e9;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 10px rgba(18, 30, 44, 0.045);
+}
+
+[data-admin-area] .admin-users-page table thead {
+    background: var(--admin-surface-muted);
+}
+
+[data-admin-area] .admin-users-page table tbody tr {
+    border-color: var(--admin-border-soft);
+}
+
+
+/* Compact bottom-center feedback cards; they never cover a large part of the screen. */
+[data-admin-area] .admin-toast {
+    position: fixed !important;
+    z-index: 120;
+    left: 50%;
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    width: max-content;
+    max-width: min(92vw, 29rem);
+    max-height: min(22vh, 7rem);
+    overflow: auto;
+    margin: 0 !important;
+    padding: 0.9rem 1rem;
+    border: 1px solid #dfe5eb;
+    border-left: 3px solid #0078d6;
+    border-radius: 0.8rem;
+    background: rgba(255, 255, 255, 0.97);
+    color: #30363d;
+    box-shadow:
+        0 12px 36px rgba(14, 25, 38, 0.16),
+        0 2px 7px rgba(14, 25, 38, 0.07);
+    backdrop-filter: blur(12px);
+    animation: admin-toast-rise 300ms cubic-bezier(0.18, 0.75, 0.25, 1) both;
+}
+
+[data-admin-area] .admin-toast--success {
+    border-color: #cfe4d6;
+    border-left-color: #287344;
+    color: #285d3b;
+}
+
+[data-admin-area] .admin-toast--error {
+    border-color: #f0c7c7;
+    border-left-color: #b83d3d;
+    color: #913232;
+}
+
+/* Settings has three independent feedback states. Keep them stacked if more
+   than one section has a pending message, without adding timers or JS state. */
+[data-admin-area] .admin-toast--settings-profile,
+[data-admin-area] .admin-toast--settings-preferences,
+[data-admin-area] .admin-toast--settings-password {
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+}
+
+[data-admin-area]:has(.admin-toast--settings-profile):has(.admin-toast--settings-preferences)
+.admin-toast--settings-preferences {
+    bottom: calc(max(1.25rem, env(safe-area-inset-bottom)) + 5.1rem);
+}
+
+[data-admin-area]:has(.admin-toast--settings-profile):has(.admin-toast--settings-password)
+.admin-toast--settings-password,
+[data-admin-area]:has(.admin-toast--settings-preferences):has(.admin-toast--settings-password)
+.admin-toast--settings-password {
+    bottom: calc(max(1.25rem, env(safe-area-inset-bottom)) + 5.1rem);
+}
+
+[data-admin-area]:has(.admin-toast--settings-profile):has(.admin-toast--settings-preferences):has(.admin-toast--settings-password)
+.admin-toast--settings-password {
+    bottom: calc(max(1.25rem, env(safe-area-inset-bottom)) + 10.2rem);
+}
+
+[data-admin-area] .admin-toast button {
+    flex: 0 0 auto;
+    margin-left: auto;
+    padding: 0.05rem 0.2rem;
+    border-radius: 0.35rem;
+    color: currentColor;
+    opacity: 0.72;
+}
+
+[data-admin-area] .admin-toast button:hover {
+    background: rgba(0, 0, 0, 0.045);
+    opacity: 1;
+}
+
+@media (max-width: 640px) {
+    [data-admin-area] .admin-toast {
+        bottom: max(0.85rem, env(safe-area-inset-bottom));
+        max-width: calc(100vw - 1.5rem);
+        padding: 0.8rem 0.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-admin-area] #admin-main-content > *,
+    [data-admin-area] .admin-toast {
+        animation: none;
+    }
+
+    [data-admin-area] #admin-main-content button,
+    [data-admin-area] #admin-main-content a,
+    [data-admin-area] #admin-main-content article,
+    [data-admin-area] aside a {
+        transition: none;
+    }
+}
+
+
+/* ------------------------------------------------------------
+   ADMIN THEME COVERAGE
+   Complete the token mapping for colours used in the admin pages.
+   This is scoped to the admin root; public pages are unaffected.
+   ------------------------------------------------------------ */
+
+[data-admin-area] [class~="bg-[#f4f6f8]"] {
+    background-color: var(--admin-page-bg) !important;
+}
+
+[data-admin-area] [class~="bg-[#f0f3f6]"],
+[data-admin-area] [class~="bg-[#f0f2f4]"],
+[data-admin-area] [class~="bg-[#f5f6f7]"],
+[data-admin-area] [class~="bg-[#f7f8f9]"],
+[data-admin-area] [class~="bg-[#f8fafc]"],
+[data-admin-area] [class~="bg-[#fafbfc]"] {
+    background-color: var(--admin-surface-muted) !important;
+}
+
+[data-admin-area] [class~="bg-[#f1f8fe]"],
+[data-admin-area] [class~="bg-[#f4f9fe]"],
+[data-admin-area] [class~="bg-[#e8f3fc]"],
+[data-admin-area] [class~="bg-[#f5f9fd]"] {
+    background-color: var(--admin-blue-soft) !important;
+}
+
+[data-admin-area] [class~="text-[#30363d]"],
+[data-admin-area] [class~="text-[#405568]"],
+[data-admin-area] [class~="text-[#515a64]"],
+[data-admin-area] [class~="text-[#68727d]"],
+[data-admin-area] [class~="text-[#47749a]"] {
+    color: var(--admin-text-body) !important;
+}
+
+[data-admin-area] [class~="border-[#dfe4e9]"],
+[data-admin-area] [class~="border-[#dfe5eb]"],
+[data-admin-area] [class~="border-[#e2e7ec]"],
+[data-admin-area] [class~="border-[#dce3e9]"] {
+    border-color: var(--admin-border) !important;
+}
+
+[data-admin-area] #admin-main-content h2,
+[data-admin-area] #admin-main-content h3 {
+    color: var(--admin-text-strong);
+}
+
+[data-admin-area] .admin-toast {
+    border-color: var(--admin-border);
+    background: color-mix(in srgb, var(--admin-surface) 96%, transparent);
+    color: var(--admin-text-primary);
+}
+
+[data-admin-area] .admin-toast--success {
+    border-color: var(--admin-success-border);
+    color: var(--admin-success-text);
+}
+
+[data-admin-area] .admin-toast--error {
+    border-color: var(--admin-danger-border);
+    color: var(--admin-danger-text);
+}

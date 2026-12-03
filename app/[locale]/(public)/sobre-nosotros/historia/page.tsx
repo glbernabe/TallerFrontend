@@ -17,15 +17,15 @@ const specializations = [
     },
     {
         key: "truck",
-        image: "/content/images/history/Daimler-truck.svg",
+        image: "/content/images/history/Truck.png",
     },
     {
         key: "buses",
-        image: "/content/images/history/Bus.svg",
+        image: "/content/images/history/Bus.png",
     },
     {
         key: "fuso",
-        image: "/content/images/history/MitsubishiFUSO.svg",
+        image: "/content/images/history/FUSO.png",
     },
 ];
 

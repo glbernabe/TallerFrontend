@@ -1049,7 +1049,7 @@ export default function AdminCurriculums({
             {error && (
                 <div
                     role="alert"
-                    className="border border-[#f0c7c7] bg-[#fff7f7] px-4 py-3 text-sm text-[#9b2929]"
+                    className="admin-toast admin-toast--error"
                 >
                     {error}
                 </div>
@@ -1058,7 +1058,7 @@ export default function AdminCurriculums({
             {notice && (
                 <div
                     role="status"
-                    className="border border-[#cfe4d6] bg-[#f5fbf6] px-4 py-3 text-sm text-[#28653a]"
+                    className="admin-toast admin-toast--success"
                 >
                     {notice}
                 </div>

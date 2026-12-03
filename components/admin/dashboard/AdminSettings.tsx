@@ -582,8 +582,10 @@ function SaveButton({
 
 function SettingsFeedback({
     feedback,
+    placement,
 }: {
     feedback: SettingsFeedbackState | null;
+    placement: "preferences" | "profile" | "password";
 }) {
     if (!feedback) {
         return null;
@@ -595,17 +597,11 @@ function SettingsFeedback({
         <div
             role={success ? "status" : "alert"}
             aria-live="polite"
-            className={`
-                border
-                px-4
-                py-3
-                text-sm
-                ${
-                    success
-                        ? "border-[#cfe4d6] bg-[#f5fbf6] text-[#28653a]"
-                        : "border-[#f0c7c7] bg-[#fff7f7] text-[#9b2929]"
-                }
-            `}
+            className={`admin-toast admin-toast--settings-${placement} ${
+                success
+                    ? "admin-toast--success"
+                    : "admin-toast--error"
+            }`}
         >
             <div className="flex items-start gap-2">
                 <span
@@ -1511,6 +1507,7 @@ export default function AdminSettings() {
                         <div className="mt-4">
                             <SettingsFeedback
                                 feedback={preferencesFeedback}
+                                placement="preferences"
                             />
                         </div>
                     )}
@@ -1534,9 +1531,8 @@ export default function AdminSettings() {
                         <div
                             role="radiogroup"
                             aria-label={t("preferences.theme")}
-                            className="mt-3 grid grid-cols-3 gap-2"
+                            className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3"
                         >
-
                             {([
                                 {
                                     value: "light",
@@ -1554,9 +1550,7 @@ export default function AdminSettings() {
                                     icon: "monitor",
                                 },
                             ] as const).map((option) => {
-
-                                const active =
-                                    theme === option.value;
+                                const active = theme === option.value;
 
                                 return (
                                     <button
@@ -1569,35 +1563,54 @@ export default function AdminSettings() {
                                             setTheme(option.value);
                                         }}
                                         className={`
+                                            group
                                             flex
-                                            min-h-[86px]
-                                            flex-col
+                                            min-h-14
                                             items-center
-                                            justify-center
+                                            justify-between
                                             gap-2
+                                            rounded-lg
                                             border
-                                            px-2
-                                            py-3
-                                            transition-colors
+                                            px-3
+                                            py-2
+                                            text-left
+                                            transition-all
+                                            duration-200
+                                            hover:-translate-y-px
+                                            active:translate-y-0
                                             ${
                                                 active
-                                                    ? "border-[#0078d6] bg-[#f1f8fe] text-[#0078d6]"
+                                                    ? "border-[#0078d6] bg-[#f1f8fe] text-[#0078d6] shadow-[inset_0_0_0_1px_rgba(0,120,214,0.08)]"
                                                     : "border-[#dfe3e7] bg-white text-[#59636e] hover:border-[#0078d6] hover:text-[#0078d6]"
                                             }
                                         `}
                                     >
-                                        <SettingsIcon
-                                            name={option.icon}
-                                        />
+                                        <span className="flex min-w-0 items-center gap-2.5">
+                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-[#f0f3f6]">
+                                                <SettingsIcon name={option.icon} />
+                                            </span>
 
-                                        <span className="text-[11px] font-semibold">
-                                            {option.label}
+                                            <span className="truncate text-[11px] font-semibold">
+                                                {option.label}
+                                            </span>
                                         </span>
 
+                                        {active ? (
+                                            <span
+                                                aria-hidden="true"
+                                                className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0078d6] text-[11px] font-bold text-white"
+                                            >
+                                                ✓
+                                            </span>
+                                        ) : (
+                                            <span
+                                                aria-hidden="true"
+                                                className="h-5 w-5 shrink-0 rounded-full border border-current opacity-25"
+                                            />
+                                        )}
                                     </button>
                                 );
                             })}
-
                         </div>
 
                     </div>
@@ -1618,9 +1631,8 @@ export default function AdminSettings() {
                         <div
                             role="radiogroup"
                             aria-label={t("preferences.language")}
-                            className="mt-3 grid grid-cols-2 gap-2"
+                            className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2"
                         >
-
                             {([
                                 {
                                     value: "es",
@@ -1633,9 +1645,7 @@ export default function AdminSettings() {
                                     symbol: "EN",
                                 },
                             ] as const).map((option) => {
-
-                                const active =
-                                    language === option.value;
+                                const active = language === option.value;
 
                                 return (
                                     <button
@@ -1649,31 +1659,52 @@ export default function AdminSettings() {
                                         }}
                                         className={`
                                             flex
-                                            min-h-[86px]
+                                            min-h-14
                                             items-center
+                                            justify-between
                                             gap-3
+                                            rounded-lg
                                             border
                                             px-3
-                                            transition-colors
+                                            py-2
+                                            text-left
+                                            transition-all
+                                            duration-200
+                                            hover:-translate-y-px
+                                            active:translate-y-0
                                             ${
                                                 active
-                                                    ? "border-[#0078d6] bg-[#f1f8fe] text-[#0078d6]"
+                                                    ? "border-[#0078d6] bg-[#f1f8fe] text-[#0078d6] shadow-[inset_0_0_0_1px_rgba(0,120,214,0.08)]"
                                                     : "border-[#dfe3e7] bg-white text-[#59636e] hover:border-[#0078d6] hover:text-[#0078d6]"
                                             }
                                         `}
                                     >
-                                        <span className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#f0f3f6] text-xs font-bold">
-                                            {option.symbol}
+                                        <span className="flex min-w-0 items-center gap-3">
+                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-[#f0f3f6] text-[10px] font-bold">
+                                                {option.symbol}
+                                            </span>
+
+                                            <span className="truncate text-[11px] font-semibold">
+                                                {option.label}
+                                            </span>
                                         </span>
 
-                                        <span className="text-left text-[11px] font-semibold">
-                                            {option.label}
-                                        </span>
-
+                                        {active ? (
+                                            <span
+                                                aria-hidden="true"
+                                                className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0078d6] text-[11px] font-bold text-white"
+                                            >
+                                                ✓
+                                            </span>
+                                        ) : (
+                                            <span
+                                                aria-hidden="true"
+                                                className="h-5 w-5 shrink-0 rounded-full border border-current opacity-25"
+                                            />
+                                        )}
                                     </button>
                                 );
                             })}
-
                         </div>
 
                     </div>
@@ -1724,6 +1755,7 @@ export default function AdminSettings() {
                         <div className="mt-4">
                             <SettingsFeedback
                                 feedback={profileFeedback}
+                                placement="profile"
                             />
                         </div>
                     )}
@@ -1865,6 +1897,7 @@ export default function AdminSettings() {
                         <div className="mt-4">
                             <SettingsFeedback
                                 feedback={passwordFeedback}
+                                placement="password"
                             />
                         </div>
                     )}
