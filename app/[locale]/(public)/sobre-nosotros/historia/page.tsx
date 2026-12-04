@@ -13,7 +13,7 @@ type Props = {
 const specializations = [
     {
         key: "vans",
-        image: "/content/images/history/Vans.svg",
+        image: "/content/images/history/Vans.png",
     },
     {
         key: "truck",
