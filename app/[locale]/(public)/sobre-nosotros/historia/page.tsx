@@ -1,8 +1,10 @@
+
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 import Breadcrumb from "@/components/navigation/Breadcrumb";
+import HistoryHeroCarousel from "@/components/sections/HistoryHeroCarousel";
 
 type Props = {
     params: Promise<{
@@ -72,10 +74,32 @@ export default async function HistoryPage() {
         <main className="bg-black text-white">
             {/* HERO */}
 
-            <section className="flex min-h-[calc(100vh-72px)] items-center bg-black">
-                <div className="mx-auto w-full max-w-[1560px] px-6 py-24 md:px-8 md:py-32 lg:px-10 lg:py-40 xl:px-12">
-                    <div className="max-w-6xl">
-                        <div className="mb-10">
+            <section className="bg-black">
+                <div
+                    className="
+                        mx-auto
+                        grid
+                        w-full
+                        max-w-[1560px]
+                        grid-cols-1
+                        items-center
+                        gap-12
+                        px-6
+                        py-14
+                        sm:py-16
+                        md:px-8
+                        lg:min-h-[calc(100svh-72px)]
+                        lg:grid-cols-[0.92fr_1.08fr]
+                        lg:gap-14
+                        lg:px-10
+                        lg:py-20
+                        xl:px-12
+                    "
+                >
+                    {/* TEXTO PRINCIPAL */}
+
+                    <div className="min-w-0 max-w-3xl">
+                        <div className="mb-8">
                             <Breadcrumb
                                 items={[
                                     {
@@ -97,11 +121,11 @@ export default async function HistoryPage() {
                             />
                         </div>
 
-                        <p className="mb-8 text-sm uppercase tracking-[0.2em] text-white/50">
+                        <p className="mb-7 text-sm uppercase tracking-[0.2em] text-white/50">
                             {t("hero.eyebrow")}
                         </p>
 
-                        <h1 className="font-title text-6xl leading-[0.92] tracking-[-0.03em] md:text-8xl lg:text-[9rem]">
+                        <h1 className="font-title text-[clamp(3.25rem,5.8vw,6.75rem)] leading-[0.94] tracking-[-0.03em]">
                             {t("hero.titleLine1")}
                             <br />
                             {t("hero.titleLine2")}
@@ -109,9 +133,15 @@ export default async function HistoryPage() {
                             {t("hero.titleLine3")}
                         </h1>
 
-                        <p className="mt-10 max-w-3xl text-lg leading-8 text-white/65 md:text-xl">
+                        <p className="mt-8 max-w-2xl text-lg leading-8 text-white/65 md:text-xl">
                             {t("hero.description")}
                         </p>
+                    </div>
+
+                    {/* CARRUSEL DE FOTOGRAFÍAS */}
+
+                    <div className="min-w-0 lg:pl-2">
+                        <HistoryHeroCarousel />
                     </div>
                 </div>
             </section>
