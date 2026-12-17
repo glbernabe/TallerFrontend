@@ -23,11 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
         de: getPathname({ locale: "de", href: "/servicios/taller/flotistas" }),
     };
 
-    const languages = Object.fromEntries(
-        Object.entries(localizedPaths).filter(
-            ([language]) => language !== locale
-        )
-    );
+    const languages = localizedPaths;
 
     return {
         title: t("metadata.title"),

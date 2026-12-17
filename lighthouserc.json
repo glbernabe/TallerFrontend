@@ -1,4 +1,3 @@
-
 {
   "ci": {
     "collect": {
@@ -9,68 +8,58 @@
         "http://localhost:3000/en",
         "http://localhost:3000/fr",
         "http://localhost:3000/de",
-
-        "http://localhost:3000/es/cookies",
-        "http://localhost:3000/en/cookies",
-        "http://localhost:3000/fr/cookies",
-        "http://localhost:3000/de/cookies",
-
-        "http://localhost:3000/es/legal",
-        "http://localhost:3000/en/legal",
-        "http://localhost:3000/fr/legal",
-        "http://localhost:3000/de/legal",
-
-        "http://localhost:3000/es/privacidad",
-        "http://localhost:3000/en/privacidad",
-        "http://localhost:3000/fr/privacidad",
-        "http://localhost:3000/de/privacidad",
-
-        "http://localhost:3000/es/noticias",
-        "http://localhost:3000/en/noticias",
-        "http://localhost:3000/fr/noticias",
-        "http://localhost:3000/de/noticias",
-
         "http://localhost:3000/es/servicios",
-        "http://localhost:3000/en/servicios",
-        "http://localhost:3000/fr/servicios",
-        "http://localhost:3000/de/servicios",
-
+        "http://localhost:3000/en/services",
+        "http://localhost:3000/fr/services",
+        "http://localhost:3000/de/dienstleistungen",
+        "http://localhost:3000/es/cookies",
+        "http://localhost:3000/en/cookie-policy",
+        "http://localhost:3000/fr/politique-de-cookies",
+        "http://localhost:3000/de/cookie-richtlinie",
+        "http://localhost:3000/es/legal",
+        "http://localhost:3000/en/legal-notice",
+        "http://localhost:3000/fr/mentions-legales",
+        "http://localhost:3000/de/impressum",
+        "http://localhost:3000/es/privacidad",
+        "http://localhost:3000/en/privacy-policy",
+        "http://localhost:3000/fr/politique-de-confidentialite",
+        "http://localhost:3000/de/datenschutz",
+        "http://localhost:3000/es/noticias",
+        "http://localhost:3000/en/news",
+        "http://localhost:3000/fr/actualites",
+        "http://localhost:3000/de/nachrichten",
         "http://localhost:3000/es/servicios/recambios/particulares",
-        "http://localhost:3000/en/servicios/recambios/particulares",
-        "http://localhost:3000/fr/servicios/recambios/particulares",
-        "http://localhost:3000/de/servicios/recambios/particulares",
-
-
+        "http://localhost:3000/en/services/spare-parts/individuals",
+        "http://localhost:3000/fr/services/pieces-detachees/particuliers",
+        "http://localhost:3000/de/dienstleistungen/ersatzteile/privatkunden",
         "http://localhost:3000/es/servicios/taller/cita-previa",
-        "http://localhost:3000/en/servicios/taller/cita-previa",
-        "http://localhost:3000/fr/servicios/taller/cita-previa",
-        "http://localhost:3000/de/servicios/taller/cita-previa",
-
+        "http://localhost:3000/en/services/workshop/appointment",
+        "http://localhost:3000/fr/services/atelier/rendez-vous",
+        "http://localhost:3000/de/dienstleistungen/werkstatt/termin",
         "http://localhost:3000/es/servicios/taller/flotistas",
-        "http://localhost:3000/en/servicios/taller/flotistas",
-        "http://localhost:3000/fr/servicios/taller/flotistas",
-        "http://localhost:3000/de/servicios/taller/flotistas",
-
-
+        "http://localhost:3000/en/services/workshop/fleet-operators",
+        "http://localhost:3000/fr/services/atelier/gestion-de-flotte",
+        "http://localhost:3000/de/dienstleistungen/werkstatt/flottenmanagement",
         "http://localhost:3000/es/servicios/taller/presupuestos",
-        "http://localhost:3000/en/servicios/taller/presupuestos",
-        "http://localhost:3000/fr/servicios/taller/presupuestos",
-        "http://localhost:3000/de/servicios/taller/presupuestos",
-
+        "http://localhost:3000/en/services/workshop/quotes",
+        "http://localhost:3000/fr/services/atelier/devis",
+        "http://localhost:3000/de/dienstleistungen/werkstatt/kostenvoranschlag",
         "http://localhost:3000/es/sobre-nosotros/contacto",
-        "http://localhost:3000/en/sobre-nosotros/contacto",
-        "http://localhost:3000/fr/sobre-nosotros/contacto",
-        "http://localhost:3000/de/sobre-nosotros/contacto",
-
+        "http://localhost:3000/en/about-us/contact",
+        "http://localhost:3000/fr/a-propos/contact",
+        "http://localhost:3000/de/ueber-uns/kontakt",
         "http://localhost:3000/es/sobre-nosotros/historia",
-        "http://localhost:3000/en/sobre-nosotros/historia",
-        "http://localhost:3000/fr/sobre-nosotros/historia",
-        "http://localhost:3000/de/sobre-nosotros/historia",
-
+        "http://localhost:3000/en/about-us/history",
+        "http://localhost:3000/fr/a-propos/histoire",
+        "http://localhost:3000/de/ueber-uns/geschichte",
         "http://localhost:3000/es/trabaja-con-nosotros",
-        "http://localhost:3000/en/trabaja-con-nosotros",
-        "http://localhost:3000/fr/trabaja-con-nosotros",
-        "http://localhost:3000/de/trabaja-con-nosotros"
+        "http://localhost:3000/en/work-with-us",
+        "http://localhost:3000/fr/rejoignez-nous",
+        "http://localhost:3000/de/arbeiten-bei-uns",
+        "http://localhost:3000/es/servicios/recambios/profesionales",
+        "http://localhost:3000/en/services/spare-parts/professionals",
+        "http://localhost:3000/fr/services/pieces-detachees/professionnels",
+        "http://localhost:3000/de/dienstleistungen/ersatzteile/gewerbekunden"
       ],
       "numberOfRuns": 3
     },

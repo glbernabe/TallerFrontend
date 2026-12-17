@@ -35,11 +35,7 @@ export async function generateMetadata(): Promise<Metadata> {
         }),
     };
 
-    const languages = Object.fromEntries(
-        Object.entries(localizedPaths).filter(
-            ([language]) => language !== locale
-        )
-    );
+    const languages = localizedPaths;
 
     return {
         title: t("metadata.title"),

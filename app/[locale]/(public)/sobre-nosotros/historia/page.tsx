@@ -5,6 +5,7 @@ import { getTranslations } from "next-intl/server";
 
 import Breadcrumb from "@/components/navigation/Breadcrumb";
 import HistoryHeroCarousel from "@/components/sections/HistoryHeroCarousel";
+import { getPathname } from "@/i18n/navigation";
 
 type Props = {
     params: Promise<{
@@ -41,22 +42,23 @@ export async function generateMetadata({
         namespace: "History",
     });
 
-    const historyPaths: Record<string, string> = {
-        es: "/es/sobre-nosotros/historia",
-        en: "/en/about-us/history",
-        fr: "/fr/a-propos/histoire",
-        de: "/de/ueber-uns/geschichte",
+    const pathname = getPathname({
+        locale,
+        href: "/sobre-nosotros/historia",
+    });
+    const languages = {
+        es: getPathname({ locale: "es", href: "/sobre-nosotros/historia" }),
+        en: getPathname({ locale: "en", href: "/sobre-nosotros/historia" }),
+        fr: getPathname({ locale: "fr", href: "/sobre-nosotros/historia" }),
+        de: getPathname({ locale: "de", href: "/sobre-nosotros/historia" }),
     };
-
-    const pathname =
-        historyPaths[locale] ??
-        historyPaths.es;
 
     return {
         title: t("metadata.title"),
         description: t("metadata.description"),
         alternates: {
             canonical: pathname,
+            languages,
         },
         openGraph: {
             title: t("metadata.openGraph.title"),

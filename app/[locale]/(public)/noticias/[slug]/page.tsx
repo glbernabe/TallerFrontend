@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { getTranslations } from "next-intl/server";
 
 import {
     getNewsBySlug,
@@ -27,17 +28,20 @@ export async function generateMetadata({
         return {};
     }
 
+    // Los artículos solo están publicados en español por ahora.
+    // Las rutas de otros idiomas no deben indexarse como si fueran traducciones.
     const canonical = getPathname({
-        locale,
+        locale: "es",
         href: { pathname: "/noticias/[slug]", params: { slug } },
     });
 
     return {
         title: news.title,
-        description:
-            news.summary ??
-            undefined,
+        description: news.summary ?? undefined,
         alternates: { canonical },
+        ...(locale !== "es"
+            ? { robots: { index: false, follow: true } }
+            : {}),
         openGraph: {
             title: news.title,
             description: news.summary ?? undefined,
@@ -51,6 +55,7 @@ export default async function NewsDetailPage({
     params,
 }: Props) {
     const {slug} = await params;
+    const t = await getTranslations("News");
 
     const news =
         await getNewsBySlug.execute(
@@ -73,7 +78,7 @@ export default async function NewsDetailPage({
                         text-black/50
                     "
                 >
-                    Noticias
+                    {t("title")}
                 </p>
 
                 <h1

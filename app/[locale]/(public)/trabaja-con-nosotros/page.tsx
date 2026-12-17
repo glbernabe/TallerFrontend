@@ -13,11 +13,17 @@ export async function generateMetadata(): Promise<Metadata> {
     const t = await getTranslations("WorkWithUs.metadata");
     const locale = await getLocale();
     const canonical = getPathname({ locale, href: "/trabaja-con-nosotros" });
+    const languages = {
+        es: getPathname({ locale: "es", href: "/trabaja-con-nosotros" }),
+        en: getPathname({ locale: "en", href: "/trabaja-con-nosotros" }),
+        fr: getPathname({ locale: "fr", href: "/trabaja-con-nosotros" }),
+        de: getPathname({ locale: "de", href: "/trabaja-con-nosotros" }),
+    };
 
     return {
         title: t("title"),
         description: t("description"),
-        alternates: { canonical },
+        alternates: { canonical, languages },
         openGraph: {
             title: t("openGraphTitle"),
             description: t("openGraphDescription"),

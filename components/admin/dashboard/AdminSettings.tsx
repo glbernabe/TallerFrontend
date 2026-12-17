@@ -1,5 +1,7 @@
 "use client";
 
+import { useRouter } from "next/navigation";
+
 import {
     useEffect,
     useState,
@@ -318,6 +320,7 @@ function applyAdminTheme(
 
 function switchLocale(
     language: AdminLanguage,
+    navigate: (href: string) => void,
 ): void {
     writePersistentCookie(
         "NEXT_LOCALE",
@@ -331,7 +334,7 @@ function switchLocale(
         `/${language}`,
     );
 
-    window.location.assign(
+    navigate(
         `${nextPath}${window.location.search}${window.location.hash}`,
     );
 }
@@ -630,6 +633,7 @@ export default function AdminSettings() {
     );
 
     const locale = useLocale();
+    const router = useRouter();
 
     /* --------------------------------------------------------
        ESTADOS GENERALES
@@ -1200,7 +1204,10 @@ export default function AdminSettings() {
             );
 
             if (updated.language !== locale) {
-                switchLocale(updated.language);
+                switchLocale(
+                    updated.language,
+                    (href) => router.replace(href),
+                );
             }
 
         } catch (cause) {
@@ -1932,9 +1939,7 @@ export default function AdminSettings() {
                             <button
                                 type="button"
                                 onClick={() =>
-                                    window.location.assign(
-                                        `/${locale}/admin/login`,
-                                    )
+                                    router.push(`/${locale}/admin/login`)
                                 }
                                 className="mt-5 inline-flex min-h-10 items-center justify-center bg-[#17191d] px-4 text-xs font-semibold text-white transition-colors hover:bg-[#0078d6]"
                             >

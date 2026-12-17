@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale, getMessages } from "next-intl/server";
 import { mbCorpoText, mbCorpoTitle } from "@/fonts/fonts";
 
 import "./globals.css";
 
-const siteUrl =
+const siteUrl = (
     process.env.NEXT_PUBLIC_SITE_URL ??
-    "https://www.autotalleresorihuela.es";
+    "https://www.autotalleresorihuela.es"
+).replace(/\/+$/, "");
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
 
     metadataBase: new URL(siteUrl),
 
@@ -113,6 +116,76 @@ export const metadata: Metadata = {
 
 };
 
+
+const LOCALE_METADATA = {
+    es: {
+        openGraphLocale: "es_ES",
+        title: "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
+        description:
+            "Mantenimiento, diagnosis y reparación de vehículos en Auto-Talleres Orihuela.",
+    },
+    en: {
+        openGraphLocale: "en_US",
+        title: "Auto-Talleres Orihuela | Official Mercedes-Benz Service",
+        description:
+            "Maintenance, diagnostics and repairs for commercial vehicles at Auto-Talleres Orihuela.",
+    },
+    fr: {
+        openGraphLocale: "fr_FR",
+        title: "Auto-Talleres Orihuela | Service officiel Mercedes-Benz",
+        description:
+            "Entretien, diagnostic et réparation de véhicules utilitaires chez Auto-Talleres Orihuela.",
+    },
+    de: {
+        openGraphLocale: "de_DE",
+        title: "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz-Service",
+        description:
+            "Wartung, Diagnose und Reparatur von Nutzfahrzeugen bei Auto-Talleres Orihuela.",
+    },
+} as const;
+
+export async function generateMetadata(): Promise<Metadata> {
+    const locale = await getLocale();
+    const localizedUrl = `${siteUrl}/${locale}`;
+    const localized =
+        LOCALE_METADATA[locale as keyof typeof LOCALE_METADATA] ??
+        LOCALE_METADATA.es;
+
+    return {
+        ...baseMetadata,
+        title: {
+            default: localized.title,
+            template: "%s | Auto-Talleres Orihuela",
+        },
+        description: localized.description,
+        alternates: {
+            canonical: localizedUrl,
+        },
+        openGraph: {
+            type: "website",
+            locale: localized.openGraphLocale,
+            url: localizedUrl,
+            siteName: "Auto-Talleres Orihuela",
+            title: localized.title,
+            description: localized.description,
+            images: [
+                {
+                    url: "/content/images/background/Mercedes_Benz_Pattern.webp",
+                    width: 1200,
+                    height: 630,
+                    alt: "Auto-Talleres Orihuela",
+                },
+            ],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title: localized.title,
+            description: localized.description,
+            images: ["/content/images/background/Mercedes_Benz_Pattern.webp"],
+        },
+    };
+}
+
 const structuredData = {
 
     "@context": "https://schema.org",
@@ -207,15 +280,17 @@ const structuredData = {
 
 };
 
-export default function RootLayout({
+export default async function RootLayout({
     children,
 }: Readonly<{
     children: React.ReactNode;
 }>) {
+    const locale = await getLocale();
+    const messages = await getMessages();
 
     return (
         <html
-            lang="es"
+            lang={locale}
             className={`${mbCorpoText.variable} ${mbCorpoTitle.variable}`}
         >
             <body>
@@ -226,7 +301,9 @@ export default function RootLayout({
                     }}
                 />
 
-                {children}
+                <NextIntlClientProvider locale={locale} messages={messages}>
+                    {children}
+                </NextIntlClientProvider>
             </body>
         </html>
     );

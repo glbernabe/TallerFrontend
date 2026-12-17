@@ -27,8 +27,6 @@ export default async function AdminLoginPage() {
     const t = await getTranslations("Admin.login");
     const locale = await getLocale();
 
-    const alternateLocale = locale === "es" ? "en" : "es";
-
     return (
         <main
             className="

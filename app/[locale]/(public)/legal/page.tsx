@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import LegalContent from "@/components/sections/LegalContent";
+import { getPathname } from "@/i18n/navigation";
 
 type Props = {
     params: Promise<{
@@ -19,11 +20,23 @@ export async function generateMetadata({
         namespace: "Legal",
     });
 
+    const canonical = getPathname({ locale, href: "/legal" });
+    const languages = {
+        es: getPathname({ locale: "es", href: "/legal" }),
+        en: getPathname({ locale: "en", href: "/legal" }),
+        fr: getPathname({ locale: "fr", href: "/legal" }),
+        de: getPathname({ locale: "de", href: "/legal" }),
+    };
+
     return {
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: {
-            canonical: `/${locale}/legal`,
+        alternates: { canonical, languages },
+        openGraph: {
+            title: t("metadata.title"),
+            description: t("metadata.description"),
+            url: canonical,
+            type: "website",
         },
     };
 }

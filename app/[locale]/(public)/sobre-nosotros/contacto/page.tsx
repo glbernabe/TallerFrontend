@@ -5,6 +5,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import MainButton from "@/components/ui/MainButton";
 import SecondaryButton from "@/components/ui/SecondaryButton";
 import ContactPeopleSection from "@/components/contact/ContactPeopleSection";
+import { getPathname } from "@/i18n/navigation";
 
 import {
     getActiveContacts,
@@ -14,13 +15,23 @@ import {
 export async function generateMetadata(): Promise<Metadata> {
     const t = await getTranslations("ContactPage");
     const locale = await getLocale();
-    const canonical = `/${locale}/contacto`;
+    const canonical = getPathname({
+        locale,
+        href: "/sobre-nosotros/contacto",
+    });
+    const languages = {
+        es: getPathname({ locale: "es", href: "/sobre-nosotros/contacto" }),
+        en: getPathname({ locale: "en", href: "/sobre-nosotros/contacto" }),
+        fr: getPathname({ locale: "fr", href: "/sobre-nosotros/contacto" }),
+        de: getPathname({ locale: "de", href: "/sobre-nosotros/contacto" }),
+    };
 
     return {
         title: t("metadata.title"),
         description: t("metadata.description"),
         alternates: {
             canonical,
+            languages,
         },
         openGraph: {
             title: t("metadata.openGraphTitle"),

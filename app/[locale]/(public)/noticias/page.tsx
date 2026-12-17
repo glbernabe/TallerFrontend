@@ -27,11 +27,17 @@ export async function generateMetadata({
         namespace: "News",
     });
     const canonical = getPathname({ locale, href: "/noticias" });
+    const languages = {
+        es: getPathname({ locale: "es", href: "/noticias" }),
+        en: getPathname({ locale: "en", href: "/noticias" }),
+        fr: getPathname({ locale: "fr", href: "/noticias" }),
+        de: getPathname({ locale: "de", href: "/noticias" }),
+    };
 
     return {
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: { canonical },
+        alternates: { canonical, languages },
         openGraph: {
             title: t("metadata.title"),
             description: t("metadata.description"),

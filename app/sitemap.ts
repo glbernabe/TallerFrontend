@@ -41,6 +41,21 @@ const LOCALIZED_PAGES: LocalizedPage[] = [
         priority: 0.9,
     },
 
+    // Recambios: particulares
+    {
+        paths: {
+            es: "/servicios/recambios/particulares",
+            en: "/services/spare-parts/individuals",
+            fr: "/services/pieces-detachees/particuliers",
+            de: "/dienstleistungen/ersatzteile/privatkunden",
+        },
+        changeFrequency: "monthly",
+        priority: 0.7,
+    },
+
+    // Recambios: profesionales (no indexable hasta disponer de contenido propio)
+    // Se mantiene fuera del sitemap mientras comparte el contenido de particulares.
+
     // Taller: Presupuesto
     {
         paths: {
@@ -69,9 +84,9 @@ const LOCALIZED_PAGES: LocalizedPage[] = [
     {
         paths: {
             es: "/servicios/taller/flotistas",
-            en: "/services/workshop/fleet-customers",
-            fr: "/services/atelier/gestionnaires-de-flotte",
-            de: "/dienstleistungen/werkstatt/flottenkunden",
+            en: "/services/workshop/fleet-operators",
+            fr: "/services/atelier/gestion-de-flotte",
+            de: "/dienstleistungen/werkstatt/flottenmanagement",
         },
         changeFrequency: "monthly",
         priority: 0.8,
