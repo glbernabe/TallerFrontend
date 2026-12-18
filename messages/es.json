@@ -42,7 +42,20 @@
             "description": "Las últimas novedades de Auto Talleres Orihuela."
         },
         "title": "Noticias",
-        "description": "Las últimas novedades de Auto Talleres Orihuela."
+        "description": "Las últimas novedades de Auto Talleres Orihuela.",
+        "empty": {
+            "title": "De momento no hay ninguna noticia.",
+            "description": "Vuelve a visitarnos pronto para conocer las últimas novedades."
+        },
+        "visitExternal": "Visitar sitio web",
+        "externalLinkMissing": "Enlace externo no disponible",
+        "imageUnavailable": "Imagen no disponible",
+        "pagination": {
+            "ariaLabel": "Paginación de noticias",
+            "previous": "Anterior",
+            "next": "Siguiente",
+            "pageStatus": "Página {currentPage} de {pageCount}"
+        }
     },
     "Services": {
         "title": "Un servicio pensado para el trabajo",
@@ -306,7 +319,9 @@
                 "company": "Empresa",
                 "phone": "Teléfono",
                 "email": "Correo electrónico"
-            }
+            },
+            "submissionSending": "Enviando solicitud…",
+            "submissionError": "No se ha podido enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo."
         }
     },
     "SparePartsIndividuals": {
@@ -476,7 +491,9 @@
                 "email": "Correo electrónico",
                 "privacyAccepted": "Aceptación de la política de privacidad",
                 "yes": "Sí"
-            }
+            },
+            "submissionSending": "Enviando solicitud…",
+            "submissionError": "No se ha podido enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo."
         }
     },
     "History": {
@@ -793,7 +810,9 @@
                 "details": "Detalles",
                 "privacyAccepted": "Aceptación de la política de privacidad",
                 "yes": "Sí"
-            }
+            },
+            "submissionSending": "Enviando solicitud…",
+            "submissionError": "No se ha podido enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo."
         }
     },
     "Errors": {
@@ -1682,6 +1701,42 @@
                 "invalidResponse": "El servidor ha devuelto una respuesta no válida.",
                 "invalidUserData": "Los datos del usuario no son válidos."
             }
+        },
+        "news": {
+            "title": "Gestión de noticias",
+            "description": "Crea y administra noticias que enlazan directamente con la página oficial de Mercedes-Benz, FUSO u otros fabricantes.",
+            "new": "Nueva noticia",
+            "edit": "Editar",
+            "createTitle": "Crear noticia",
+            "editTitle": "Editar noticia",
+            "titleLabel": "Título",
+            "slugLabel": "Identificador URL",
+            "summaryLabel": "Resumen",
+            "externalUrlLabel": "Enlace externo de destino",
+            "imageLabel": "Imagen de la tarjeta",
+            "imageAltLabel": "Texto alternativo de la imagen",
+            "publicationDateLabel": "Fecha de publicación",
+            "draftHint": "Déjala vacía para guardar como borrador.",
+            "save": "Guardar noticia",
+            "saving": "Guardando…",
+            "cancel": "Cancelar",
+            "refresh": "Actualizar",
+            "published": "Publicada",
+            "draft": "Borrador",
+            "noItems": "Todavía no hay noticias. Crea la primera para empezar.",
+            "loadError": "No se han podido cargar las noticias.",
+            "saveError": "No se ha podido guardar la noticia.",
+            "uploadError": "No se ha podido subir la imagen.",
+            "requiredFields": "Completa el título, el identificador, el enlace externo y la imagen.",
+            "invalidUrl": "Introduce una URL completa que comience por http:// o https://.",
+            "saved": "La noticia se ha guardado correctamente.",
+            "externalLinkHelp": "La tarjeta completa llevará al visitante directamente a esta dirección.",
+            "imageHelp": "La imagen se mostrará en la tarjeta de noticias.",
+            "status": "Estado",
+            "scheduled": "Programada",
+            "eyebrow": "Web",
+            "total": "Total",
+            "externalUrlPlaceholder": "https://www.mercedes-benz.es/…"
         }
     },
     "AdminSessionBootstrap": {

@@ -58,11 +58,12 @@ export class NewsApiRepository implements NewsRepository {
         const allNews = await this.getPublishedNews();
         const total = allNews.length;
         const pageCount = Math.ceil(total / pageSize);
-        const start = (page - 1) * pageSize;
+        const safePage = pageCount > 0 ? Math.min(page, pageCount) : 1;
+        const start = (safePage - 1) * pageSize;
 
         return {
             items: allNews.slice(start, start + pageSize),
-            page,
+            page: safePage,
             pageSize,
             pageCount,
             total,

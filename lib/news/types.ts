@@ -13,4 +13,5 @@ export type News = {
     content: unknown[];
     image: NewsImage | null;
     publishedAt: string | null;
+    externalUrl: string | null;
 };

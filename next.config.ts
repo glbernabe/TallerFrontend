@@ -46,10 +46,15 @@ const cspHeader = `
     ${isDev ? "" : "upgrade-insecure-requests;"}
 `;
 
+const allowLocalImageIp =
+    process.env.ALLOW_LOCAL_IMAGE_IP === "true";
+
 const nextConfig: NextConfig = {
     images: {
         qualities: [75, 100],
-        dangerouslyAllowLocalIP: isDev,
+
+        dangerouslyAllowLocalIP: allowLocalImageIp,
+
         remotePatterns: [
             {
                 protocol: publicApiProtocol,

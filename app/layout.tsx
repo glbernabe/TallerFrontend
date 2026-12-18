@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { NextIntlClientProvider } from "next-intl";
-import { getLocale, getMessages } from "next-intl/server";
+import { getLocale } from "next-intl/server";
 import { mbCorpoText, mbCorpoTitle } from "@/fonts/fonts";
 
 import "./globals.css";
@@ -286,7 +285,6 @@ export default async function RootLayout({
     children: React.ReactNode;
 }>) {
     const locale = await getLocale();
-    const messages = await getMessages();
 
     return (
         <html
@@ -301,9 +299,7 @@ export default async function RootLayout({
                     }}
                 />
 
-                <NextIntlClientProvider locale={locale} messages={messages}>
-                    {children}
-                </NextIntlClientProvider>
+                {children}
             </body>
         </html>
     );

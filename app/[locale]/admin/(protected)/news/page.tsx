@@ -1,7 +1,5 @@
-import AdminPlaceholderPage from "@/components/admin/dashboard/AdminPlaceholderPage";
+import AdminNews from "@/components/admin/news/AdminNews";
 
 export default function AdminNewsPage() {
-    return (
-        <AdminPlaceholderPage section="news" />
-    );
+    return <AdminNews />;
 }

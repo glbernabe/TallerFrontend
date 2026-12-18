@@ -54,16 +54,12 @@ export default async function NoticiasPage({
 
     const params = await searchParams;
 
-    const page = Number(
-        params.page ?? "1"
-    );
+    const requestedPage = Number.parseInt(params.page ?? "1", 10);
+    const page = Number.isInteger(requestedPage) && requestedPage > 0
+        ? requestedPage
+        : 1;
 
-    const newsPage =
-        await getNewsPage.execute(
-            Number.isNaN(page)
-                ? 1
-                : page
-        );
+    const newsPage = await getNewsPage.execute(page);
 
     return (
         <main className="mx-auto max-w-7xl px-6 py-20">

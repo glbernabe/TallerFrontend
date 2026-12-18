@@ -1,14 +1,17 @@
-import {Link} from "@/i18n/navigation";
+import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 
 type Props = {
     currentPage: number;
     pageCount: number;
 };
 
-export default function NewsPagination({
+export default async function NewsPagination({
     currentPage,
     pageCount,
 }: Props) {
+    const t = await getTranslations("News.pagination");
+
     if (pageCount <= 1) {
         return null;
     }
@@ -18,71 +21,34 @@ export default function NewsPagination({
 
     return (
         <nav
-            className="
-                mt-16
-                flex
-                items-center
-                justify-center
-                gap-3
-            "
-            aria-label="Paginación de noticias"
+            className="mt-16 flex items-center justify-center gap-3"
+            aria-label={t("ariaLabel")}
         >
             {hasPrevious && (
                 <Link
                     href={{
                         pathname: "/noticias",
-                        query: {
-                            page: currentPage - 1,
-                        },
+                        query: { page: currentPage - 1 },
                     }}
-                    className="
-                        border
-                        border-black
-                        px-5
-                        py-3
-                        font-text
-                        text-sm
-                        transition-colors
-                        hover:bg-black
-                        hover:text-white
-                    "
+                    className="border border-black px-5 py-3 font-text text-sm transition-colors hover:bg-black hover:text-white"
                 >
-                    Anterior
+                    {t("previous")}
                 </Link>
             )}
 
-            <span
-                className="
-                    px-4
-                    font-text
-                    text-sm
-                    text-black/60
-                "
-            >
-                {currentPage} / {pageCount}
+            <span className="px-4 font-text text-sm text-black/60" aria-current="page">
+                {t("pageStatus", { currentPage, pageCount })}
             </span>
 
             {hasNext && (
                 <Link
                     href={{
                         pathname: "/noticias",
-                        query: {
-                            page: currentPage + 1,
-                        },
+                        query: { page: currentPage + 1 },
                     }}
-                    className="
-                        border
-                        border-black
-                        px-5
-                        py-3
-                        font-text
-                        text-sm
-                        transition-colors
-                        hover:bg-black
-                        hover:text-white
-                    "
+                    className="border border-black px-5 py-3 font-text text-sm transition-colors hover:bg-black hover:text-white"
                 >
-                    Siguiente
+                    {t("next")}
                 </Link>
             )}
         </nav>

@@ -298,7 +298,9 @@
                 "company": "Company",
                 "phone": "Telephone",
                 "email": "Email"
-            }
+            },
+            "submissionSending": "Sending request…",
+            "submissionError": "The request could not be sent. Check your connection and try again."
         }
     },
     "SparePartsIndividuals": {
@@ -468,7 +470,9 @@
                 "email": "Email",
                 "privacyAccepted": "Privacy policy acceptance",
                 "yes": "Yes"
-            }
+            },
+            "submissionSending": "Sending request…",
+            "submissionError": "The request could not be sent. Check your connection and try again."
         }
     },
     "News": {
@@ -477,7 +481,20 @@
             "description": "The latest news from Auto Talleres Orihuela."
         },
         "title": "News",
-        "description": "The latest news from Auto Talleres Orihuela."
+        "description": "The latest news from Auto Talleres Orihuela.",
+        "empty": {
+            "title": "There are no news articles at the moment.",
+            "description": "Please check back soon for the latest updates."
+        },
+        "visitExternal": "Visit website",
+        "externalLinkMissing": "External link unavailable",
+        "imageUnavailable": "Image unavailable",
+        "pagination": {
+            "ariaLabel": "News pagination",
+            "previous": "Previous",
+            "next": "Next",
+            "pageStatus": "Page {currentPage} of {pageCount}"
+        }
     },
     "History": {
         "metadata": {
@@ -793,7 +810,9 @@
                 "details": "Details",
                 "privacyAccepted": "Privacy policy acceptance",
                 "yes": "Yes"
-            }
+            },
+            "submissionSending": "Sending request…",
+            "submissionError": "The request could not be sent. Check your connection and try again."
         }
     },
     "Errors": {
@@ -1682,6 +1701,42 @@
                 "invalidResponse": "The server returned an invalid response.",
                 "invalidUserData": "The user data is not valid."
             }
+        },
+        "news": {
+            "title": "News management",
+            "description": "Create and manage news items that link directly to the official Mercedes-Benz, FUSO or other manufacturer websites.",
+            "new": "New article",
+            "edit": "Edit",
+            "createTitle": "Create news article",
+            "editTitle": "Edit news article",
+            "titleLabel": "Title",
+            "slugLabel": "URL slug",
+            "summaryLabel": "Summary",
+            "externalUrlLabel": "External destination URL",
+            "imageLabel": "Card image",
+            "imageAltLabel": "Image alternative text",
+            "publicationDateLabel": "Publication date",
+            "draftHint": "Leave empty to save as a draft.",
+            "save": "Save article",
+            "saving": "Saving…",
+            "cancel": "Cancel",
+            "refresh": "Refresh",
+            "published": "Published",
+            "draft": "Draft",
+            "noItems": "There are no news articles yet. Create the first one to get started.",
+            "loadError": "News articles could not be loaded.",
+            "saveError": "The news article could not be saved.",
+            "uploadError": "The image could not be uploaded.",
+            "requiredFields": "Complete the title, slug, external link and image.",
+            "invalidUrl": "Enter a complete URL beginning with http:// or https://.",
+            "saved": "The news article has been saved.",
+            "externalLinkHelp": "The entire card will take visitors directly to this address.",
+            "imageHelp": "This image will appear on the news card.",
+            "status": "Status",
+            "scheduled": "Scheduled",
+            "eyebrow": "Website",
+            "total": "Total",
+            "externalUrlPlaceholder": "https://www.mercedes-benz.com/…"
         }
     },
     "AdminSessionBootstrap": {

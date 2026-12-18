@@ -13,4 +13,6 @@ export type News = {
     content: unknown[];
     image: NewsImage | null;
     publishedAt: string | null;
+    /** URL externa a la que debe dirigirse la tarjeta (Mercedes-Benz, FUSO, etc.). */
+    externalUrl: string | null;
 };

@@ -109,7 +109,20 @@
             "description": "Les dernières actualités d'Auto Talleres Orihuela."
         },
         "title": "Actualités",
-        "description": "Les dernières actualités d'Auto Talleres Orihuela."
+        "description": "Les dernières actualités d'Auto Talleres Orihuela.",
+        "empty": {
+            "title": "Aucune actualité pour le moment.",
+            "description": "Revenez bientôt pour découvrir nos dernières nouvelles."
+        },
+        "visitExternal": "Visiter le site web",
+        "externalLinkMissing": "Lien externe indisponible",
+        "imageUnavailable": "Image indisponible",
+        "pagination": {
+            "ariaLabel": "Pagination des actualités",
+            "previous": "Précédent",
+            "next": "Suivant",
+            "pageStatus": "Page {currentPage} sur {pageCount}"
+        }
     },
     "Footer": {
         "description": "Un atelier spécialisé dans les véhicules utilitaires, les camions et les fourgons. Entretien, diagnostic et réparation pour les professionnels et les entreprises.",
@@ -827,5 +840,43 @@
         "closingTitleLine2": "un travail précis.",
         "closingDescription": "Chaque intervention commence par comprendre l’état du véhicule et ses besoins. Notre objectif est de proposer une solution rigoureuse, avec une communication directe à chaque étape.",
         "cta": "Contacter l’atelier"
+    },
+    "Admin": {
+        "news": {
+            "title": "Gestion des actualités",
+            "description": "Créez et gérez des actualités qui renvoient directement vers les sites officiels de Mercedes-Benz, FUSO ou d’autres constructeurs.",
+            "new": "Nouvelle actualité",
+            "edit": "Modifier",
+            "createTitle": "Créer une actualité",
+            "editTitle": "Modifier l’actualité",
+            "titleLabel": "Titre",
+            "slugLabel": "Identifiant URL",
+            "summaryLabel": "Résumé",
+            "externalUrlLabel": "Lien externe de destination",
+            "imageLabel": "Image de la carte",
+            "imageAltLabel": "Texte alternatif de l’image",
+            "publicationDateLabel": "Date de publication",
+            "draftHint": "Laissez vide pour enregistrer comme brouillon.",
+            "save": "Enregistrer",
+            "saving": "Enregistrement…",
+            "cancel": "Annuler",
+            "refresh": "Actualiser",
+            "published": "Publiée",
+            "draft": "Brouillon",
+            "noItems": "Aucune actualité. Créez la première pour commencer.",
+            "loadError": "Impossible de charger les actualités.",
+            "saveError": "Impossible d’enregistrer l’actualité.",
+            "uploadError": "Impossible de téléverser l’image.",
+            "requiredFields": "Renseignez le titre, l’identifiant, le lien externe et l’image.",
+            "invalidUrl": "Saisissez une URL complète commençant par http:// ou https://.",
+            "saved": "L’actualité a été enregistrée.",
+            "externalLinkHelp": "Toute la carte redirigera le visiteur vers cette adresse.",
+            "imageHelp": "Cette image apparaîtra sur la carte.",
+            "status": "État",
+            "scheduled": "Programmée",
+            "eyebrow": "Site web",
+            "total": "Total",
+            "externalUrlPlaceholder": "https://www.mercedes-benz.fr/…"
+        }
     }
 }

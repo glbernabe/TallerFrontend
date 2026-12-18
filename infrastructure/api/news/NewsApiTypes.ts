@@ -16,6 +16,7 @@ export type ApiNews = {
     titulo: string;
     identificador_url: string;
     resumen: string | null;
+    url_externa?: string | null;
     contenido?: unknown[] | null;
     fecha_publicacion: string;
     archivo_multimedia: ApiNewsMedia | null;

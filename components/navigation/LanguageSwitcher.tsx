@@ -55,24 +55,28 @@ export default function LanguageSwitcher() {
             (language) => language.code === locale
         ) ?? languages[0];
 
-    function handleLanguageChange(
-        nextLocale: Locale
-    ) {
+    function handleLanguageChange(nextLocale: Locale) {
         setIsOpen(false);
 
-        if (pathname === "/noticias/[slug]") {
-            if (typeof params.slug === "string") {
-                router.replace(
-                    { pathname: "/noticias/[slug]", params: { slug: params.slug } },
-                    { locale: nextLocale }
-                );
-            }
+        // Evita navegar de nuevo si ya estamos en el idioma seleccionado.
+        if (nextLocale === locale) {
             return;
         }
 
-        router.replace(pathname, {
-            locale: nextLocale,
-        });
+        // Con pathnames localizados, next-intl necesita la ruta interna
+        // y los parámetros dinámicos, no una URL que ya incluya /es, /en, etc.
+        const routeParams =
+            pathname === "/noticias/[slug]" && typeof params.slug === "string"
+                ? { slug: params.slug }
+                : {};
+
+        router.replace(
+            { pathname, params: routeParams } as never,
+            {
+                locale: nextLocale,
+                scroll: false,
+            }
+        );
     }
 
     return (

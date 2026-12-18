@@ -481,7 +481,20 @@
             "description": "Die neuesten Nachrichten von Auto Talleres Orihuela."
         },
         "title": "Nachrichten",
-        "description": "Die neuesten Nachrichten von Auto Talleres Orihuela."
+        "description": "Die neuesten Nachrichten von Auto Talleres Orihuela.",
+        "empty": {
+            "title": "Aktuell gibt es keine Nachrichten.",
+            "description": "Schauen Sie bald wieder vorbei, um Neuigkeiten zu entdecken."
+        },
+        "visitExternal": "Website besuchen",
+        "externalLinkMissing": "Externer Link nicht verfügbar",
+        "imageUnavailable": "Bild nicht verfügbar",
+        "pagination": {
+            "ariaLabel": "Seitennavigation der Nachrichten",
+            "previous": "Zurück",
+            "next": "Weiter",
+            "pageStatus": "Seite {currentPage} von {pageCount}"
+        }
     },
     "History": {
         "metadata": {
@@ -827,5 +840,43 @@
         "closingTitleLine2": "präzise Arbeit.",
         "closingDescription": "Jeder Auftrag beginnt damit, den Zustand und den Bedarf des Fahrzeugs zu verstehen. Unser Ziel ist eine sorgfältige Lösung mit direkter Kommunikation während des gesamten Ablaufs.",
         "cta": "Werkstatt kontaktieren"
+    },
+    "Admin": {
+        "news": {
+            "title": "Nachrichtenverwaltung",
+            "description": "Erstellen und verwalten Sie Nachrichten, die direkt auf die offiziellen Websites von Mercedes-Benz, FUSO oder anderen Herstellern verlinken.",
+            "new": "Neue Nachricht",
+            "edit": "Bearbeiten",
+            "createTitle": "Nachricht erstellen",
+            "editTitle": "Nachricht bearbeiten",
+            "titleLabel": "Titel",
+            "slugLabel": "URL-Kennung",
+            "summaryLabel": "Zusammenfassung",
+            "externalUrlLabel": "Externes Ziellink",
+            "imageLabel": "Kartenbild",
+            "imageAltLabel": "Alternativtext des Bildes",
+            "publicationDateLabel": "Veröffentlichungsdatum",
+            "draftHint": "Leer lassen, um als Entwurf zu speichern.",
+            "save": "Nachricht speichern",
+            "saving": "Wird gespeichert…",
+            "cancel": "Abbrechen",
+            "refresh": "Aktualisieren",
+            "published": "Veröffentlicht",
+            "draft": "Entwurf",
+            "noItems": "Es gibt noch keine Nachrichten. Erstellen Sie die erste Nachricht.",
+            "loadError": "Nachrichten konnten nicht geladen werden.",
+            "saveError": "Nachricht konnte nicht gespeichert werden.",
+            "uploadError": "Bild konnte nicht hochgeladen werden.",
+            "requiredFields": "Titel, URL-Kennung, externer Link und Bild sind erforderlich.",
+            "invalidUrl": "Geben Sie eine vollständige URL mit http:// oder https:// ein.",
+            "saved": "Die Nachricht wurde gespeichert.",
+            "externalLinkHelp": "Die gesamte Karte führt Besucher direkt zu dieser Adresse.",
+            "imageHelp": "Dieses Bild wird auf der Nachrichtenkarte angezeigt.",
+            "status": "Status",
+            "scheduled": "Geplant",
+            "eyebrow": "Website",
+            "total": "Gesamt",
+            "externalUrlPlaceholder": "https://www.mercedes-benz.de/…"
+        }
     }
 }
