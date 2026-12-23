@@ -1,162 +1,105 @@
 import type { Metadata } from "next";
 import { getLocale } from "next-intl/server";
 import { mbCorpoText, mbCorpoTitle } from "@/fonts/fonts";
+import {
+    DEFAULT_SOCIAL_IMAGE,
+    SITE_NAME,
+    SITE_URL,
+    type SupportedLocale,
+} from "@/lib/seo/metadata";
 
 import "./globals.css";
 
-const siteUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL ??
-    "https://www.autotalleresorihuela.es"
-).replace(/\/+$/, "");
-
-const baseMetadata: Metadata = {
-
-    metadataBase: new URL(siteUrl),
-
-    title: {
-        default:
-            "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
-        template:
-            "%s | Auto-Talleres Orihuela",
-    },
-
-    description:
-        "Auto-Talleres Orihuela, Servicio Oficial Mercedes-Benz en Orihuela, Alicante. Mantenimiento, diagnosis y reparación de camiones, furgonetas y vehículos comerciales.",
-
-    keywords: [
-        "Auto-Talleres Orihuela",
-        "taller Mercedes Orihuela",
-        "Mercedes-Benz Orihuela",
-        "taller Mercedes Alicante",
-        "servicio oficial Mercedes-Benz",
-        "mantenimiento Mercedes",
-        "reparación Mercedes",
-        "diagnosis Mercedes",
-        "taller vehículos industriales Orihuela",
-    ],
-
-    authors: [
-        {
-            name: "Auto-Talleres Orihuela",
-        },
-    ],
-
-    creator: "Auto-Talleres Orihuela",
-
-    publisher: "Auto-Talleres Orihuela",
-
-    robots: {
-        index: true,
-        follow: true,
-
-        googleBot: {
-            index: true,
-            follow: true,
-
-            "max-image-preview": "large",
-            "max-snippet": -1,
-            "max-video-preview": -1,
-        },
-    },
-
-    openGraph: {
-
-        type: "website",
-
-        locale: "es_ES",
-
-        url: siteUrl,
-
-        siteName: "Auto-Talleres Orihuela",
-
-        title:
-            "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
-
-        description:
-            "Mantenimiento, diagnosis y reparación de vehículos en Auto-Talleres Orihuela.",
-
-        images: [
-            {
-                url: "/content/images/background/Mercedes_Benz_Pattern.webp",
-
-                width: 1200,
-                height: 630,
-
-                alt:
-                    "Auto-Talleres Orihuela",
-            },
-        ],
-
-    },
-
-    twitter: {
-
-        card: "summary_large_image",
-
-        title:
-            "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
-
-        description:
-            "Mantenimiento, diagnosis y reparación de vehículos en Orihuela, Alicante.",
-
-        images: [
-            "/content/images/background/Mercedes_Benz_Pattern.webp",
-        ],
-
-    },
-
-    alternates: {
-        canonical: siteUrl,
-    },
-
-    icons: {
-        icon: "/content/icons/logo.svg",
-    },
-
-};
-
-
-const LOCALE_METADATA = {
+const LOCALE_METADATA: Record<SupportedLocale, {
+    openGraphLocale: string;
+    defaultTitle: string;
+    description: string;
+    openGraphTitle: string;
+    openGraphDescription: string;
+    imageAlt: string;
+}> = {
     es: {
         openGraphLocale: "es_ES",
-        title: "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
+        defaultTitle: "Servicio Oficial Mercedes-Benz en Orihuela",
         description:
-            "Mantenimiento, diagnosis y reparación de vehículos en Auto-Talleres Orihuela.",
+            "Servicio Oficial Mercedes-Benz en Orihuela, Alicante. Mantenimiento, diagnosis y reparación de camiones, furgonetas y vehículos industriales.",
+        openGraphTitle:
+            "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
+        openGraphDescription:
+            "Mantenimiento, diagnosis y reparación de vehículos industriales en Orihuela, Alicante.",
+        imageAlt:
+            "Camiones atendidos por Auto-Talleres Orihuela, Servicio Oficial Mercedes-Benz",
     },
     en: {
         openGraphLocale: "en_US",
-        title: "Auto-Talleres Orihuela | Official Mercedes-Benz Service",
+        defaultTitle: "Mercedes-Benz Commercial Vehicle Service in Orihuela",
         description:
-            "Maintenance, diagnostics and repairs for commercial vehicles at Auto-Talleres Orihuela.",
+            "Authorised Mercedes-Benz service in Orihuela, Alicante. Maintenance, diagnostics and repairs for trucks, vans and commercial vehicles.",
+        openGraphTitle:
+            "Auto-Talleres Orihuela | Authorised Mercedes-Benz Service",
+        openGraphDescription:
+            "Maintenance, diagnostics and repairs for commercial vehicles in Orihuela, Alicante.",
+        imageAlt:
+            "Commercial vehicles serviced by Auto-Talleres Orihuela, Mercedes-Benz authorised service",
     },
     fr: {
         openGraphLocale: "fr_FR",
-        title: "Auto-Talleres Orihuela | Service officiel Mercedes-Benz",
+        defaultTitle: "Service Mercedes-Benz pour véhicules industriels à Orihuela",
         description:
-            "Entretien, diagnostic et réparation de véhicules utilitaires chez Auto-Talleres Orihuela.",
+            "Service agréé Mercedes-Benz à Orihuela, Alicante. Entretien, diagnostic et réparation de camions, fourgons et véhicules industriels.",
+        openGraphTitle:
+            "Auto-Talleres Orihuela | Service agréé Mercedes-Benz",
+        openGraphDescription:
+            "Entretien, diagnostic et réparation de véhicules industriels à Orihuela, Alicante.",
+        imageAlt:
+            "Véhicules industriels entretenus par Auto-Talleres Orihuela, service agréé Mercedes-Benz",
     },
     de: {
         openGraphLocale: "de_DE",
-        title: "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz-Service",
+        defaultTitle: "Mercedes-Benz Nutzfahrzeugservice in Orihuela",
         description:
-            "Wartung, Diagnose und Reparatur von Nutzfahrzeugen bei Auto-Talleres Orihuela.",
+            "Autorisierter Mercedes-Benz-Service in Orihuela, Alicante. Wartung, Diagnose und Reparatur von Lkw, Transportern und Nutzfahrzeugen.",
+        openGraphTitle:
+            "Auto-Talleres Orihuela | Autorisierter Mercedes-Benz-Service",
+        openGraphDescription:
+            "Wartung, Diagnose und Reparatur von Nutzfahrzeugen in Orihuela, Alicante.",
+        imageAlt:
+            "Nutzfahrzeuge bei Auto-Talleres Orihuela, autorisierter Mercedes-Benz-Service",
     },
-} as const;
+};
 
 export async function generateMetadata(): Promise<Metadata> {
     const locale = await getLocale();
-    const localizedUrl = `${siteUrl}/${locale}`;
     const localized =
-        LOCALE_METADATA[locale as keyof typeof LOCALE_METADATA] ??
-        LOCALE_METADATA.es;
+        LOCALE_METADATA[locale as SupportedLocale] ?? LOCALE_METADATA.es;
+    const localizedUrl = `/${locale}`;
+    const socialImage = {
+        ...DEFAULT_SOCIAL_IMAGE,
+        alt: localized.imageAlt,
+    };
 
     return {
-        ...baseMetadata,
+        metadataBase: new URL(SITE_URL),
+        applicationName: SITE_NAME,
         title: {
-            default: localized.title,
+            default: localized.defaultTitle,
             template: "%s | Auto-Talleres Orihuela",
         },
         description: localized.description,
+        authors: [{ name: SITE_NAME }],
+        creator: SITE_NAME,
+        publisher: SITE_NAME,
+        robots: {
+            index: true,
+            follow: true,
+            googleBot: {
+                index: true,
+                follow: true,
+                "max-image-preview": "large",
+                "max-snippet": -1,
+                "max-video-preview": -1,
+            },
+        },
         alternates: {
             canonical: localizedUrl,
         },
@@ -164,52 +107,36 @@ export async function generateMetadata(): Promise<Metadata> {
             type: "website",
             locale: localized.openGraphLocale,
             url: localizedUrl,
-            siteName: "Auto-Talleres Orihuela",
-            title: localized.title,
-            description: localized.description,
-            images: [
-                {
-                    url: "/content/images/background/Mercedes_Benz_Pattern.webp",
-                    width: 1200,
-                    height: 630,
-                    alt: "Auto-Talleres Orihuela",
-                },
-            ],
+            siteName: SITE_NAME,
+            title: localized.openGraphTitle,
+            description: localized.openGraphDescription,
+            images: [socialImage],
         },
         twitter: {
             card: "summary_large_image",
-            title: localized.title,
-            description: localized.description,
-            images: ["/content/images/background/Mercedes_Benz_Pattern.webp"],
+            title: localized.openGraphTitle,
+            description: localized.openGraphDescription,
+            images: [socialImage.url],
+        },
+        icons: {
+            icon: "/content/icons/logo.svg",
         },
     };
 }
 
 const structuredData = {
-
     "@context": "https://schema.org",
-
     "@type": "AutoRepair",
-
-    "@id": `${siteUrl}/#autotaller`,
-
-    name: "Auto-Talleres Orihuela",
-
+    "@id": `${SITE_URL}/#autotaller`,
+    name: SITE_NAME,
     legalName: "Autotalleres Orihuela S.L.",
-
     taxID: "B03934908",
-
     description:
         "Servicio Oficial Mercedes-Benz especializado en mantenimiento, diagnosis y reparación de camiones, furgonetas y vehículos comerciales.",
-
-    url: siteUrl,
-
+    url: SITE_URL,
     telephone: "+34966744466",
-
     email: "orihuela.ato@autotalleresorihuela.es",
-
-    image: `${siteUrl}/content/images/background/Trucks_display.webp`,
-
+    image: `${SITE_URL}${DEFAULT_SOCIAL_IMAGE.url}`,
     address: {
         "@type": "PostalAddress",
         streetAddress: "Murcia-Alicante km28",
@@ -218,65 +145,17 @@ const structuredData = {
         addressRegion: "Alicante",
         addressCountry: "ES",
     },
-
     areaServed: [
-        {
-            "@type": "City",
-            name: "Orihuela",
-        },
-        {
-            "@type": "AdministrativeArea",
-            name: "Vega Baja del Segura",
-        },
-        {
-            "@type": "AdministrativeArea",
-            name: "Alicante",
-        },
-        {
-            "@type": "AdministrativeArea",
-            name: "Región de Murcia",
-        },
+        { "@type": "City", name: "Orihuela" },
+        { "@type": "AdministrativeArea", name: "Vega Baja del Segura" },
+        { "@type": "AdministrativeArea", name: "Alicante" },
+        { "@type": "AdministrativeArea", name: "Región de Murcia" },
     ],
-
     sameAs: [
         "https://www.facebook.com/autotalleres.orihuela/?locale=es_ES",
         "https://www.instagram.com/autotalleresorihuela/",
         "https://www.linkedin.com/company/autotalleresorihuela/?originalSubdomain=es",
     ],
-
-    openingHoursSpecification: [
-        {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-            ],
-            opens: "08:30",
-            closes: "14:00",
-        },
-        {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-            ],
-            opens: "15:30",
-            closes: "19:00",
-        },
-        {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: "Saturday",
-            opens: "08:30",
-            closes: "13:30",
-        },
-    ],
-
 };
 
 export default async function RootLayout({
@@ -298,10 +177,8 @@ export default async function RootLayout({
                         __html: JSON.stringify(structuredData),
                     }}
                 />
-
                 {children}
             </body>
         </html>
     );
-
 }

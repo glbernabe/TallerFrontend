@@ -56,7 +56,7 @@ export default function LocationMap({
                         motion-reduce:transition-none
                         motion-reduce:transform-none
                     "
-                    quality={90}
+                    quality={75}
                 />
 
                 {/* Overlay sutil */}

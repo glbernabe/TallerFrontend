@@ -498,10 +498,10 @@
     },
     "History": {
         "metadata": {
-            "title": "About Us | Auto-Talleres Orihuela",
+            "title": "About Us",
             "description": "Discover the history, experience and expertise of Auto-Talleres Orihuela S.L. in after-sales service and original spare parts for industrial vehicles.",
             "openGraph": {
-                "title": "About Us | Auto-Talleres Orihuela",
+                "title": "About Us",
                 "description": "Discover the history and expertise of Auto-Talleres Orihuela S.L."
             }
         },
@@ -690,7 +690,7 @@
         }
     },
     "HomeMetadata": {
-        "title": "Auto-Talleres Orihuela | Authorised Mercedes-Benz Service",
+        "title": "Authorised Mercedes-Benz Service in Orihuela",
         "description": "Authorised Mercedes-Benz service in Orihuela, Alicante. Maintenance, diagnostics and repair for commercial vehicles.",
         "openGraphTitle": "Auto-Talleres Orihuela | Authorised Mercedes-Benz Service",
         "openGraphDescription": "Maintenance, diagnostics and repair for commercial vehicles in Orihuela."

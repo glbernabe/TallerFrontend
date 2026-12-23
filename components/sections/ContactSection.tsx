@@ -331,7 +331,6 @@ export default async function Contact() {
                                     (min-width: 1024px) 50vw,
                                     100vw
                                 "
-                                loading="eager"
                                 quality={75}
                                 className="
                                     object-cover

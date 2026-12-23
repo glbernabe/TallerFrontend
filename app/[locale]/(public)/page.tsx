@@ -1,4 +1,6 @@
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { getLocale, getTranslations } from "next-intl/server";
 
 import Hero from "@/components/sections/Hero";
@@ -20,17 +22,15 @@ export async function generateMetadata(): Promise<Metadata> {
         de: getPathname({ locale: "de", href: "/" }),
     };
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("title"),
         description: t("description"),
-        alternates: { canonical, languages },
-        openGraph: {
-            title: t("openGraphTitle"),
-            description: t("openGraphDescription"),
-            url: canonical,
-            type: "website",
-        },
-    };
+        canonical,
+        languages,
+        openGraphTitle: t("openGraphTitle"),
+        openGraphDescription: t("openGraphDescription"),
+    });
 }
 
 export default async function Home() {
@@ -44,7 +44,21 @@ export default async function Home() {
 
             <Features />
 
-            <Contact />
+            {/*
+                Contact consulta datos dinámicos del backend. La frontera Suspense
+                permite enviar antes el contenido principal y cargar Contact después,
+                sin hacer que esas consultas retrasen el primer render de la portada.
+            */}
+            <Suspense
+                fallback={
+                    <div
+                        aria-hidden="true"
+                        className="min-h-[1050px] bg-neutral-950 lg:min-h-[850px]"
+                    />
+                }
+            >
+                <Contact />
+            </Suspense>
 
         </>
     );

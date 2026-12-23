@@ -118,7 +118,7 @@ export default function HistoryHeroCarousel() {
                                 src={slide.src}
                                 alt={slide.alt}
                                 fill
-                                priority={index === 0}
+                                preload={index === 0}
                                 sizes="(min-width: 1024px) 52vw, 100vw"
                                 className="object-cover"
                             />

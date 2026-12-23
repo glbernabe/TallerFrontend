@@ -1,4 +1,5 @@
 
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getLocale } from "next-intl/server";
@@ -20,17 +21,15 @@ export async function generateMetadata(): Promise<Metadata> {
         de: getPathname({ locale: "de", href: "/trabaja-con-nosotros" }),
     };
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("title"),
         description: t("description"),
-        alternates: { canonical, languages },
-        openGraph: {
-            title: t("openGraphTitle"),
-            description: t("openGraphDescription"),
-            url: canonical,
-            type: "website",
-        },
-    };
+        canonical,
+        languages,
+        openGraphTitle: t("openGraphTitle"),
+        openGraphDescription: t("openGraphDescription"),
+    });
 }
 
 export default async function WorkWithUsPage() {

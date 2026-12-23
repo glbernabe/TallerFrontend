@@ -1,3 +1,4 @@
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getPathname } from "@/i18n/navigation";
@@ -21,17 +22,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         de: getPathname({ locale: "de", href: "/servicios/recambios/particulares" }),
     };
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: { canonical, languages },
-        openGraph: {
-            title: t("metadata.title"),
-            description: t("metadata.description"),
-            url: canonical,
-            type: "website",
-        },
-    };
+        canonical,
+        languages,
+    });
 }
 
 export default async function Page() {

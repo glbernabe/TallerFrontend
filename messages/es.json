@@ -498,10 +498,10 @@
     },
     "History": {
         "metadata": {
-            "title": "Sobre Nosotros | Auto-Talleres Orihuela",
+            "title": "Sobre Nosotros",
             "description": "Conoce la historia, experiencia y especialización de Auto-Talleres Orihuela S.L. en el servicio de posventa y recambios originales para vehículos industriales.",
             "openGraph": {
-                "title": "Sobre Nosotros | Auto-Talleres Orihuela",
+                "title": "Sobre Nosotros",
                 "description": "Conoce la trayectoria y especialización de Auto-Talleres Orihuela S.L."
             }
         },
@@ -690,7 +690,7 @@
         }
     },
     "HomeMetadata": {
-        "title": "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
+        "title": "Servicio Oficial Mercedes-Benz en Orihuela",
         "description": "Servicio Oficial Mercedes-Benz en Orihuela, Alicante. Mantenimiento, diagnosis y reparación de vehículos industriales.",
         "openGraphTitle": "Auto-Talleres Orihuela | Servicio Oficial Mercedes-Benz",
         "openGraphDescription": "Mantenimiento, diagnosis y reparación de vehículos industriales en Orihuela."

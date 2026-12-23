@@ -1,3 +1,4 @@
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
@@ -28,17 +29,13 @@ export async function generateMetadata({
         de: getPathname({ locale: "de", href: "/privacidad" }),
     };
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: { canonical, languages },
-        openGraph: {
-            title: t("metadata.title"),
-            description: t("metadata.description"),
-            url: canonical,
-            type: "website",
-        },
-    };
+        canonical,
+        languages,
+    });
 }
 
 export default async function PrivacyPage() {

@@ -2,7 +2,10 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
-type InternalHref = Exclude<keyof typeof routing.pathnames, "/noticias/[slug]">;
+type InternalHref = Exclude<
+    keyof typeof routing.pathnames,
+    "/noticias/[slug]"
+>;
 
 type Props = {
     src: string;
@@ -40,10 +43,15 @@ export default function Card({
                     src={src}
                     alt={alt}
                     fill
-                    sizes="(min-width: 1024px) 33vw, 100vw"
+                    sizes="
+                        (min-width: 1024px) 29vw,
+                        (min-width: 768px) calc(100vw - 3.5rem),
+                        calc(100vw - 3rem)
+                    "
                     className={`object-cover transition-all duration-500 group-hover:scale-105 ${imageClassName}`}
                     quality={75}
                 />
+
                 <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black via-black/80 to-transparent" />
             </div>
 
@@ -51,6 +59,7 @@ export default function Card({
                 <h3 className="font-title text-[2rem] leading-tight text-white">
                     {title}
                 </h3>
+
                 <p className="font-text text-base leading-relaxed text-white/80">
                     {description}
                 </p>

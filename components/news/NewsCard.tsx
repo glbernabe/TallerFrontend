@@ -21,8 +21,9 @@ export default async function NewsCard({
                         src={news.image.url}
                         alt={news.image.alt}
                         fill
-                        priority={priority}
-                        loading={priority ? undefined : "lazy"}
+                        {...(priority
+                            ? { preload: true, fetchPriority: "high" as const }
+                            : { loading: "lazy" as const })}
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                         sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     />

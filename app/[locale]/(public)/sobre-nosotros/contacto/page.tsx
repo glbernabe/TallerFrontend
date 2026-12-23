@@ -1,3 +1,4 @@
+import { createPageMetadata } from "@/lib/seo/metadata";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -26,20 +27,15 @@ export async function generateMetadata(): Promise<Metadata> {
         de: getPathname({ locale: "de", href: "/sobre-nosotros/contacto" }),
     };
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: {
-            canonical,
-            languages,
-        },
-        openGraph: {
-            title: t("metadata.openGraphTitle"),
-            description: t("metadata.openGraphDescription"),
-            url: canonical,
-            type: "website",
-        },
-    };
+        canonical,
+        languages,
+        openGraphTitle: t("metadata.openGraphTitle"),
+        openGraphDescription: t("metadata.openGraphDescription"),
+    });
 }
 
 export default async function ContactPage() {
@@ -61,7 +57,8 @@ export default async function ContactPage() {
                     src="/content/images/Assistance_client.webp"
                     alt={t("hero.imageAlt")}
                     fill
-                    priority
+                    preload
+                    fetchPriority="high"
                     sizes="100vw"
                     className="
                         object-cover

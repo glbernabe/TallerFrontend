@@ -50,10 +50,17 @@ const allowLocalImageIp =
     process.env.ALLOW_LOCAL_IMAGE_IP === "true";
 
 const nextConfig: NextConfig = {
+
+    allowedDevOrigins: [
+        "cgi-declare-continent-cast.trycloudflare.com",
+    ],
     images: {
+        // AVIF reduce normalmente el peso frente a WebP; WebP queda como alternativa.
+        formats: ["image/avif", "image/webp"],
         qualities: [75, 100],
 
-        dangerouslyAllowLocalIP: allowLocalImageIp,
+        // Nunca permitir direcciones IP locales desde producción.
+        dangerouslyAllowLocalIP: isDev && allowLocalImageIp,
 
         remotePatterns: [
             {

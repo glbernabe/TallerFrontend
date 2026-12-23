@@ -19,6 +19,7 @@ export default async function Hero() {
                     alt={t("imageAlt")}
                     fill
                     preload
+                    fetchPriority="high"
                     sizes="100vw"
                     quality={75}
                     className="object-cover object-center"

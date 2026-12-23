@@ -7,9 +7,5 @@ type Props = Readonly<{
 }>;
 
 export default function PublicLayout({ children }: Props) {
-    return (
-        <SiteLayout>
-            {children}
-        </SiteLayout>
-    );
+    return <SiteLayout>{children}</SiteLayout>;
 }

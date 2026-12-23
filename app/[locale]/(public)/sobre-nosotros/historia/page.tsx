@@ -1,4 +1,5 @@
 
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
@@ -53,20 +54,15 @@ export async function generateMetadata({
         de: getPathname({ locale: "de", href: "/sobre-nosotros/historia" }),
     };
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: {
-            canonical: pathname,
-            languages,
-        },
-        openGraph: {
-            title: t("metadata.openGraph.title"),
-            description: t("metadata.openGraph.description"),
-            url: pathname,
-            type: "website",
-        },
-    };
+        canonical: pathname,
+        languages,
+        openGraphTitle: t("metadata.openGraph.title"),
+        openGraphDescription: t("metadata.openGraph.description"),
+    });
 }
 
 export default async function HistoryPage() {

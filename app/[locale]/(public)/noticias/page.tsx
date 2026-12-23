@@ -1,3 +1,4 @@
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
@@ -19,6 +20,7 @@ type Props = {
 
 export async function generateMetadata({
     params,
+    searchParams,
 }: Props): Promise<Metadata> {
     const { locale } = await params;
 
@@ -26,25 +28,25 @@ export async function generateMetadata({
         locale,
         namespace: "News",
     });
-    const canonical = getPathname({ locale, href: "/noticias" });
-    const languages = {
-        es: getPathname({ locale: "es", href: "/noticias" }),
-        en: getPathname({ locale: "en", href: "/noticias" }),
-        fr: getPathname({ locale: "fr", href: "/noticias" }),
-        de: getPathname({ locale: "de", href: "/noticias" }),
-    };
+    const query = await searchParams;
+    const parsedPage = Number.parseInt(query.page ?? "1", 10);
+    const currentPage = Number.isSafeInteger(parsedPage) && parsedPage > 1
+        ? parsedPage
+        : 1;
+    const canonical = `${getPathname({ locale, href: "/noticias" })}${
+        currentPage > 1 ? `?page=${currentPage}` : ""
+    }`;
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: { canonical, languages },
-        openGraph: {
-            title: t("metadata.title"),
-            description: t("metadata.description"),
-            url: canonical,
-            type: "website",
+        canonical,
+        robots: {
+            index: locale === "es",
+            follow: true,
         },
-    };
+    });
 }
 
 export default async function NoticiasPage({

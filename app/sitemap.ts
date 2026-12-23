@@ -116,18 +116,6 @@ const LOCALIZED_PAGES: LocalizedPage[] = [
         priority: 0.6,
     },
 
-    // Listado de noticias
-    {
-        paths: {
-            es: "/noticias",
-            en: "/news",
-            fr: "/actualites",
-            de: "/nachrichten",
-        },
-        changeFrequency: "weekly",
-        priority: 0.8,
-    },
-
     // Trabaja con nosotros
     {
         paths: {
@@ -194,11 +182,12 @@ function createLocalizedEntries(
     baseUrl: string,
     page: LocalizedPage
 ): MetadataRoute.Sitemap {
-    const languages: Record<Locale, string> = {
+    const languages: Record<Locale | "x-default", string> = {
         es: localizedUrl(baseUrl, "es", page.paths.es),
         en: localizedUrl(baseUrl, "en", page.paths.en),
         fr: localizedUrl(baseUrl, "fr", page.paths.fr),
         de: localizedUrl(baseUrl, "de", page.paths.de),
+        "x-default": localizedUrl(baseUrl, "es", page.paths.es),
     };
 
     return LOCALES.map((locale) => ({
@@ -211,63 +200,26 @@ function createLocalizedEntries(
     }));
 }
 
-/**
- * Obtiene las noticias publicadas para añadir sus URL al sitemap.
- * Si la API no está disponible, conserva las entradas estáticas.
- */
-async function getNewsEntries(
-    baseUrl: string
-): Promise<MetadataRoute.Sitemap> {
-    try {
-        const { getPublishedNews } = await import(
-            "@/lib/news/newsDependencies"
-        );
-
-        // Una única ejecución del caso de uso evita volver a descargar todo
-        // el catálogo por cada página del sitemap.
-        const news = await getPublishedNews.execute();
-
-        // Next.js y los buscadores admiten un máximo de 50.000 URL.
-        const uniqueNews = new Map<string, (typeof news)[number]>();
-
-        for (const article of news.slice(0, 49_900)) {
-            const slug = article.slug?.trim();
-
-            if (slug) {
-                uniqueNews.set(slug, article);
-            }
-        }
-
-        return Array.from(uniqueNews.keys()).map((slug) => ({
-            // El contenido no está internacionalizado todavía: solo listamos español.
-            url: `${baseUrl}/es/noticias/${encodeURIComponent(slug)}`,
-            changeFrequency: "monthly",
-            priority: 0.6,
-        }));
-    } catch (error) {
-        console.error(
-            "No se pudieron cargar las noticias para el sitemap:",
-            error,
-        );
-
-        return [];
-    }
-}
-
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-    const baseUrl = (
-        process.env.NEXT_PUBLIC_SITE_URL ??
-        "https://www.autotalleresorihuela.es"
-    ).replace(/\/+$/, "");
+    const baseUrl = new URL(
+        process.env.NEXT_PUBLIC_SITE_URL ||
+        "https://www.autotalleresorihuela.es",
+    ).origin;
 
     const staticEntries = LOCALIZED_PAGES.flatMap((page) =>
         createLocalizedEntries(baseUrl, page)
     );
 
-    const newsEntries = await getNewsEntries(baseUrl);
+    // Por ahora solo se indexa el listado español: los artículos todavía no
+    // tienen contenido traducido y sus fichas individuales redirigen fuera.
+    const spanishNewsListing: MetadataRoute.Sitemap = [{
+        url: `${baseUrl}/es/noticias`,
+        changeFrequency: "weekly",
+        priority: 0.8,
+    }];
 
     return [
         ...staticEntries,
-        ...newsEntries,
+        ...spanishNewsListing,
     ];
 }

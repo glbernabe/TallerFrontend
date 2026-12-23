@@ -1,3 +1,4 @@
+import { createPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -25,25 +26,16 @@ export async function generateMetadata(): Promise<Metadata> {
 
     const languages = localizedPaths;
 
-    return {
+    return createPageMetadata({
+        locale,
         title: t("metadata.title"),
         description: t("metadata.description"),
-        alternates: { canonical, languages },
-        openGraph: {
-            title: t("metadata.openGraphTitle"),
-            description: t("metadata.openGraphDescription"),
-            url: canonical,
-            type: "website",
-            images: [
-                {
-                    url: "/content/images/background/Trucks_display.webp",
-                    width: 1648,
-                    height: 928,
-                    alt: t("hero.imageAlt"),
-                },
-            ],
-        },
-    };
+        canonical,
+        languages,
+        openGraphTitle: t("metadata.openGraphTitle"),
+        openGraphDescription: t("metadata.openGraphDescription"),
+        imageAlt: t("hero.imageAlt"),
+    });
 }
 
 export default async function FleetCustomersPage() {
@@ -56,7 +48,8 @@ export default async function FleetCustomersPage() {
                     src="/content/images/background/Trucks_display.webp"
                     alt={t("hero.imageAlt")}
                     fill
-                    priority
+                    preload
+                    fetchPriority="high"
                     sizes="100vw"
                     className="object-cover object-center"
                 />
